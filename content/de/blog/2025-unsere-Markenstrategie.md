@@ -1,5 +1,6 @@
 ---
 title: "Unsere Markenstrategie – Was tim&koko wirklich ausmacht"
+seoTitle: "Unsere Markenstrategie – Was tim&koko ausmacht"
 slug: "unsere-markenstrategie" 
 description: "Into the Cloud: Unsere DNA, unser Antrieb & unsere Haltung. Ein ehrlicher Einblick in die Marke tim&koko. Cloud Native, Menschlichkeit & Mut." 
 date: 2025-07-07T15:00:00+00:00 

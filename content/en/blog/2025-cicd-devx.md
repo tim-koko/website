@@ -1,5 +1,6 @@
 ---
 title: "Efficient CI/CD Pipelines with GitLab: Productivity and Security combined"
+seoTitle: "Efficient CI/CD Pipelines with GitLab"
 slug: "cicd-devx"
 description: "DevSecOps in practice: Optimize GitLab CI/CD with Components, Renovate & Cosign. Boost productivity & security for your pipelines."
 date: 2025-01-29T00:00:00+00:00

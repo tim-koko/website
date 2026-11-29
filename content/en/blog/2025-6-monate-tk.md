@@ -1,5 +1,6 @@
 ---
 title: "Working at tim&koko – A Look Back After Six Months"
+seoTitle: "Working at tim&koko: Six Months In"
 slug: "6-monate-tk"
 description: "Behind the scenes: Marie recaps her first 6 months at tim&koko. Learn more about our culture, team spirit, and current job openings."
 date: 2025-09-11T00:00:00+00:00

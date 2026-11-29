@@ -1,5 +1,6 @@
 ---
 title: "Auto-Instrumentierung von Java-Applikationen mit dem OpenTelemetry Operator in Kubernetes"
+seoTitle: "Java Auto-Instrumentierung mit OpenTelemetry"
 slug: "otel-autoinstrumentation"
 description: "Automatisiere dein Monitoring: Java-Apps in Kubernetes mit dem OpenTelemetry Operator instrumentieren – ohne Code-Anpassung. Jetzt Anleitung lesen!"
 date: 2025-07-31T00:00:00+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Willkommen im Kubernetes-Hotel: Wie Container-Orchestrierung wirklich funktioniert"
+seoTitle: "Das Kubernetes-Hotel: Orchestrierung erklärt"
 slug: "kubernetes-hotel"
 description: "Kubernetes verständlich erklärt: Pods, Nodes, GitOps & Security am Beispiel eines vollautomatisierten Hotels. Container-Orchestrierung ohne Fachchinesisch."
 date: 2026-07-08T00:00:00+00:00

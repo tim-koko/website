@@ -1,5 +1,6 @@
 ---
 title: "What is Argo Workflows? And why it can be compared to an automated production line"
+seoTitle: "What is Argo Workflows? Workflows on Kubernetes"
 slug: "argoworkflows-what-is"
 description: "What is Argo Workflows? Orchestrate multi-step processes & DAGs directly on Kubernetes: architecture, a YAML example & typical use cases explained."
 date: 2026-10-07T00:00:00+00:00

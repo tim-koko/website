@@ -1,5 +1,6 @@
 ---
 title: "Observability mit OpenTelemetry: Ein Kubernetes-nativer Ansatz"
+seoTitle: "Observability mit OpenTelemetry in Kubernetes"
 slug: "opentelemetry-introduction"
 description: "Observability im Jahr 2025: Warum OpenTelemetry für Kubernetes unverzichtbar ist. Logs, Metriken & Traces vereint. Zum Intro-Guide!"
 date: 2025-03-01T00:00:00+00:00

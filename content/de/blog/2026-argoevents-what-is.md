@@ -1,5 +1,6 @@
 ---
 title: "Was ist Argo Events? Und warum es sich mit einem Bewegungsmelder vergleichen lässt"
+seoTitle: "Was ist Argo Events? Event-Driven Kubernetes"
 slug: "argoevents-what-is"
 description: "Was ist Argo Events? Ereignisgesteuerte Automatisierung auf Kubernetes erklärt: die 4 Bausteine, ein Webhook-Beispiel & typische Anwendungsfälle."
 date: 2026-09-09T00:00:00+00:00

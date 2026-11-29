@@ -1,5 +1,6 @@
 ---
 title: "Arbeiten bei tim&koko - Ein Rückblick nach sechs Monaten"
+seoTitle: "Arbeiten bei tim&koko: Rückblick nach 6 Monaten"
 slug: "6-monate-tk"
 description: "Ein Blick hinter die Kulissen: Marie zieht Fazit nach 6 Monaten bei tim&koko. Erfahre mehr über unsere Kultur, den Team-Spirit & offene Jobs."
 date: 2025-09-11T00:00:00+00:00

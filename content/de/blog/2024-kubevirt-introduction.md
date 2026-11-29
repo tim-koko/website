@@ -1,5 +1,6 @@
 ---
 title: "KubeVirt Journey - Einführung in die Verwaltung von virtuellen Maschinen in Kubernetes"
+seoTitle: "KubeVirt Journey: VMs in Kubernetes verwalten"
 slug: "kubevirt-introduction"
 description: "Einführung in KubeVirt: Betreibe VMs direkt auf Kubernetes. Lerne die Architektur & Konzepte kennen und verbinde klassische IT mit Cloud Native."
 date: 2024-09-09T00:00:00+00:00
