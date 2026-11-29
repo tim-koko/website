@@ -34,3 +34,6 @@ jobs:
 
     - name: Validate generated HTML
       run: npm run lint:html
+
+    - name: Check SEO page titles (max. 60 characters)
+      run: npm run lint:seo
