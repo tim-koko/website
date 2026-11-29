@@ -31,8 +31,8 @@ tim&koko repos are cloned next to each other (`../<repo>`). If one is missing lo
 
 | Repo | Visibility | What's there |
 | --- | --- | --- |
-| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and confidentiality rules (`kommunikations-guidelines.md`) |
-| `../content-toolkit` | private | Claude skills for blog posts and LinkedIn posts, blog drafts (`drafts/blog/`) before they become a PR here, brand voice (`brand/brand-voice.md`) |
+| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`) |
+| `../content-toolkit` | private | Claude skills for blog posts and LinkedIn posts, blog drafts (`drafts/blog/`) before they become a PR here |
 | `../brand` | public | Brand guide brand.tim-koko.ch: logo, colours, typography, photography |
 
 If you change something here that the processes repo documents (front matter, CI checks, shortcodes, the publishing workflow), suggest the matching update to `../processes/prozesse/tk-operative-prozesse/marketing.md` in the same task.
