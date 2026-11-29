@@ -106,7 +106,7 @@ if (unknown.length) {
   console.error(
     "\nEvery third-party host receives the visitor's IP address. Before allowlisting it:" +
       "\n  1. describe it in the privacy policy (content/de/ and content/en/datenschutzerklaerung.md, new lastmod)," +
-      "\n  2. ask the privacy process owner to check the ADV register and the GDPR assessment" +
+      "\n  2. ask the privacy process owner to check the ADV register (adv-verzeichnis.md) and the GDPR assessment" +
       "\n     (../processes/prozesse/tk-support-prozesse/datenschutz.md)," +
       "\n  3. add the host with its purpose and privacy policy section to scripts/third-party-allowlist.json." +
       "\nOr load the resource from our own domain instead (e.g. self-host fonts and scripts).",

@@ -33,7 +33,7 @@ The privacy policy is `content/{de,en}/datenschutzerklaerung.md`. It currently c
 Any change that adds or changes processing of personal data needs, in the same PR:
 
 - the privacy policy updated in DE and EN, with a new `lastmod`
-- a note in the PR asking the owner of the privacy process to check the data processing agreement register (ADV-Verzeichnis) and the GDPR assessment in `../processes/prozesse/tk-support-prozesse/datenschutz.md`
+- a note in the PR asking the owner of the privacy process to check the data processing agreement register (`../processes/prozesse/tk-support-prozesse/adv-verzeichnis.md`) and the GDPR assessment in `../processes/prozesse/tk-support-prozesse/datenschutz.md`
 
 Examples: a new form or form field, a new third-party script, embed, font or CDN, analytics or tracking, a Netlify function that sends data to another service, a new newsletter tool or automation.
 
@@ -45,7 +45,7 @@ tim&koko repos are cloned next to each other (`../<repo>`). If one is missing lo
 
 | Repo | Visibility | What's there |
 | --- | --- | --- |
-| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`), data protection with ADV register, GDPR assessment and the yearly deletion of form submissions (`prozesse/tk-support-prozesse/datenschutz.md`) |
+| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`), data protection with GDPR assessment and the yearly deletion of form submissions (`prozesse/tk-support-prozesse/datenschutz.md`), register of data processors (`adv-verzeichnis.md`), rules for AI tools (`ki-tools.md`) |
 | `../content-toolkit` | private | Claude skills for blog posts and LinkedIn posts, blog drafts (`drafts/blog/`) before they become a PR here |
 | `../brand` | public | Brand guide brand.tim-koko.ch: logo, colours, typography, photography |
 
