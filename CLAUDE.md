@@ -25,17 +25,28 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
 - **Internal links** always use `relref`, never fixed URLs.
 - The full blog and reference process (front matter template, images, checklist) is in `../processes/prozesse/tk-operative-prozesse/marketing.md`. That file is the source of truth: read it there and don't copy it here.
 
+## Privacy
+
+The privacy policy is `content/{de,en}/datenschutzerklaerung.md`. It currently covers: forms via Netlify Forms with forwarding to Google Chat (`functions/submission-created.js`), newsletter sign-ups imported manually into Brevo, Umami analytics without cookies, YouTube embeds in privacy mode, and server logs.
+
+Any change that adds or changes processing of personal data needs, in the same PR:
+
+- the privacy policy updated in DE and EN, with a new `lastmod`
+- a note in the PR asking the owner of the privacy process to check the data processing agreement register (ADV-Verzeichnis) and the GDPR assessment in `../processes/prozesse/tk-support-prozesse/datenschutz.md`
+
+Examples: a new form or form field, a new third-party script, embed, font or CDN, analytics or tracking, a Netlify function that sends data to another service, a new newsletter tool or automation.
+
 ## Related repos
 
 tim&koko repos are cloned next to each other (`../<repo>`). If one is missing locally, read it with `gh api repos/tim-koko/<repo>/contents/<path>` and suggest cloning it next to this one.
 
 | Repo | Visibility | What's there |
 | --- | --- | --- |
-| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`) |
+| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and tone (`sprache-und-tonalitaet.md`), confidentiality (`kommunikations-guidelines.md`), data protection with ADV register, GDPR assessment and the yearly deletion of form submissions (`prozesse/tk-support-prozesse/datenschutz.md`) |
 | `../content-toolkit` | private | Claude skills for blog posts and LinkedIn posts, blog drafts (`drafts/blog/`) before they become a PR here |
 | `../brand` | public | Brand guide brand.tim-koko.ch: logo, colours, typography, photography |
 
-If you change something here that the processes repo documents (front matter, CI checks, shortcodes, the publishing workflow), suggest the matching update to `../processes/prozesse/tk-operative-prozesse/marketing.md` in the same task.
+If you change something here that the processes repo documents (front matter, CI checks, shortcodes, the publishing workflow, forms or third-party services), suggest the matching update to `../processes/prozesse/tk-operative-prozesse/marketing.md` or `../processes/prozesse/tk-support-prozesse/datenschutz.md` in the same task.
 
 ## Keeping this file current
 
