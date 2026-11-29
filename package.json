@@ -20,7 +20,7 @@
     "build:preview": "npm run build -D -F",
     "clean": "shx rm -rf public resources",
     "clean:install": "shx rm -rf package-lock.json node_modules ",
-    "lint": "npm run -s lint:scripts && npm run -s lint:styles && npm run -s lint:markdown",
+    "lint": "npm run -s lint:scripts && npm run -s lint:styles && npm run -s lint:markdown && npm run -s lint:images",
     "lint:scripts": "eslint assets/js config functions",
     "lint:styles": "stylelint \"assets/scss/**/*.{css,sass,scss,sss,less}\"",
     "lint:markdown": "markdownlint-cli2 \"*.md\" \"content/**/*.md\"",
@@ -35,7 +35,9 @@
     "copy:katex-fonts": "shx cp ./node_modules/katex/dist/fonts/* ./static/fonts/",
     "version": "auto-changelog -p && git add CHANGELOG.md",
     "lint:html": "html-validate \"public/**/*.html\"",
-    "lint:seo": "node scripts/check-seo-titles.mjs public"
+    "lint:seo": "node scripts/check-seo-titles.mjs public",
+    "lint:images": "node scripts/image-metadata.mjs",
+    "images:strip": "node scripts/image-metadata.mjs --fix"
   },
   "devDependencies": {
     "@babel/cli": "^8.0.6",
@@ -49,6 +51,7 @@
     "autoprefixer": "^10.7.0",
     "bootstrap": "^5.3",
     "eslint": "^10.14.0",
+    "exiftool-vendored": "39.3.0",
     "globals": "^17.14.0",
     "gonzales-pe": "^4.3.0",
     "html-validate": "^11.22.1",
