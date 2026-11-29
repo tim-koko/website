@@ -1,5 +1,6 @@
 ---
 title: "Home Lab #3: Talos per PXE und der Stromtrenn-Test"
+seoTitle: "Home Lab #3: Talos per PXE und Stromtrenn-Test"
 slug: "homelab-pxe-talos-install"
 description: "Talos Linux per PXE auf Bare Metal installieren, ohne Monitor: Netzwerk-Boot debuggen mit tcpdump, Hardware-Check und warum der Stromtrenn-Test dazugehört."
 date: 2027-02-16T00:00:00+00:00

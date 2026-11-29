@@ -1,5 +1,6 @@
 ---
 title: "Home Lab #1: Five used mini PCs, one Kubernetes cluster"
+seoTitle: "Home Lab #1: 5 mini PCs, one Kubernetes cluster"
 slug: "homelab-hardware-bios"
 description: "Kubernetes home lab with Talos Linux on five Lenovo mini PCs: choosing the hardware, BIOS update, BIOS settings and network, and what I learned from it."
 date: 2027-01-19T00:00:00+00:00

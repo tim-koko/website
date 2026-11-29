@@ -1,5 +1,6 @@
 ---
 title: "Home Lab #3: Talos via PXE and the pull-the-plug test"
+seoTitle: "Home Lab #3: Talos via PXE, pull-the-plug test"
 slug: "homelab-pxe-talos-install"
 description: "Installing Talos Linux on bare metal via PXE without a monitor: debugging network boot with tcpdump, a hardware check and why the pull-the-plug test belongs in."
 date: 2027-02-16T00:00:00+00:00
