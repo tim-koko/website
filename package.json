@@ -36,6 +36,7 @@
     "version": "auto-changelog -p && git add CHANGELOG.md",
     "lint:html": "html-validate \"public/**/*.html\"",
     "lint:seo": "node scripts/check-seo-titles.mjs public",
+    "lint:third-party": "node scripts/check-third-party.mjs public",
     "lint:images": "node scripts/image-metadata.mjs",
     "images:strip": "node scripts/image-metadata.mjs --fix"
   },
