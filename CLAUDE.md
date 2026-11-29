@@ -1,0 +1,42 @@
+# tim-koko.ch website
+
+Hugo site for <https://tim-koko.ch>. German is the default language (no URL prefix, `content/de/`), English lives under `/en/` (`content/en/`). Netlify builds and deploys `main`; every PR gets a deploy preview.
+
+This repo is **public**. Commits, PRs, issues and this file must not contain internal information: no client names without approval, no internal process details, no personal data. Internal context lives in the private repos listed below.
+
+## Commands
+
+- Install with `npm ci`. Hugo comes from npm (`hugo-extended`), so always use `npm run start` (dev server) and `npm run build`. Never use a globally installed `hugo`: it is usually older and lacks Dart Sass. In a worktree or fresh checkout run `npm ci` too, don't symlink `node_modules` (Hugo's security policy blocks it).
+- Ask before starting the dev server; people often run it themselves.
+- Checks, the same as CI (`.github/workflows/node.js-ci.yml`):
+  - `npm test`: ESLint, Stylelint, markdownlint, image metadata (`npm run lint:images`)
+  - `npm run build && npm run lint:html`: html-validate on `public/`, including non-empty `alt` on every `<img>`
+  - `npm run lint:seo`: every `<title>` is 60 characters or less
+- Drafts and future-dated posts are not built by default. Add `-- -D -F` to the build to check them too.
+
+## Content rules
+
+- **Always update both languages.** Every change in `content/de/` or `data/de/` gets the same change in `content/en/` or `data/en/`: text, images, alt texts, captions. Per-language images live in `content/{de,en}/blog/images/`. `assets/` is shared and needs only one change.
+- **`seoTitle`:** if `title` is longer than 49 characters, add a `seoTitle` of 49 characters or less in both languages, with the main keyword first. It only replaces the `<title>` tag; the H1 and social titles keep `title`.
+- **`description`** is required on every page.
+- **Alt texts:** `custom-image` takes the alt text as its third parameter. Teaser and header images use the page title automatically.
+- **`lastmod`:** set it to today's date on any change to an existing page, even if you only change `seoTitle`, a description or an alt text. After each production deploy, `functions/deploy-succeeded.js` reports pages with a `lastmod` from the last 7 days to IndexNow (Bing). Pages without a new `lastmod` are not reported.
+- **Image metadata:** new images must not carry GPS position, names, camera serials or similar. Run `npm run images:strip -- <file>` on every new photo or graphic before committing; `npm test` (CI) fails otherwise. The strip keeps pixels, colour profile, orientation and the copyright notice of licensed photos. Also check the image itself: no people who haven't agreed, no serial numbers, MAC addresses or licence keys in screenshots.
+- **Internal links** always use `relref`, never fixed URLs.
+- The full blog and reference process (front matter template, images, checklist) is in `../processes/prozesse/tk-operative-prozesse/marketing.md`. That file is the source of truth: read it there and don't copy it here.
+
+## Related repos
+
+tim&koko repos are cloned next to each other (`../<repo>`). If one is missing locally, read it with `gh api repos/tim-koko/<repo>/contents/<path>` and suggest cloning it next to this one.
+
+| Repo | Visibility | What's there |
+| --- | --- | --- |
+| `../processes` | private | Marketing process with the blog/reference workflow and SEO rules (`prozesse/tk-operative-prozesse/marketing.md`), language and confidentiality rules (`kommunikations-guidelines.md`) |
+| `../content-toolkit` | private | Claude skills for blog posts and LinkedIn posts, blog drafts (`drafts/blog/`) before they become a PR here, brand voice (`brand/brand-voice.md`) |
+| `../brand` | public | Brand guide brand.tim-koko.ch: logo, colours, typography, photography |
+
+If you change something here that the processes repo documents (front matter, CI checks, shortcodes, the publishing workflow), suggest the matching update to `../processes/prozesse/tk-operative-prozesse/marketing.md` in the same task.
+
+## Keeping this file current
+
+This file is the team's shared memory for this repo. When you learn a lasting convention for this repo, suggest adding it here through a PR instead of only saving it to your local memory. Personal or temporary notes, such as the status of open PRs, stay in local memory.
