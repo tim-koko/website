@@ -1,5 +1,6 @@
 ---
 title: "Rethinking Market Data Monitoring: Enhanced Operational Security and Cost Reduction with Prometheus at a Swiss Bank"
+seoTitle: "Market Data Monitoring with Prometheus at a Bank"
 slug: "marktdaten-monitoring-with-prometheus"
 description: "Rethinking market data monitoring: We implemented Prometheus on OpenShift for a Swiss bank. Enhanced stability, lower costs. Read the success story!"
 date: 2025-03-13T00:00:00+00:00

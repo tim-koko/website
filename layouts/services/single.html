@@ -4,7 +4,7 @@
 
   {{ with .Params.image }}
       <div class="mb-10 mb-lg-20">
-        {{- partial "img" (dict "page" $.Page "src" (.) "width" 2400   "alt" "" ) }}
+        {{- partial "img" (dict "page" $.Page "src" (.) "width" 2400   "alt" $.Title ) }}
       </div>
   {{ end }}
 

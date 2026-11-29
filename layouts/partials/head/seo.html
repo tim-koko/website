@@ -13,7 +13,8 @@
 {{ if .IsHome -}}
   <title>{{ .Site.Params.title }} {{ .Site.Params.titleSeparator }} {{ .Site.Params.titleAddition }}</title>
 {{ else -}}
-  <title>{{ .Title }} {{ .Site.Params.titleSeparator }} {{ .Site.Params.title }}</title>
+  {{- /* Optional seoTitle front matter keeps the <title> short (<~60 chars) while the H1 stays descriptive */}}
+  <title>{{ .Params.seoTitle | default .Title }} {{ .Site.Params.titleSeparator }} {{ .Site.Params.title }}</title>
 {{ end -}}
 
 {{ with .Description -}}

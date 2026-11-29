@@ -1,5 +1,6 @@
 ---
 title: "Cloud Native Day Zurich – A Look Behind the Scenes"
+seoTitle: "Cloud Native Day Zurich: Behind the Scenes"
 slug: "cnz-hinter-kulissen"
 description: "Behind the scenes of Cloud Native Day Zurich: How our team organizes the event. Community, passion & teamwork. Read the backstage report."
 date: 2025-10-21T00:00:00+00:00

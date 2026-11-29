@@ -1,5 +1,6 @@
 ---
 title: "Protecting Your Software Supply Chain: Security from Source to Deployment"
+seoTitle: "Securing Your Software Supply Chain"
 slug: "supply-chain-security-01"
 description: "Secure your software supply chain: From code to deployment. Learn about SLSA, Sigstore, and how to sign container images with Cosign."
 date: 2024-09-29T14:00:00+00:00

@@ -105,7 +105,7 @@
       {{ if .img }} 
       <div class="div" data-scroll>
         <div class="cloud-img position-relative top-0 left-0" data-speed="0">
-        {{- partial "img" (dict "page" . "src" (.img) "width" 800  "alt" "" "loading" "lazy") }}
+        {{- partial "img" (dict "page" . "src" (.img) "width" 800  "alt" (.alt | default "tim&koko Team") "loading" "lazy") }}
         </div>
       </div>
       {{ end }}

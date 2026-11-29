@@ -1,5 +1,6 @@
 ---
 title: "Level Up Your Serverless Game: 10 Stolperfallen und wie du sie vermeidest"
+seoTitle: "Serverless: 10 Stolperfallen und Lösungen"
 slug: "serverless"
 description: "Serverless meistern: 10 typische Stolperfallen von Logging bis Security vermeiden. Ein Praxis-Guide für bessere AWS Lambda Functions. Jetzt lesen!"
 date: 2025-10-09T00:00:00+00:00

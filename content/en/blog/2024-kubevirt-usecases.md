@@ -1,5 +1,6 @@
 ---
 title: "KubeVirt Journey - Potential and use cases of KubeVirt"
+seoTitle: "KubeVirt Journey: Potential and Use Cases"
 slug: "kubevirt-usecases"
 description: "Unlock KubeVirt's potential: Modernize infrastructure and workflows. From legacy app migration to utilizing specialized hardware in Kubernetes."
 date: 2024-11-21T00:00:00+00:00

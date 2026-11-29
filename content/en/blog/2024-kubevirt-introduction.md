@@ -1,5 +1,6 @@
 ---
 title: "KubeVirt Journey - Introduction to the Management of Virtual Machines on Kubernetes"
+seoTitle: "KubeVirt Journey: Managing VMs on Kubernetes"
 slug: "kubevirt-introduction"
 description: "Intro to KubeVirt: Run VMs alongside containers on Kubernetes. Learn the architecture, concepts, and how it bridges the gap between old and new."
 date: 2024-09-09T00:00:00+00:00

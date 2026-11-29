@@ -212,8 +212,8 @@
   <div class="row gy-5 mb-12 mb-lg-8 position-relative" data-scroll>
     <div class="col-md-6 {{ if .Params.img_border }} needsborder {{ end }}">
 
-      {{with .Params.post_img }}
-          {{- partial "img" (dict "page" $.Page "src" . "width" 616 "process" "fill 1200x800"  "alt" "" "loading" "lazy") }}
+      {{ $teaser := . }}{{with .Params.post_img }}
+          {{- partial "img" (dict "page" $.Page "src" . "width" 616 "process" "fill 1200x800"  "alt" $teaser.Title "loading" "lazy") }}
      {{ end }}
  
      </div>
@@ -248,7 +248,7 @@
       <div class="lead"><span>{{ .text }}</span></div>
     </div>
       <div class="col-lg-8 ps-10 ps-lg-5 mx-lg-auto" data-scroll>
-        {{- partial "img" (dict "page" $.Page "src" .img "width" 833 "process" "resize 1666x"  "alt" "" "loading" "lazy") }}
+        {{- partial "img" (dict "page" $.Page "src" .img "width" 833 "process" "resize 1666x"  "alt" (.alt | default "tim&koko Team") "loading" "lazy") }}
       </div>
     <div class="position-relative pb-20">
       <div class="floaters me-30 mt-20 me-lg-0 mt-lg-10">

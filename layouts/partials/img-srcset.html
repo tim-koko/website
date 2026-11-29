@@ -1,6 +1,6 @@
 {{ $image := resources.Get .img  }}
 {{ $size := .size   }}
-{{ $alt := .alt   }}
+{{ $alt := .alt | default page.Title }}
 {{ $lazy := .lazy   }}
 
 <picture>

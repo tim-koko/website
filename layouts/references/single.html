@@ -3,7 +3,7 @@
 
   {{with .Params.post_img }}
   <div class="mb-4 mb-lg-8 {{ if page.Params.img_border }} needsborder {{ end }}">
-    {{- partial "img" (dict "page" $.Page "src" . "width" 2400   "alt" "" ) }}
+    {{- partial "img" (dict "page" $.Page "src" . "width" 2400   "alt" $.Title ) }}
   </div>
   {{ end }}
 

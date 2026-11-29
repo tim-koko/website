@@ -1,5 +1,6 @@
 ---
 title: "Von der Idee bis ans Nordkap: Wie man als Founder mehrere Monate Pause macht, ohne dass das Business stehen bleibt"
+seoTitle: "Founder-Pause: Monate weg, Business läuft"
 slug: "founder-pause"
 description: "Mit dem Velo ans Nordkap: Wie Sarah & Thömu als Founder monatelang Pause machten, ohne dass tim&koko stillstand. Übergaben, Finanzierung & Learnings."
 date: 2026-11-05T00:00:00+00:00

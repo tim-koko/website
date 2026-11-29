@@ -1,5 +1,6 @@
 ---
 title: "Shared goals, shared path: our tim&koko summer workshop"
+seoTitle: "Our tim&koko Summer Workshop"
 slug: "tim-koko-sommerworkshop"
 description: "Shared goals, shared path: Insights from our summer workshop. Teambuilding, values, and our vision for 2029. How we grow together as a team."
 date: 2024-08-08T00:00:00+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Baloise – Distributed Tracing Platform PoC based on OpenTelemetry and Grafana Tempo"
+seoTitle: "Baloise – Distributed Tracing with OpenTelemetry"
 slug: "baloise-distributed-tracing-plattform-poc-auf-basis-von-opentelemetry-und-grafana-tempo"
 description: "Distributed tracing for Baloise: a PoC with OpenTelemetry & Grafana Tempo on OpenShift as an open source alternative to proprietary tools. Read the story!"
 lead: "Cloud Native Tracing for Baloise: Successful PoC using OpenTelemetry & Grafana Tempo. A scalable alternative to proprietary tools. See the results!"

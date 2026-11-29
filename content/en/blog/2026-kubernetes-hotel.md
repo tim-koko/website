@@ -1,5 +1,6 @@
 ---
 title: "Welcome to the Kubernetes Hotel: How Container Orchestration Really Works"
+seoTitle: "The Kubernetes Hotel: Orchestration Explained"
 slug: "kubernetes-hotel"
 description: "Kubernetes explained simply: pods, nodes, GitOps & security, illustrated by a fully automated hotel. Container orchestration without the jargon."
 date: 2026-07-08T00:00:00+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Kubernetes Operators and Custom Resources: Simplifying Complexity"
+seoTitle: "Kubernetes Operators and Custom Resources"
 slug: "operators-custom-resources"
 description: "Understanding Kubernetes: How Operators & Custom Resources (CRDs) automate complex apps. A deep dive into the OpenTelemetry Operator."
 date: 2025-03-11T00:00:00+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Wir sind tim&koko – neuer Name, die gleichen Köpfe"
+seoTitle: "Wir sind tim&koko – neuer Name, gleiche Köpfe"
 slug: "tim-koko"
 description: "Wir sind tim&koko: Neuer Name, gleiches Team. Warum wir uns umbenannt haben und was Tim Berners-Lee & Koko damit zu tun haben. Hallo Cloud!"
 date: 2024-05-30T00:00:00+00:00

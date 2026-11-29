@@ -1,5 +1,6 @@
 ---
 title: "Understanding OpenTelemetry Collectors in Kubernetes"
+seoTitle: "OpenTelemetry Collectors in Kubernetes"
 slug: "otel-collector"
 description: "Central telemetry collection: The OpenTelemetry Collector in Kubernetes explained. Learn how to efficiently collect logs, metrics & traces."
 date: 2025-05-08T00:00:00+00:00

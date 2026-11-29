@@ -1,5 +1,6 @@
 ---
 title: "Das Experiment „Weltreise“ ist geglückt – Warum es sich lohnt, Top-Talenten die Welt zu Füssen zu legen"
+seoTitle: "Work from Anywhere: Experiment Weltreise"
 slug: "work-from-anywhere"
 description: "Weltreise statt Kündigung: Wie Marie mit 20 % Pensum von unterwegs für tim&koko weiterarbeitete – und warum flexible Modelle Top-Talente halten."
 date: 2026-06-05T00:00:00+00:00
