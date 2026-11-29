@@ -39,6 +39,14 @@ Examples: a new form or form field, a new third-party script, embed, font or CDN
 
 CI enforces the third-party part: `npm run lint:third-party` fails when the built site loads a host that isn't in `scripts/third-party-allowlist.json`. Add a host there only together with the privacy policy update, with its purpose and the policy section. Prefer self-hosting (fonts, scripts) over adding a host.
 
+## Data and AI tools
+
+The team's rules for AI tools are in the private processes repo. When it is checked out next to this repo, they are loaded here:
+
+@../processes/prozesse/tk-support-prozesse/ki-tools.md
+
+Without access to it, at least: never put secrets (passwords, tokens, keys) into prompts, files or commits, and nothing internal or confidential into this public repo.
+
 ## Related repos
 
 tim&koko repos are cloned next to each other (`../<repo>`). If one is missing locally, read it with `gh api repos/tim-koko/<repo>/contents/<path>` and suggest cloning it next to this one.
