@@ -1,6 +1,6 @@
 <div class="col-sm-6 col-xl  d-flex flex-column mb-5 position-relative {{ if .Params.img_border }} needsborder {{ end }}">
   {{ with .Params.post_img }}
-          {{- partial "img" (dict "page" $.Page "src" . "width" 616 "process" "fill 1200x800"  "alt" "" "loading" "lazy") }}
+          {{- partial "img" (dict "page" $.Page "src" . "width" 616 "process" "fill 1200x800"  "alt" $.Title "loading" "lazy") }}
 
   {{ end }}
 

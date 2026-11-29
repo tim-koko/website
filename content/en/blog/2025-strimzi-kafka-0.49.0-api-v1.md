@@ -1,5 +1,6 @@
 ---
 title: "Strimzi 0.49.0 introduces new stable v1 API version of Strimzi CRDs"
+seoTitle: "Strimzi 0.49.0: New stable v1 API for CRDs"
 slug: "strimzi-kafka-0.49.0-api-v1"
 description: "Strimzi 0.49.0 is here: The stable v1 API for Kafka on Kubernetes. All info on changes, KRaft support & the upgrade process."
 date: 2025-11-21T00:00:00+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Kafka OAuth 2 Authentifizierung mit Strimzi und Keycloak - Teil 1"
+seoTitle: "Kafka OAuth 2 mit Strimzi und Keycloak – Teil 1"
 slug: "strimzi-kafka-oauth-keycloak-authentication"
 description: "Kafka OAuth 2 mit Strimzi & Keycloak, Teil 1: Authentifizierung für Multi-Tenant-Cluster einrichten – von Listenern über Tenant-Clients bis zum Test."
 date: 2026-03-31T00:00:00+00:00

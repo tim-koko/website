@@ -1,5 +1,6 @@
 ---
 title: "What is KubeVirt? Run Virtual Machines on Kubernetes like containers"
+seoTitle: "What is KubeVirt? Run VMs on Kubernetes"
 slug: "kubevirt-whatis"
 description: "What is KubeVirt? Run virtual machines on Kubernetes just like containers: core concepts, your first VM & when KubeVirt is the right choice."
 date: 2026-01-26T00:00:00+00:00
