@@ -12,6 +12,7 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
   - `npm test`: ESLint, Stylelint, markdownlint, image metadata (`npm run lint:images`)
   - `npm run build && npm run lint:html`: html-validate on `public/`, including non-empty `alt` on every `<img>`
   - `npm run lint:seo`: every `<title>` is 60 characters or less
+  - `npm run lint:third-party`: the site loads only third-party hosts listed in `scripts/third-party-allowlist.json` (build with `HUGO_UMAMI_CODE=true` to include the analytics script, as in production)
 - Drafts and future-dated posts are not built by default. Add `-- -D -F` to the build to check them too.
 
 ## Content rules
@@ -35,6 +36,8 @@ Any change that adds or changes processing of personal data needs, in the same P
 - a note in the PR asking the owner of the privacy process to check the data processing agreement register (ADV-Verzeichnis) and the GDPR assessment in `../processes/prozesse/tk-support-prozesse/datenschutz.md`
 
 Examples: a new form or form field, a new third-party script, embed, font or CDN, analytics or tracking, a Netlify function that sends data to another service, a new newsletter tool or automation.
+
+CI enforces the third-party part: `npm run lint:third-party` fails when the built site loads a host that isn't in `scripts/third-party-allowlist.json`. Add a host there only together with the privacy policy update, with its purpose and the policy section. Prefer self-hosting (fonts, scripts) over adding a host.
 
 ## Related repos
 
