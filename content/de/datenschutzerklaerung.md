@@ -3,7 +3,7 @@ title: "Datenschutzerklärung"
 description: "Deine Privatsphäre ist uns wichtig. Hier informieren wir dich transparent, wie wir deine Daten schützen und verarbeiten. Unsere Datenschutzerklärung."
 lead: ""
 date: 2022-05-28T00:00:00+00:00
-lastmod: 2026-11-25T00:00:00+00:00
+lastmod: 2026-11-29T00:00:00+00:00
 draft: false
 images: []
 Sitemap:
@@ -178,12 +178,13 @@ Folgende Kategorien von Empfänger können Personendaten von uns erhalten:
 Mit Dienstleistern, die in unserem Auftrag Personendaten bearbeiten, schliessen wir Verträge, die diese verpflichten, den Datenschutz zu gewährleisten. Für den Betrieb dieser Webseite setzen wir insbesondere folgende Dienstleister ein:
 
 * **Netlify, Inc., USA**: Hosting der Webseite, Server-Logfiles, Speicherung von Formulareinträgen (Netlify Forms);
-* **Google LLC, USA** (bzw. Google Ireland Ltd., Irland): Google Workspace für E-Mail, Kalender, Videokonferenzen (Google Meet) und interne Kommunikation, einschliesslich der Weiterleitung von Formulareinträgen an Google Chat; Einbettung von YouTube-Videos (siehe Ziff. 9.2);
+* **Google LLC, USA** (bzw. Google Ireland Ltd., Irland): Google Workspace für E-Mail, Kalender, Videokonferenzen (Google Meet), interne Kommunikation und KI-Funktionen (Gemini), einschliesslich der Weiterleitung von Formulareinträgen an Google Chat; Einbettung von YouTube-Videos (siehe Ziff. 9.2);
 * **GitHub, Inc., USA**: Projekt- und Aufgabenverwaltung, einschliesslich der Bearbeitung von Anfragen;
 * **Umami Software, Inc., USA**: cookiefreie Webanalyse, Datenspeicherung in Frankfurt, Deutschland (siehe Ziff. 9);
 * **Sendinblue SAS (Brevo), Frankreich**: Versand des Newsletters (siehe Ziff. 3.7);
-* **bexio AG, Schweiz**: Verwaltung von Kundenkontakten (CRM) und Buchhaltung.
-{{% comment %}}INFO (Stand 11/2026, gemäss eigenen Angaben der Anbieter): Netlify, Google und GitHub sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert. Umami ist nicht zertifiziert; Übermittlung gestützt auf EU-Standardvertragsklauseln im Umami-DPA (https://umami.is/dpa). Offizielle Liste: https://www.dataprivacyframework.gov/list{{% /comment %}}
+* **bexio AG, Schweiz**: Verwaltung von Kundenkontakten (CRM) und Buchhaltung;
+* **Anthropic Ireland, Limited, Irland** (mit Bearbeitung durch Anthropic, PBC, USA): KI-Assistent Claude für interne Arbeiten wie Texte, Dokumentation und Softwareentwicklung.
+{{% comment %}}INFO (Stand 11/2026, gemäss eigenen Angaben der Anbieter): Netlify, Google und GitHub sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert. Umami ist nicht zertifiziert; Übermittlung gestützt auf EU-Standardvertragsklauseln im Umami-DPA (https://umami.is/dpa). Anthropic ist gemäss Drittquellen nicht zertifiziert (auf der offiziellen Liste prüfen); der DPA stützt sich auf die EU-Standardvertragsklauseln mit Schweizer Zusatz. Vertragspartnerin für Schweizer Kund:innen ist Anthropic Ireland, Limited. Offizielle Liste: https://www.dataprivacyframework.gov/list{{% /comment %}}
 
 Personendaten können somit auch in die USA übermittelt werden. Die USA gelten gemäss Bundesrat für Unternehmen, die unter dem Swiss-U.S. Data Privacy Framework zertifiziert sind, als Staat mit angemessenem Datenschutz. Bei Empfängern ohne eine solche Zertifizierung oder in anderen Staaten ohne angemessenes Datenschutzniveau stützen wir die Übermittlung auf die vom EDÖB anerkannten Standardvertragsklauseln der EU-Kommission oder auf eine gesetzliche Ausnahme (z.B. Ihre Einwilligung oder die Abwicklung eines Vertrages mit Ihnen).
 

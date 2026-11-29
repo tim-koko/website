@@ -3,7 +3,7 @@ title: "Privacy Policy"
 description: "Your privacy matters to us. Learn transparently how we protect, process, and use your personal data. Read our full Privacy Policy here."
 lead: ""
 date: 2022-05-28T00:00:00+00:00
-lastmod: 2026-11-25T00:00:00+00:00
+lastmod: 2026-11-29T00:00:00+00:00
 draft: false
 images: []
 Sitemap:
@@ -178,12 +178,13 @@ The following categories of recipients may receive personal data from us:
 We conclude contracts with service providers who process personal data on our behalf, obliging them to guarantee data protection. To operate this website, we use in particular the following service providers:
 
 * **Netlify, Inc., USA**: website hosting, server log files, storage of form submissions (Netlify Forms);
-* **Google LLC, USA** (or Google Ireland Ltd., Ireland): Google Workspace for e-mail, calendar, video conferencing (Google Meet) and internal communication, including the forwarding of form submissions to Google Chat; embedding of YouTube videos (see Section 9.2);
+* **Google LLC, USA** (or Google Ireland Ltd., Ireland): Google Workspace for e-mail, calendar, video conferencing (Google Meet), internal communication and AI features (Gemini), including the forwarding of form submissions to Google Chat; embedding of YouTube videos (see Section 9.2);
 * **GitHub, Inc., USA**: project and task management, including the handling of enquiries;
 * **Umami Software, Inc., USA**: cookie-free web analytics, data stored in Frankfurt, Germany (see Section 9);
 * **Sendinblue SAS (Brevo), France**: sending of the newsletter (see Section 3.7);
-* **bexio AG, Switzerland**: management of customer contacts (CRM) and accounting.
-{{% comment %}}INFO (as of 11/2026, per the providers' own statements): Netlify, Google and GitHub are certified under the Swiss-U.S. Data Privacy Framework. Umami is not certified; transfers rely on the EU Standard Contractual Clauses in the Umami DPA (https://umami.is/dpa). Official list: https://www.dataprivacyframework.gov/list{{% /comment %}}
+* **bexio AG, Switzerland**: management of customer contacts (CRM) and accounting;
+* **Anthropic Ireland, Limited, Ireland** (with processing by Anthropic, PBC, USA): AI assistant Claude for internal work such as texts, documentation and software development.
+{{% comment %}}INFO (as of 11/2026, per the providers' own statements): Netlify, Google and GitHub are certified under the Swiss-U.S. Data Privacy Framework. Umami is not certified; transfers rely on the EU Standard Contractual Clauses in the Umami DPA (https://umami.is/dpa). According to third-party sources, Anthropic is not certified (check the official list); its DPA relies on the EU Standard Contractual Clauses with a Swiss addendum. For Swiss customers, the contracting party is Anthropic Ireland, Limited. Official list: https://www.dataprivacyframework.gov/list{{% /comment %}}
 
 Personal data may therefore also be transferred to the USA. According to the Swiss Federal Council, the USA provides an adequate level of data protection for companies certified under the Swiss-U.S. Data Privacy Framework. For recipients without such certification, or in other countries without an adequate level of data protection, we base the transfer on the European Commission's Standard Contractual Clauses as recognized by the FDPIC, or on a statutory exception (e.g., your consent or the performance of a contract with you).
 
