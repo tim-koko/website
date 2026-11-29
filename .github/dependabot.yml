@@ -9,3 +9,8 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "daily"
+
+  - package-ecosystem: "github-actions" # keep workflow actions current (e.g. Node runtime deprecations)
+    directory: "/"
+    schedule:
+      interval: "weekly"
