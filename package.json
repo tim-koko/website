@@ -76,7 +76,7 @@
     "animejs": "^4.5.0",
     "headroom.js": "^0.12.0",
     "scroll-out": "^2.2.12",
-    "swiper": "^14.4.0",
+    "swiper": "^14.5.0",
     "swup": "^4.10.0"
   },
   "allowScripts": {
