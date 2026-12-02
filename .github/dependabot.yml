@@ -14,6 +14,26 @@ updates:
     # Security updates are not delayed.
     cooldown:
       default-days: 7
+    groups:
+      # Class A (tooling, only affects checks): one PR for all minor/patch updates.
+      # Keep in sync with the auto-merge list in .github/workflows/build-diff.yml.
+      tooling:
+        patterns:
+          - "eslint"
+          - "@eslint/*"
+          - "globals"
+          - "stylelint"
+          - "stylelint-*"
+          - "markdownlint-cli2"
+          - "html-validate"
+          - "exiftool-vendored"
+          - "auto-changelog"
+          - "shx"
+          - "gonzales-pe"
+          - "scss-parser"
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "github-actions" # keep workflow actions current (e.g. Node runtime deprecations)
     directory: "/"
@@ -21,3 +41,10 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      actions:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
