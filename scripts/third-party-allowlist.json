@@ -1,0 +1,15 @@
+{
+  "_comment": "Third-party hosts the website may load. Before adding a host: describe it in the privacy policy (content/{de,en}/datenschutzerklaerung.md) and ask the owner of the privacy process to check the ADV register and the GDPR assessment in ../processes/prozesse/tk-support-prozesse/datenschutz.md. See CLAUDE.md, section Privacy.",
+  "hosts": [
+    {
+      "host": "cloud.umami.is",
+      "purpose": "Umami web analytics script (cookie-free)",
+      "privacyPolicy": "Datenschutzerklärung Ziff. 9.1"
+    },
+    {
+      "host": "www.youtube-nocookie.com",
+      "purpose": "Embedded YouTube videos in privacy-enhanced mode (shortcode youtube)",
+      "privacyPolicy": "Datenschutzerklärung Ziff. 9.2"
+    }
+  ]
+}

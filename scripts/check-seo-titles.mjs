@@ -6,24 +6,24 @@
 //
 // Usage: node scripts/check-seo-titles.mjs [publicDir]  (run after `npm run build`)
 
-import { globSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { globSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const MAX_LENGTH = 60;
-const publicDir = process.argv[2] || "public";
+const publicDir = process.argv[2] || 'public';
 
-const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' };
 const decode = (s) =>
   s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
-    if (e[0] === "#") {
-      return String.fromCodePoint(e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
+    if (e[0] === '#') {
+      return String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
     }
     return named[e.toLowerCase()] ?? m;
   });
 
 const failures = [];
-for (const file of globSync("**/*.html", { cwd: publicDir })) {
-  const html = readFileSync(join(publicDir, file), "utf8");
+for (const file of globSync('**/*.html', { cwd: publicDir })) {
+  const html = readFileSync(join(publicDir, file), 'utf8');
   // Skip Hugo alias pages (meta refresh redirects)
   if (/http-equiv=["']?refresh/i.test(html)) continue;
   // Only the document title in <head>, not inline SVG <title> elements
@@ -40,7 +40,7 @@ if (failures.length) {
     console.error(`  ${[...title].length}  ${file}\n      ${title}`);
   }
   console.error(
-    `\nAdd a shorter "seoTitle" to the front matter of these pages (DE and EN).` +
+    '\nAdd a shorter "seoTitle" to the front matter of these pages (DE and EN).' +
       `\nThe site suffix " - tim&koko" takes 11 characters, so keep seoTitle at ${MAX_LENGTH - 11} characters or less.`
   );
   process.exit(1);

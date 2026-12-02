@@ -42,5 +42,17 @@ export default [
         }
       ]
     }
-  }
+  },
+
+  // 4. Node build/check scripts (scripts/*.mjs) use modern syntax such as top-level await
+  {
+    files: ['scripts/**/*.mjs'],
+    languageOptions: {
+      ecmaVersion: 'latest',
+      sourceType: 'module',
+      globals: {
+        ...globals.node,
+      },
+    },
+  },
 ];
