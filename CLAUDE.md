@@ -26,6 +26,20 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
 - **Internal links** always use `relref`, never fixed URLs.
 - The full blog and reference process (front matter template, images, checklist) is in `../processes/prozesse/tk-operative-prozesse/marketing.md`. That file is the source of truth: read it there and don't copy it here.
 
+## Dependency updates
+
+Dependabot opens update PRs after a 7-day cooldown (security updates immediately). The workflow `.github/workflows/build-diff.yml` builds the site from the base branch and from the PR in parallel and compares the generated `public/` folders; the result is in the job summary of every PR.
+
+Dependabot PRs are merged automatically only if they are not a major update, the generated site is identical, and every package is in class A or B:
+
+| Class | Packages | Auto-merge |
+| --- | --- | --- |
+| A: tooling, only affects checks | eslint, @eslint/*, globals, stylelint (+ configs), markdownlint-cli2, html-validate, exiftool-vendored, auto-changelog, shx, gonzales-pe, scss-parser, GitHub Actions | yes (minor/patch, grouped into one PR) |
+| B: build chain | hugo-extended, sass-embedded, postcss, postcss-cli, autoprefixer, purgecss, @babel/*, @thulite/images | yes, if the generated site is identical |
+| C: runs in the visitor's browser | swiper, swup (+ plugins), animejs, headroom.js, scroll-out, dotlottie-web, bootstrap, @popperjs/core, lazysizes, quicklink | no, check the deploy preview |
+
+A new dependency goes into one of the classes: add it to the list in `build-diff.yml` (A and B) and, for class A, to the `tooling` group in `.github/dependabot.yml`. Unlisted packages are never merged automatically.
+
 ## Privacy
 
 The privacy policy is `content/{de,en}/datenschutzerklaerung.md`. It currently covers: forms via Netlify Forms with forwarding to Google Chat (`functions/submission-created.js`), newsletter sign-ups imported manually into Brevo, Umami analytics without cookies, YouTube embeds in privacy mode, and server logs.

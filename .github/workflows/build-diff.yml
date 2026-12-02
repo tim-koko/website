@@ -1,0 +1,151 @@
+name: Build output diff
+
+# Builds the site twice in parallel, once from the base branch and once with
+# the PR applied, and compares the generated public/ folders. The result shows
+# in the job summary of every PR.
+#
+# For Dependabot PRs it also enables auto-merge when all of these hold:
+#   - not a major update
+#   - every updated package is in class A (tooling) or B (build chain) below,
+#     or the PR updates GitHub Actions
+#   - the generated site is byte-for-byte identical to the base branch
+# GitHub then merges once all required checks are green. Everything else
+# (class C runtime libraries, majors, any change in the output) waits for a
+# person. The classes are explained in CLAUDE.md, section "Dependency updates".
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build ${{ matrix.side }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        side: [base, pr]
+    steps:
+      - name: Check out ${{ matrix.side }}
+        uses: actions/checkout@v7
+        with:
+          # base: the base branch the PR merges into; pr: the merge result
+          ref: ${{ matrix.side == 'base' && github.event.pull_request.base.sha || '' }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site
+        run: npm run build
+        env:
+          # Same as production, so the analytics script is part of the output
+          HUGO_UMAMI_CODE: "true"
+
+      - name: Upload generated site
+        uses: actions/upload-artifact@v7
+        with:
+          name: public-${{ matrix.side }}
+          path: public/
+          retention-days: 3
+
+  compare:
+    name: Compare output
+    needs: build
+    runs-on: ubuntu-latest
+    outputs:
+      identical: ${{ steps.diff.outputs.identical }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: public-base
+          path: base
+      - uses: actions/download-artifact@v8
+        with:
+          name: public-pr
+          path: pr
+
+      - name: Compare generated sites
+        id: diff
+        run: |
+          changes=$(diff -rq base pr | sed -e 's|^Files base/\(.*\) and pr/.* differ$|changed: \1|' -e 's|^Only in base/*\(.*\): \(.*\)$|removed: \1/\2|' -e 's|^Only in pr/*\(.*\): \(.*\)$|added:   \1/\2|' | sed -E 's#^(removed: |added:   )/#\1#' || true)
+          count=$(printf '%s' "$changes" | grep -c . || true)
+          if [ "$count" -eq 0 ]; then
+            echo "identical=true" >> "$GITHUB_OUTPUT"
+            echo "### ✔ Generated site is identical to the base branch" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "identical=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "### $count file(s) differ from the base branch"
+              echo
+              echo "Expected for changes to content or layout. For dependency updates, check why the generated site changes."
+              echo
+              echo '```'
+              printf '%s\n' "$changes" | head -50
+              if [ "$count" -gt 50 ]; then echo "… and $((count - 50)) more"; fi
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "$count file(s) differ"
+
+  automerge:
+    name: Dependabot auto-merge
+    needs: compare
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Read Dependabot metadata
+        id: meta
+        uses: dependabot/fetch-metadata@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Decide and enable auto-merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          IDENTICAL: ${{ needs.compare.outputs.identical }}
+          UPDATE_TYPE: ${{ steps.meta.outputs.update-type }}
+          ECOSYSTEM: ${{ steps.meta.outputs.package-ecosystem }}
+          DEPENDENCIES: ${{ steps.meta.outputs.dependency-names }}
+        run: |
+          # Class A: tooling, only affects checks. Class B: build chain.
+          # Keep in sync with the "tooling" group in .github/dependabot.yml.
+          allowed='
+            eslint @eslint/* globals stylelint stylelint-* markdownlint-cli2
+            html-validate exiftool-vendored auto-changelog shx gonzales-pe scss-parser
+            hugo-extended sass-embedded postcss postcss-cli autoprefixer
+            @fullhuman/postcss-purgecss @babel/* @thulite/images
+          '
+          set -f  # patterns like @babel/* are globs for [[ ]], not file names
+          reason=""
+          if [ "$UPDATE_TYPE" = "version-update:semver-major" ]; then reason="major update"; fi
+          if [ "$IDENTICAL" != "true" ]; then reason="${reason:+$reason, }generated site differs"; fi
+          if [ "$ECOSYSTEM" != "github_actions" ]; then
+            IFS=',' read -ra deps <<< "$DEPENDENCIES"
+            for dep in "${deps[@]}"; do
+              dep=$(echo "$dep" | xargs)
+              ok=false
+              for pattern in $allowed; do
+                # shellcheck disable=SC2053
+                [[ "$dep" == $pattern ]] && ok=true && break
+              done
+              $ok || reason="${reason:+$reason, }$dep is not on the auto-merge list"
+            done
+          fi
+          if [ -n "$reason" ]; then
+            echo "Not auto-merging: $reason"
+            echo "### Auto-merge not enabled: $reason" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh pr merge --auto --squash "$PR_URL"
+          echo "### ✔ Auto-merge enabled, merges once all required checks pass" >> "$GITHUB_STEP_SUMMARY"
