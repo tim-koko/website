@@ -84,13 +84,13 @@ To enable the internal team to operate and further develop the platform independ
 
 ## Client Testimonial
 
+{{< blockquote name="Robin Huber" function="Technical Project Manager for the build-out of the new bare metal infrastructure" size="small" >}}
 «I experience the collaboration with tim&koko and Puzzle as very flexible, uncomplicated and based on partnership. I particularly value their broad expertise and their ability to explain it clearly at every level. Their support ranges from architecture and platform engineering to needs analysis, project management and consulting. At the same time, we work with highly motivated people who get actively involved and take a hands-on approach. The collaboration is fun and adds real value to the project.»
+{{< /blockquote >}}
 
-**Robin Huber**, Technical Project Manager for the build-out of the new bare metal infrastructure
-
+{{< blockquote name="Christoph Holenweg" function="Head of Technical Projects & Processes" size="small" >}}
 «The collaboration is very flexible and uncomplicated. We particularly value the extensive expertise and the collegial exchange as partners on an equal footing.»
-
-**Christoph Holenweg**, Head of Technical Projects & Processes
+{{< /blockquote >}}
 
 ## Conclusion & Lessons Learned
 

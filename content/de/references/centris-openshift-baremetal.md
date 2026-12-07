@@ -84,13 +84,13 @@ Damit das interne Team die Plattform selbstständig betreiben und weiterentwicke
 
 ## Kundenstatement
 
+{{< blockquote name="Robin Huber" function="Technischer Projektleiter für den Aufbau der neuen Bare-Metal-Infrastruktur" size="small" >}}
 «Die Zusammenarbeit mit tim&koko und Puzzle erlebe ich als sehr flexibel, unkompliziert und partnerschaftlich. Besonders schätze ich das breite Fachwissen und die Fähigkeit, dieses auf allen Ebenen verständlich zu vermitteln. Die Unterstützung reicht von Architektur und Platform Engineering über die Bedarfsanalyse bis hin zu Projektleitung und Consulting. Gleichzeitig arbeiten wir mit sehr motivierten Mitarbeitenden zusammen, die sich aktiv einbringen und Hands-On anpacken. Die Zusammenarbeit macht Spass und ist für das Projekt ein echter Mehrwert.»
+{{< /blockquote >}}
 
-**Robin Huber**, Technischer Projektleiter für den Aufbau der neuen Bare-Metal-Infrastruktur
-
+{{< blockquote name="Christoph Holenweg" function="Head of Technical Projects & Processes" size="small" >}}
 «Die Zusammenarbeit ist sehr flexibel und unkompliziert. Besonders schätzen wir das umfangreiche Fachwissen sowie den kollegialen und partnerschaftlichen Austausch auf Augenhöhe.»
-
-**Christoph Holenweg**, Head of Technical Projects & Processes
+{{< /blockquote >}}
 
 ## Fazit & Lessons Learned
 
