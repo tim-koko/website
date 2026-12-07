@@ -4,8 +4,8 @@ seoTitle: "Raiffeisen – Internal Developer Platform"
 slug: "internal-developer-platform-for-raiffeisen-switzerland"
 description: "Internal developer platform for Raiffeisen: Self-services and golden paths based on Red Hat Developer Hub deliver a new service in 15 minutes or less. Read the story!"
 lead: "Together with Raiffeisen Switzerland and Puzzle, tim&koko built the internal developer platform “Concierge”. It simplifies software development through automated self-services and standardized processes."
-date: 2026-11-01T00:00:00+00:00
-lastmod: 2026-11-01T00:00:00+00:00
+date: 2026-12-07T00:00:00+00:00
+lastmod: 2026-12-07T00:00:00+00:00
 draft: false
 images: ["images/projects/tk-Ref-Raiffeisen-1200x630px-og.jpg"]
 Sitemap:
