@@ -5,7 +5,7 @@ description: "Wir blicken zurück auf das Jahr 2026: neue Members, KubeCon, Clou
 date: 2026-12-07T00:00:00+00:00
 lastmod: 2026-12-07T00:00:00+00:00
 draft: false
-images: ["images/blog/rueckblick/tk-blogpost-2025-rueckblick-1200x630.png"]
+images: ["images/blog/rueckblick/tk-blogpost-2026-rueckblick-1200x630_3.png"]
 Sitemap:
   Priority: 0.92
 
@@ -13,7 +13,7 @@ categories: ["tim&koko", "Members", "Behind the Scenes"]
 authors: ['sarah-pfeiffer']
 additionalblogposts: ['founder-pause', '2025-jahresrueckblick']
 
-post_img: "images/blog/rueckblick/tk-blogpost-2025-rueckblick-1500x1000.png"
+post_img: "images/blog/rueckblick/tk-blogpost-2026-rueckblick-1500x1000_3.png"
 img_border: true
 lead: "2026 war ein Jahr, in dem wir viel unterwegs waren: im KubeTrain nach Amsterdam, mit Laptop im Rucksack rund um den Globus und mit dem Velo bis ans Nordkap. Und trotzdem (oder gerade deshalb) haben wir uns als Team noch nie so eingespielt angefühlt. Hier sind die Momente, die uns dieses Jahr geprägt haben."
 ---
