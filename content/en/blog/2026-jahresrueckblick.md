@@ -5,7 +5,7 @@ description: "Our review of 2026: a new member, KubeCon, Cloud Native Zurich, pr
 date: 2026-12-07T00:00:00+00:00
 lastmod: 2026-12-07T00:00:00+00:00
 draft: false
-images: ["images/blog/rueckblick/tk-blogpost-2025-rueckblick-1200x630.png"]
+images: ["images/blog/rueckblick/tk-blogpost-2026-rueckblick-1200x630_3.png"]
 Sitemap:
   Priority: 0.92
 
@@ -13,7 +13,7 @@ categories: ["tim&koko", "Members", "Behind the Scenes"]
 authors: ['sarah-pfeiffer']
 additionalblogposts: ['founder-pause', '2025-jahresrueckblick']
 
-post_img: "images/blog/rueckblick/tk-blogpost-2025-rueckblick-1500x1000.png"
+post_img: "images/blog/rueckblick/tk-blogpost-2026-rueckblick-1500x1000_3.png"
 img_border: true
 lead: "2026 was a year in which we were on the move a lot: on the KubeTrain to Amsterdam, with a laptop in a backpack around the globe and by bike all the way to the North Cape. And yet (or maybe because of it) we have never felt so well attuned as a team. Here are the moments that shaped our year."
 ---
