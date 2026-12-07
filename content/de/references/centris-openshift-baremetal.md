@@ -38,7 +38,7 @@ Die Centris AG stand vor der Aufgabe, ihre OpenShift-Umgebung auf eine neue, zuk
 
 * **Lizenzkosten:** Die bestehenden OpenShift-Cluster der Centris AG waren VMware-vSphere-basiert. Die veränderten Lizenzmodelle bargen das Risiko stark steigender Kosten.
 * **Zeitdruck:** Der Aufbau der neuen Plattform musste in kurzer Zeit gelingen. Vom Einbau der Hardware bis zum produktiven Betrieb standen nur wenige Monate zur Verfügung, weshalb Architektur, Installation, Automatisierung und Betriebsprozesse weitgehend parallel vorangetrieben werden mussten.
-* **Performance:** Eine performancehungrige Applikation war auf der bisherigen OpenShift-Umgebung für die Kund:innen zu langsam. Es galt zu belegen, dass OpenShift auf neuer Hardware – und damit näher am Metal – die erforderliche Leistung liefert. Ohne diesen Nachweis drohte die Container-Modernisierung ins Stocken zu geraten.
+* **Performance:** Eine performancehungrige Applikation war auf der bisherigen OpenShift-Umgebung für die Kund:innen zu langsam. Es galt zu belegen, dass OpenShift auf neuer Hardware – und damit näher an der Hardware – die erforderliche Leistung liefert. Ohne diesen Nachweis drohte die Container-Modernisierung ins Stocken zu geraten.
 
 ## Lösungsansatz
 
@@ -48,10 +48,10 @@ Anfang 2026 hat tim&koko gemeinsam mit Puzzle ITC und der Centris AG die Anforde
 
 Die Plattform basiert auf einem OpenShift Bare Metal Cluster, der über drei Zonen gestretcht ist:
 
-* **3 Control Plane Nodes** und **3 Infra Nodes**, je einer pro Zone
-* **9 Worker Nodes**, je drei pro Zone
+* **Mehrere Control Plane und Infra Nodes**, verteilt über die verschiedenen Zonen
+* **Mehrere Worker Nodes**, ebenfalls über die Zonen verteilt
 * **OpenShift Virtualization** und **Hosted Control Planes**, um kleinere virtuelle Cluster auf der Bare Metal Plattform zu betreiben
-* Ein ähnlicher Cluster im Ausweich-Rechenzentrum, der im Disaster-Recovery-Fall den Workload übernimmt
+* Ein vergleichbarer Cluster im Ausweich-Rechenzentrum, der im Disaster-Recovery-Fall die Workloads übernehmen kann
 
 Der Ansatz mit Hosted Control Planes bringt mehrere Vorteile:
 
@@ -84,13 +84,17 @@ Damit das interne Team die Plattform selbstständig betreiben und weiterentwicke
 
 ## Kundenstatement
 
-«Lorem Ipsum»
+«Die Zusammenarbeit mit tim&koko und Puzzle erlebe ich als sehr flexibel, unkompliziert und partnerschaftlich. Besonders schätze ich das breite Fachwissen und die Fähigkeit, dieses auf allen Ebenen verständlich zu vermitteln. Die Unterstützung reicht von Architektur und Platform Engineering über die Bedarfsanalyse bis hin zu Projektleitung und Consulting. Gleichzeitig arbeiten wir mit sehr motivierten Mitarbeitenden zusammen, die sich aktiv einbringen und Hands-On anpacken. Die Zusammenarbeit macht Spass und ist für das Projekt ein echter Mehrwert.»
 
-**TBD**, Role
+**Robin Huber**, Technischer Projektleiter für den Aufbau der neuen Bare-Metal-Infrastruktur
+
+«Die Zusammenarbeit ist sehr flexibel und unkompliziert. Besonders schätzen wir das umfangreiche Fachwissen sowie den kollegialen und partnerschaftlichen Austausch auf Augenhöhe.»
+
+**Christoph Holenweg**, Head of Technical Projects & Processes
 
 ## Fazit & Lessons Learned
 
-Der Wechsel von VMware auf OpenShift Bare Metal zeigt eindrücklich, wie viel Flexibilität eine Plattform mit OpenShift Virtualization und Hosted Control Planes bietet: Sie ist konsequent auf Automatisierung und Standardisierung ausgelegt. Zwar bringen Hosted Control Planes eine gewisse Grundkomplexität mit sich, doch ein sauberes GitOps-Setup macht diese gut verständlich und beherrschbar. Eine der grössten Herausforderungen im Projekt bestand darin, die vielfältigen Anforderungen aller Entwicklungsteams unter einen Hut zu bringen.
+Der Wechsel von VMware auf OpenShift Bare Metal zeigt eindrücklich, wie viel Flexibilität eine Plattform mit OpenShift Virtualization und Hosted Control Planes bietet: Sie ist konsequent auf Automatisierung und Standardisierung ausgelegt. Zwar bringen Hosted Control Planes eine gewisse Grundkomplexität mit sich, doch ein sauberes GitOps-Setup macht diese gut verständlich und beherrschbar. Eine der grössten Herausforderungen im Projekt bestand darin, die vielfältigen Anforderungen aller Entwicklungsteams innerhalb kürzester Zeit unter einen Hut zu bringen. Das zeigt auch: Der Wechsel von VMware auf eine Bare-Metal-Infrastruktur ist komplex und sollte mit genügend Vorlaufzeit geplant werden. Insbesondere die Zielarchitektur und die benötigten Use Cases sollten möglichst früh definiert und abgestimmt werden. Und weil die dafür benötigte Hardware mit entsprechenden Investitionskosten verbunden ist, lohnt sich der Wechsel auf Bare Metal vor allem ab einer gewissen Grösse beziehungsweise Anzahl an Workloads.
 
 Eine zentrale Erkenntnis aus dem Projekt: Backup- und Restore-Szenarien müssen immer sauber getestet werden. Beim Test des etcd-Restores auf dem Engineering Bare Metal Cluster zeigte sich beispielsweise, dass der vom Hersteller dokumentierte Prozess Lücken aufwies: Statt der erwarteten 40 Minuten erforderte der Restore mehrere Stunden Debugging und Fixing. Gerade solche Praxistests verdeutlichen, wie essenziell fundiertes Infrastruktur-Know-how ist. Dank dieser Erfahrung konnten wir entscheidende Lücken schliessen – und dieses Wissen fliesst nun Schritt für Schritt ins Team der Centris AG.
 

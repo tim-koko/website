@@ -38,7 +38,7 @@ Centris AG faced the task of putting its OpenShift environment on a new, future-
 
 * **Licensing costs:** Centris AG's existing OpenShift clusters were based on VMware vSphere. The changed licensing models carried the risk of sharply rising costs.
 * **Time pressure:** The new platform had to be built within a short time. Only a few months were available from installing the hardware to production, which is why architecture, installation, automation and operational processes largely had to be driven forward in parallel.
-* **Performance:** A performance-hungry application was too slow for customers on the existing OpenShift environment. It had to be proven that OpenShift on new hardware – and therefore closer to the metal – delivers the required performance. Without this proof, the container modernization risked stalling.
+* **Performance:** A performance-hungry application was too slow for customers on the existing OpenShift environment. It had to be proven that OpenShift on new hardware – and therefore closer to the hardware – delivers the required performance. Without this proof, the container modernization risked stalling.
 
 ## Solution Approach
 
@@ -48,10 +48,10 @@ In early 2026, tim&koko, together with Puzzle ITC and Centris AG, gathered the r
 
 The platform is based on an OpenShift bare metal cluster stretched across three zones:
 
-* **3 control plane nodes** and **3 infra nodes**, one per zone
-* **9 worker nodes**, three per zone
+* **Several control plane and infra nodes**, distributed across the different zones
+* **Several worker nodes**, also distributed across the zones
 * **OpenShift Virtualization** and **Hosted Control Planes** to run smaller virtual clusters on the bare metal platform
-* A similar cluster in the backup data center that takes over the workload in a disaster recovery scenario
+* A comparable cluster in the backup data center that can take over the workloads in a disaster recovery scenario
 
 The Hosted Control Planes approach brings several benefits:
 
@@ -84,13 +84,17 @@ To enable the internal team to operate and further develop the platform independ
 
 ## Client Testimonial
 
-«Lorem Ipsum»
+«I experience the collaboration with tim&koko and Puzzle as very flexible, uncomplicated and based on partnership. I particularly value their broad expertise and their ability to explain it clearly at every level. Their support ranges from architecture and platform engineering to needs analysis, project management and consulting. At the same time, we work with highly motivated people who get actively involved and take a hands-on approach. The collaboration is fun and adds real value to the project.»
 
-**TBD**, Role
+**Robin Huber**, Technical Project Manager for the build-out of the new bare metal infrastructure
+
+«The collaboration is very flexible and uncomplicated. We particularly value the extensive expertise and the collegial exchange as partners on an equal footing.»
+
+**Christoph Holenweg**, Head of Technical Projects & Processes
 
 ## Conclusion & Lessons Learned
 
-The move from VMware to OpenShift on bare metal impressively shows how much flexibility a platform with OpenShift Virtualization and Hosted Control Planes offers: it is consistently designed for automation and standardization. While Hosted Control Planes come with a certain inherent complexity, a clean GitOps setup makes it easy to understand and manage. One of the biggest challenges of the project was bringing the diverse requirements of all development teams together.
+The move from VMware to OpenShift on bare metal impressively shows how much flexibility a platform with OpenShift Virtualization and Hosted Control Planes offers: it is consistently designed for automation and standardization. While Hosted Control Planes come with a certain inherent complexity, a clean GitOps setup makes it easy to understand and manage. One of the biggest challenges of the project was bringing the diverse requirements of all development teams together within a very short time. This also shows that moving from VMware to a bare metal infrastructure is complex and should be planned with enough lead time. The target architecture and the required use cases in particular should be defined and agreed on as early as possible. And because the hardware it requires comes with corresponding investment costs, moving to bare metal pays off above all from a certain size or number of workloads onwards.
 
 A key takeaway from the project: backup and restore scenarios must always be tested thoroughly. When testing the etcd restore on the engineering bare metal cluster, for example, it turned out that the process documented by the vendor had gaps: instead of the expected 40 minutes, the restore required several hours of debugging and fixing. Hands-on tests like these show how essential deep infrastructure know-how is. Thanks to this experience, we were able to close crucial gaps – and this knowledge is now flowing step by step into the Centris AG team.
 
