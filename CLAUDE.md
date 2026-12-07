@@ -45,6 +45,8 @@ Dependabot PRs are merged automatically only if they are not a major update, the
 | B: build chain | hugo-extended, sass-embedded, postcss, postcss-cli, autoprefixer, purgecss, @babel/*, @thulite/images | yes, if the generated site is identical |
 | C: runs in the visitor's browser | swiper, swup (+ plugins), animejs, headroom.js, scroll-out, dotlottie-web, bootstrap, @popperjs/core, lazysizes, quicklink | no, check the deploy preview |
 
+We use Dependabot, not Renovate (decided 2026-12-02). The site has almost only npm dependencies, and Dependabot covers them with the setup above without an extra GitHub App or service provider. Reconsider Renovate if all tim&koko repos should share one update configuration, or if the site gets versions outside npm (containers, versions in config files). Dependabot does not update the Node version in `.nvmrc`: raise it by hand when a new Node LTS comes out.
+
 A new dependency goes into one of the classes: add it to the list in `build-diff.yml` (A and B) and, for class A, to the `tooling` group in `.github/dependabot.yml`. Unlisted packages are never merged automatically.
 
 ## Privacy
