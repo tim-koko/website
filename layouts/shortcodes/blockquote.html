@@ -1,10 +1,25 @@
-  <div class="blockquote mb-6 mb-lg-6">
-    {{ if .Get "quote" }}
-    «{{ .Get "quote" }}»
-    {{ end }}
-    {{ .Inner | markdownify}}
-  </div>
-  <div class="">
-    <div class="bold">{{ .Get "name" }}</div> 
-    {{ .Get "function" }}
-  </div>
+{{- /*
+  Quote with name and function, e.g. a client testimonial.
+
+  {{< blockquote name="Jane Doe" function="Head of Platform, Example AG" size="small" >}}
+  «Quote text.»
+  {{< /blockquote >}}
+
+  name, function: optional, shown below the quote.
+  quote: optional, alternative to the inner text; gets «» added.
+  size: "large" (default, big pull quote) or "small" (lead size, for longer
+        testimonials such as in references).
+*/ -}}
+{{- $size := .Get "size" | default "large" -}}
+<figure class="quote my-8 my-lg-12">
+  <blockquote class="blockquote{{ if eq $size "small" }} blockquote-small{{ end }} mb-4">
+    {{- with .Get "quote" }}«{{ . }}»{{ end -}}
+    {{- .Inner | markdownify -}}
+  </blockquote>
+  {{- with .Get "name" }}
+  <figcaption class="small">
+    <span class="bold">{{ . }}</span>
+    {{- with $.Get "function" }}<br>{{ . }}{{ end }}
+  </figcaption>
+  {{- end }}
+</figure>

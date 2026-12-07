@@ -30,6 +30,12 @@ Raiffeisen ist die zweitgrösste Bankengruppe in der Schweiz und die Schweizer R
 
 tim&koko arbeitete bei der Architektur der Plattform mit und übernahm die Rolle des Product Owners. In dieser Rolle trug tim&koko die Verantwortung für das Concierge Backlog und steuerte die Priorisierung und Weiterentwicklung der Plattform, gemeinsam mit Raiffeisen Schweiz, entlang der Bedürfnisse der Entwicklungsteams.
 
+## Kundenstatement
+
+{{< blockquote name="Alen Corkovic" function="Abteilungsleiter Platform Services, Raiffeisen Schweiz" size="small" >}}
+«Mit Concierge schaffen wir die Voraussetzungen dafür, dass sich unsere Entwicklungsteams stärker auf die eigentliche Softwareentwicklung konzentrieren können. Gemeinsam mit Puzzle und tim&koko ist es uns gelungen, eine Plattform aufzubauen, die komplexe Prozesse vereinfacht, standardisiert und automatisiert. Besonders wertvoll war dabei die partnerschaftliche Zusammenarbeit auf Augenhöhe.»
+{{< /blockquote >}}
+
 &nbsp;
 
 Möchtest Du die Softwareentwicklung in Deinem Unternehmen mit einer Internal Developer Platform, Self-Services und Golden Paths vereinfachen? Kontaktiere uns für ein unverbindliches Gespräch:
