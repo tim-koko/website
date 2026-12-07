@@ -306,3 +306,15 @@ small,
     line-height: 1.277;
   }
 }
+
+// Smaller quote for longer testimonials (shortcode blockquote, size="small"),
+// in the size of the lead text
+.blockquote-small {
+  font-size: 2rem;
+  line-height: 1.4;
+
+  @include media-breakpoint-up(md) {
+    font-size: 2.4rem;
+    line-height: 1.4;
+  }
+}
