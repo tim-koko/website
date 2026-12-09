@@ -51,7 +51,7 @@ In October the two were back in Switzerland, and we were finally complete again.
 Besides the events, there was of course one thing above all: a lot of engineering. Some of the clients we were able to support this year:
 
 - At **MediData**, Miriam and Chrigu have been building a Kafka platform on OpenShift from scratch since spring, fully managed via GitOps and with self-service for the development teams. [Read the reference]({{< relref "/references/medidata.md" >}})
-- At **Nexplore**, we have been supporting the build-up and operation of an Azure Kubernetes platform since 2025, from the GitOps architecture to the operating organisation. [Read the reference]({{< relref "/references/nexplore-azure.md" >}})
+- At **Nexplore**, we have been supporting the build-up and operation of an Azure Kubernetes platform since 2025, from the GitOps architecture to the operating organisation. We now also support Nexplore with release and application management. [Read the reference]({{< relref "/references/nexplore-azure.md" >}})
 - We continued to support **Centris** this year. The [reference]({{< relref "/references/centris.md" >}}) shows how we migrated their Kafka storage without interruption.
 - We also supported **a Swiss bank** in the further development of its developer platform and worked with **CSS** and **Mobiliar** in the Kafka space.
 
