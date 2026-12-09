@@ -2,8 +2,8 @@
 title: "Jahresrückblick 2026"
 slug: "2026-jahresrueckblick"
 description: "Wir blicken zurück auf das Jahr 2026: neue Members, KubeCon, Cloud Native Zurich, Projekte und eine Velotour ans Nordkap."
-date: 2026-12-07T00:00:00+00:00
-lastmod: 2026-12-07T00:00:00+00:00
+date: 2026-12-09T00:00:00+00:00
+lastmod: 2026-12-09T00:00:00+00:00
 draft: false
 images: ["images/blog/rueckblick/tk-blogpost-2026-rueckblick-1200x630_3.png"]
 Sitemap:
@@ -50,8 +50,8 @@ Im Oktober waren die beiden zurück in der Schweiz, und wir waren endlich wieder
 
 Neben den Events gab es natürlich vor allem eins: viel Engineering. Einige der Kund:innen, die wir dieses Jahr begleiten durften:
 
-- Bei **MediData** bauen Miriam und Chrigu seit Frühling eine Kafka-Plattform auf OpenShift von Grund auf, vollständig über GitOps verwaltet und mit Self-Service für die Entwicklungsteams. [Zur Referenz]({{< relref "/references/medidata.md" >}})
-- Bei **Nexplore** begleiten wir seit 2025 Aufbau und Betrieb einer Azure-Kubernetes-Plattform, von der GitOps-Architektur bis zur Betriebsorganisation. Inzwischen unterstützen wir Nexplore auch beim Release- und Application-Management. [Zur Referenz]({{< relref "/references/nexplore-azure.md" >}})
+- Bei **MediData** bauen Miriam, Chrigu und Christian seit Frühling eine Kafka-Plattform auf OpenShift von Grund auf, vollständig über GitOps verwaltet und mit Self-Service für die Entwicklungsteams. [Zur Referenz]({{< relref "/references/medidata.md" >}})
+- Bei **Nexplore** begleiten wir seit 2025 Aufbau und Betrieb einer Azure-Kubernetes-Plattform, von der GitOps-Architektur bis zur Betriebsorganisation. Inzwischen unterstützt Marie Nexplore auch beim Release- und Application-Management. [Zur Referenz]({{< relref "/references/nexplore-azure.md" >}})
 - **Centris** haben wir auch dieses Jahr weiter unterstützt. Wie wir dort den Kafka-Storage ohne Unterbruch migriert haben, zeigt die [Referenz]({{< relref "/references/centris.md" >}}).
 - Ausserdem durften wir eine **Schweizer Bank** bei der Weiterentwicklung ihrer Developer-Plattform unterstützen und bei **CSS** und der **Mobiliar** im Kafka-Bereich mitarbeiten.
 
