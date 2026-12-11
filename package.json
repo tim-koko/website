@@ -56,7 +56,7 @@
     "globals": "^17.15.0",
     "gonzales-pe": "^4.3.0",
     "html-validate": "^11.25.0",
-    "hugo-extended": "^0.170.1",
+    "hugo-extended": "^0.171.0",
     "lazysizes": "^5.3",
     "markdownlint-cli2": "^0.24.2",
     "postcss": "^8.5.34",
