@@ -15,6 +15,12 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
   - `npm run lint:third-party`: the site loads only third-party hosts listed in `scripts/third-party-allowlist.json` (build with `HUGO_UMAMI_CODE=true` to include the analytics script, as in production)
 - Drafts and future-dated posts are not built by default. Add `-- -D -F` to the build to check them too.
 
+### Pull requests and `main`
+
+- `main` is protected by a GitHub ruleset: no direct pushes, no force pushes, every change goes through a pull request.
+- A PR can only be merged when these checks are green: `build (ubuntu-latest)`, `Analyze (javascript)`, `netlify/tim-koko-ch/deploy-preview`, `Build base`, `Build pr` and `Compare output`.
+- If a PR shows "BLOCKED" although nothing is red, a required check never ran, usually because the branch is older than a new workflow. Update the branch ("Update branch" → "Update with merge commit" on the PR page, or `gh pr update-branch <nr>`), and all checks run again. Don't rebase and force-push shared PR branches.
+
 ## Content rules
 
 - **Always update both languages.** Every change in `content/de/` or `data/de/` gets the same change in `content/en/` or `data/en/`: text, images, alt texts, captions. Per-language images live in `content/{de,en}/blog/images/`. `assets/` is shared and needs only one change.
@@ -23,6 +29,7 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
 - **Alt texts:** `custom-image` takes the alt text as its third parameter. Teaser and header images use the page title automatically.
 - **`lastmod`:** set it to today's date on any change to an existing page, even if you only change `seoTitle`, a description or an alt text. After each production deploy, `functions/deploy-succeeded.js` reports pages with a `lastmod` from the last 7 days to IndexNow (Bing). Pages without a new `lastmod` are not reported.
 - **Image metadata:** new images must not carry GPS position, names, camera serials or similar. Run `npm run images:strip -- <file>` on every new photo or graphic before committing; `npm test` (CI) fails otherwise. The strip keeps pixels, colour profile, orientation and the copyright notice of licensed photos. Also check the image itself: no people who haven't agreed, no serial numbers, MAC addresses or licence keys in screenshots.
+- **Images of future-dated posts are public immediately.** Hugo publishes the folders `content/{de,en}/blog/images/…` on the next deploy, even if the post's `date` is still in the future. Images that must stay unpublished until the post appears belong in the drafts (content-toolkit), not here.
 - **Internal links** always use `relref`, never fixed URLs.
 - The full blog and reference process (front matter template, images, checklist) is in `../processes/prozesse/tk-operative-prozesse/marketing.md`. That file is the source of truth: read it there and don't copy it here.
 
@@ -37,6 +44,8 @@ Dependabot PRs are merged automatically only if they are not a major update, the
 | A: tooling, only affects checks | eslint, @eslint/*, globals, stylelint (+ configs), markdownlint-cli2, html-validate, exiftool-vendored, auto-changelog, shx, gonzales-pe, scss-parser, GitHub Actions | yes (minor/patch, grouped into one PR) |
 | B: build chain | hugo-extended, sass-embedded, postcss, postcss-cli, autoprefixer, purgecss, @babel/*, @thulite/images | yes, if the generated site is identical |
 | C: runs in the visitor's browser | swiper, swup (+ plugins), animejs, headroom.js, scroll-out, dotlottie-web, bootstrap, @popperjs/core, lazysizes, quicklink | no, check the deploy preview |
+
+We use Dependabot, not Renovate (decided 2026-12-02). The site has almost only npm dependencies, and Dependabot covers them with the setup above without an extra GitHub App or service provider. Reconsider Renovate if all tim&koko repos should share one update configuration, or if the site gets versions outside npm (containers, versions in config files). Dependabot does not update the Node version in `.nvmrc`: raise it by hand when a new Node LTS comes out.
 
 A new dependency goes into one of the classes: add it to the list in `build-diff.yml` (A and B) and, for class A, to the `tooling` group in `.github/dependabot.yml`. Unlisted packages are never merged automatically.
 
