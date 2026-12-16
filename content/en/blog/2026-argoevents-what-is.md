@@ -4,7 +4,7 @@ seoTitle: "What is Argo Events? Event-Driven Kubernetes"
 slug: "argoevents-what-is"
 description: "What is Argo Events? Event-driven automation on Kubernetes explained: the 4 building blocks, a webhook example & typical use cases."
 date: 2026-09-09T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-09-09T00:00:00+00:00
 draft: false
 images: ["images/blog/argocd/argocd-what-is-1200x630.png"]
 img_border: true

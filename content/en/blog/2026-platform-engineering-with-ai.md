@@ -4,7 +4,7 @@ seoTitle: "AI in Platform Engineering: A Field Report"
 slug: "platform-engineering-with-ai"
 description: "AI in platform engineering: a field report on hallucinations, a better setup & simple tricks to improve your AI skills in day-to-day engineering work."
 date: 2026-05-07T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-05-07T00:00:00+00:00
 draft: false
 images: ["images/blog/ai-training/tk-blogpost-ai-training-1200x630.png"]
 img_border: false

@@ -4,7 +4,7 @@ seoTitle: "Work from Anywhere: The World Trip Experiment"
 slug: "work-from-anywhere"
 description: "A world trip instead of resigning: how Marie kept working for tim&koko on the road at a 20% workload – and why flexible models retain top talent."
 date: 2026-06-05T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-06-05T00:00:00+00:00
 draft: false
 images: ["images/blog/6-monate/tk-blogpost-work-from-anywhere-1200x630.png"]
 img_border: false

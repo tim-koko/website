@@ -4,7 +4,7 @@ seoTitle: "Das Kubernetes-Hotel: Orchestrierung erklärt"
 slug: "kubernetes-hotel"
 description: "Kubernetes verständlich erklärt: Pods, Nodes, GitOps & Security am Beispiel eines vollautomatisierten Hotels. Container-Orchestrierung ohne Fachchinesisch."
 date: 2026-07-08T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-07-08T00:00:00+00:00
 draft: false
 images: ["images/blog/kubernetes-hotel/tk-blogpost-kubernetes-hotel-1200x630.png"]
 img_border: false

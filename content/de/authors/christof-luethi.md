@@ -4,7 +4,7 @@ slug: "christof-luethi"
 description: "Christof Lüthi ist Cloud Architect und Kafka-Spezialist bei tim&koko. Profil, Steckbrief und alle Blogbeiträge von Chrigu."
 draft: false
 date: 2024-05-01T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2025-12-09T00:00:00+00:00
 tk_teammamber: true
 image: "/images/team/chrigu.jpg"
 designation: "Cloud Architect"

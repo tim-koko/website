@@ -4,7 +4,7 @@ seoTitle: "KubeVirt Journey: Potenzial und Einsatzgebiete"
 slug: "kubevirt-usecases"
 description: "KubeVirt Potenzial nutzen: Infrastruktur vereinheitlichen & Workflows modernisieren. Von Legacy-Migration bis Hardware-Zugriff – die Use Cases."
 date: 2024-11-21T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2025-01-13T00:00:00+00:00
 draft: false
 images: ["images/blog/kubevirt/tk-blogpost-kubevirt_share-image.jpg"]
 img_border: true

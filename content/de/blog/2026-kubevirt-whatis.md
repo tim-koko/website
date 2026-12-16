@@ -4,7 +4,7 @@ seoTitle: "Was ist KubeVirt? VMs auf Kubernetes betreiben"
 slug: "kubevirt-whatis"
 description: "Was ist KubeVirt? Virtuelle Maschinen auf Kubernetes wie Container betreiben: Kernkonzepte, die erste VM & wann sich KubeVirt lohnt. Der Einstieg."
 date: 2026-01-26T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-11-25T00:00:00+00:00
 draft: false
 images: ["images/blog/kubevirt/tk-blogpost-kubevirt_share-image.jpg"]
 img_border: true

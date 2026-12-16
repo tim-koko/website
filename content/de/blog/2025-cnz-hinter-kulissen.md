@@ -4,7 +4,7 @@ seoTitle: "Cloud Native Day Zürich: Hinter den Kulissen"
 slug: "cnz-hinter-kulissen"
 description: "Hinter den Kulissen des Cloud Native Day Zürich: Wie unser Team das Event organisiert. Community, Herzblut & Teamwork. Der Backstage-Bericht."
 date: 2025-10-21T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2025-10-21T00:00:00+00:00
 draft: false
 images: ["images/blog/cnz/tk-blogpost-cnz-1200x630.png"]
 Sitemap:

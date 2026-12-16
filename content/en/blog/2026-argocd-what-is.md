@@ -3,7 +3,7 @@ title: "What is Argo CD? GitOps for Kubernetes explained"
 slug: "argocd-what-is"
 description: "What is Argo CD? GitOps explained simply – with a thermostat analogy, the pull model, self-healing and practical tips for Kubernetes deployments."
 date: 2026-08-07T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-08-07T00:00:00+00:00
 draft: false
 images: ["images/blog/argocd/argocd-what-is-1200x630.png"]
 img_border: true

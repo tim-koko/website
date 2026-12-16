@@ -4,7 +4,7 @@ seoTitle: "Kafka OAuth 2 mit Strimzi und Keycloak – Teil 2"
 slug: "kafka-oauth-strimzi-keycloak-authorization"
 description: "Kafka OAuth 2 mit Strimzi & Keycloak, Teil 2: Feingranulare Autorisierung mit dem KeycloakAuthorizer für isolierte Topics in Multi-Tenant-Clustern."
 date: 2026-04-01T01:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-04-01T01:00:00+00:00
 draft: false
 images: ["images/blog/kafka-strimzi-v1/tk-blogpost-strimzi-v1-share-image.jpg"]
 img_border: true

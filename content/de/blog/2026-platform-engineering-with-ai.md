@@ -4,7 +4,7 @@ seoTitle: "KI im Platform Engineering: Erfahrungsbericht"
 slug: "platform-engineering-with-ai"
 description: "KI im Platform Engineering: Ein Erfahrungsbericht über Halluzinationen, ein besseres Setup & einfache Tricks für mehr KI-Skills im Engineering-Alltag."
 date: 2026-05-07T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-05-07T00:00:00+00:00
 draft: false
 images: ["images/blog/ai-training/tk-blogpost-ai-training-1200x630.png"]
 img_border: false

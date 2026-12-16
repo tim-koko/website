@@ -4,7 +4,7 @@ seoTitle: "Work from Anywhere: Experiment Weltreise"
 slug: "work-from-anywhere"
 description: "Weltreise statt Kündigung: Wie Marie mit 20 % Pensum von unterwegs für tim&koko weiterarbeitete – und warum flexible Modelle Top-Talente halten."
 date: 2026-06-05T00:00:00+00:00
-lastmod: 2026-12-16T00:00:00+00:00
+lastmod: 2026-06-05T00:00:00+00:00
 draft: false
 images: ["images/blog/6-monate/tk-blogpost-work-from-anywhere-1200x630.png"]
 img_border: false
