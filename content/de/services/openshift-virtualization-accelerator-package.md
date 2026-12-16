@@ -6,7 +6,7 @@ titleVisible: "OpenShift Virtualization"
 titleSublineVisible: "Accelerator-Paket"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2022-10-31T00:00:00+00:00
-lastmod: 2026-11-25T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'openshift-virtualization', 'kubevirt-training']
 images: ["images/landing-pages/tk-landingpage-labs-OG-1200x630.png"]
@@ -64,7 +64,7 @@ Das Ziel des **OpenShift Virtualization Accelerator-Pakets** ist es, die Einfüh
 
 &nbsp;
 
-### Phase 1 - Discovery
+### Phase 1 – Discovery
 
 Verständnis für die aktuelle Umgebung, Prozesse und Ziele des Kunden, um OpenShift Virtualization mit der Geschäftsstrategie abzustimmen.
 
@@ -77,7 +77,7 @@ Verständnis für die aktuelle Umgebung, Prozesse und Ziele des Kunden, um OpenS
 
 &nbsp;
 
-### Phase 2 - Team Enablement und PoC
+### Phase 2 – Team Enablement und PoC
 
 Schulung des Teams mit grundlegenden OpenShift Virtualization-Kenntnissen und Einrichtung einer Proof-of-Concept (PoC)-Plattform für praktische Erfahrungen.
 
@@ -90,13 +90,13 @@ Schulung des Teams mit grundlegenden OpenShift Virtualization-Kenntnissen und Ei
 
 &nbsp;
 
-### Phase 3 - Workload-Assessment und Migrationsplanung
+### Phase 3 – Workload-Assessment und Migrationsplanung
 
 Erstellung eines strukturierten Ansatzes für die Workload-Migration mit dem Schwerpunkt auf der Identifizierung von High-Impact-Workload und der Entwicklung eines umsetzbaren Migrationsplans.
 
 {{< svg "assets/images/landing-pages/ocpv-accelerator/de-accelerator-migration.svg" >}}
 
-* **Workload-Kategorisierung:** Zusammenarbeit mit dem Team, um die „low-hanging Fruits“ für die Migration zu identifizieren, welche typischerweise solche mit hoher Wirkung aber geringer Komplexität sind. Workload wird basierend auf Faktoren wie Kompatibilität, Migrationsaufwand und erwarteten Einsparungen kategorisiert.
+* **Workload-Kategorisierung:** Zusammenarbeit mit dem Team, um die «low-hanging Fruits» für die Migration zu identifizieren, welche typischerweise solche mit hoher Wirkung aber geringer Komplexität sind. Workload wird basierend auf Faktoren wie Kompatibilität, Migrationsaufwand und erwarteten Einsparungen kategorisiert.
 * **Analyse von Aufwand und Impact:** Bewertung der potenziellen Auswirkungen auf den Betrieb und des erforderlichen Migrationsaufwands. Diese Matrix hilft dabei, Workload zu priorisieren und einen gestaffelten Migrationsansatz zu entwickeln, der schnelle Erfolge und klare Kosten-Nutzen-Einblicke bietet.
 * **Entwicklung einer Migrations-Roadmap:** Erstellung eines Migrationsplans, der die Reihenfolge und Methode für den Übergang des Workload in die OpenShift Virtualization-Umgebung beschreibt. Der Fahrplan umfasst Zeitpläne, Ressourcenanforderungen, Risikoanalysen und Alternativen, um eine reibungslose Migration zu gewährleisten.
 * **Beratung zu den nächsten Schritten:** Abschluss des Engagements mit einer strategischen Überprüfung, einschliesslich vorgeschlagener nächster Schritte, fortlaufender Support-Optionen und eines groben Plans für die vollständige Bereitstellung.

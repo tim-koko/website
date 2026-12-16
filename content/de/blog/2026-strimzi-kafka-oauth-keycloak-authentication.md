@@ -4,7 +4,7 @@ seoTitle: "Kafka OAuth 2 mit Strimzi und Keycloak – Teil 1"
 slug: "strimzi-kafka-oauth-keycloak-authentication"
 description: "Kafka OAuth 2 mit Strimzi & Keycloak, Teil 1: Authentifizierung für Multi-Tenant-Cluster einrichten – von Listenern über Tenant-Clients bis zum Test."
 date: 2026-03-31T00:00:00+00:00
-lastmod: 2026-04-09T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kafka-strimzi-v1/tk-blogpost-strimzi-v1-share-image.jpg"]
 Sitemap:
@@ -24,10 +24,10 @@ Services und sogar Organisationen verbindet. Mit zunehmender Kafka-Nutzung wäch
 zentralisierten Lösung für Identity- und Access-Management.
 
 Diese zweiteilige Serie zeigt die Konfiguration eines Strimzi-verwalteten Kafka-Clusters mit OAuth 2 Authentifizierung
-und Keycloak-basierter Autorisierung - ein produktionsreifer Ansatz für Multi-Tenant Kafka-Security auf Kubernetes.
+und Keycloak-basierter Autorisierung – ein produktionsreifer Ansatz für Multi-Tenant Kafka-Security auf Kubernetes.
 
-- **Teil 1 (dieser Beitrag):** OAuth Authentifizierung - Konfiguration des Brokers, Provisionierung von Keycloak-Clients und Verifizierung des Token-basierten Zugriffs.
-- **Teil 2:** Keycloak Autorisierung - feingranulare, ressourcenbasierte Berechtigungen mittels Authorization Services.
+- **Teil 1 (dieser Beitrag):** OAuth Authentifizierung – Konfiguration des Brokers, Provisionierung von Keycloak-Clients und Verifizierung des Token-basierten Zugriffs.
+- **Teil 2:** Keycloak Autorisierung – feingranulare, ressourcenbasierte Berechtigungen mittels Authorization Services.
 
 ### Warum OAuth mit Strimzi und Keycloak?
 
@@ -43,7 +43,7 @@ Multi-Tenant-Umgebungen. Die Kombination von Strimzi, Keycloak und OAuth 2 biete
 - **Multi-Tenant-Isolation:** Präfix-basierte Ressourcenmuster (z.B. `Topic:timkoko-*`) in Kombination mit
   gruppenbasierten Richtlinien stellen sicher, dass Tenants nur auf ihre eigenen Daten zugreifen können.
 - **Feingranulare Autorisierung:** Keycloak Authorization Services ermöglichen die Definition von Berechtigungen auf
-  Ressourcen- und Scope-Ebene - so lässt sich genau steuern, welche Clients lesen, schreiben oder bestimmte Topics
+  Ressourcen- und Scope-Ebene – so lässt sich genau steuern, welche Clients lesen, schreiben oder bestimmte Topics
   und Consumer Groups verwalten dürfen. Dies wird in Teil 2 behandelt.
 
 {{< svg "assets/images/blog/strimzi-kafka/strimzi-kafka-oauth2-keycloak-authn.svg" >}}
@@ -64,7 +64,7 @@ Authentifizierung:
 - **Groups:** Organisieren Service Accounts in logische Einheiten. Jeder Tenant erhält eine übergeordnete Gruppe mit
   `reader`- und `writer`-Untergruppen. Diese werden in Teil 2 für die Autorisierung relevant.
 - **Authorization Services:** Nur auf dem `kafka-broker`-Client aktiviert. Stellt Ressourcen, Scopes, Richtlinien und
-  Berechtigungen bereit - wird in Teil 2 im Detail behandelt.
+  Berechtigungen bereit – wird in Teil 2 im Detail behandelt.
 
 ### Voraussetzungen
 
@@ -177,7 +177,7 @@ Wichtige Konfigurationsentscheide:
 **Schnelle lokale JWT-Validierung:** Der Broker validiert Tokens lokal mittels JWKS-Endpoint (`oauth.jwks.endpoint.uri`),
 anstatt für jede Anfrage den Introspection-Endpoint von Keycloak aufzurufen. Dies verbessert die Performance und
 reduziert Netzwerk-Aufrufe. Allerdings wird dabei auf kurzlebige Tokens gesetzt, und zurückgezogene Tokens werden nicht
-erkannt - der Broker prüft nur, ob das Token vom Issuer signiert wurde, nicht ob es widerrufen wurde. Dies wird
+erkannt – der Broker prüft nur, ob das Token vom Issuer signiert wurde, nicht ob es widerrufen wurde. Dies wird
 teilweise durch kurzlebige Tokens (konfiguriert auf 600 Sekunden in Keycloak) abgemildert. Die sicherste Methode wäre
 der `introspect`-Endpoint, der jedoch bei jeder Token-Validierung eine Verbindung zu Keycloak erfordert.
 
@@ -324,7 +324,7 @@ Dies ist eine Voraussetzung für das Autorisierungs-Setup in Teil 2.
 
 ### Tenant-Clients erstellen
 
-Jeder Tenant erhält einen Service-Account-Client. Diese Clients haben keine Authorization Services aktiviert - es
+Jeder Tenant erhält einen Service-Account-Client. Diese Clients haben keine Authorization Services aktiviert – es
 sind reguläre OAuth-Clients, die sich mittels `client_credentials` authentifizieren:
 
 ```shell
@@ -497,8 +497,8 @@ Das dekodierte Token sollte (unter anderem) folgende Felder enthalten:
 Folgendes sollte überprüft werden:
 
 - `aud` enthält `kafka-broker` - der Audience Mapper funktioniert
-- `preferred_username` ist gesetzt - der Broker verwendet dies als Kafka-Principal über `oauth.username.claim`
-- `exp` liegt ungefähr 600 Sekunden in der Zukunft - die Token-Lebensdauer ist korrekt konfiguriert
+- `preferred_username` ist gesetzt – der Broker verwendet dies als Kafka-Principal über `oauth.username.claim`
+- `exp` liegt ungefähr 600 Sekunden in der Zukunft – die Token-Lebensdauer ist korrekt konfiguriert
 
 ### Authentifizierung von einem Kafka-CLI-Pod testen
 
@@ -613,7 +613,7 @@ export OAUTH_CLIENT_SECRET=timkoko-secret
 ## Wie weiter?
 
 Zu diesem Zeitpunkt können sich alle Tenant-Clients mittels OAuth-Tokens von Keycloak gegen den Kafka-Cluster
-authentifizieren. Allerdings sind noch keine Autorisierungsregeln vorhanden - jeder authentifizierte Client kann auf
+authentifizieren. Allerdings sind noch keine Autorisierungsregeln vorhanden – jeder authentifizierte Client kann auf
 jedes Topic zugreifen.
 
 In **Teil 2** konfigurieren wir den `KeycloakAuthorizer` auf dem Kafka-Broker und richten die Keycloak Authorization

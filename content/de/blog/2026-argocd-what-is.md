@@ -3,7 +3,7 @@ title: "Was ist Argo CD? GitOps für Kubernetes erklärt"
 slug: "argocd-what-is"
 description: "Was ist Argo CD? GitOps einfach erklärt – mit Thermostat-Vergleich, Pull-Modell, Self-Healing und Praxistipps für Kubernetes-Deployments."
 date: 2026-08-07T00:00:00+00:00
-lastmod: 2026-08-07T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/argocd/argocd-what-is-1200x630.png"]
 img_border: true
@@ -28,11 +28,11 @@ Was auf dem Papier funktioniert, erzeugt in der Praxis schnell vier zentrale Pro
 
 - **Sicherheitsrisiko durch externe Zugangsdaten**: Damit eine externe CI-Pipeline Befehle im Cluster ausführen kann, braucht sie Administratorrechte. Das bedeutet, dass langlebige Kubeconfigs oder API-Tokens in Drittanbieter-Systemen hinterlegt werden müssen. Wird die CI-Pipeline kompromittiert, steht Angreifern das Tor zum gesamten Cluster offen.
 
-- **Der schleichende Konfigurations-Drift**: Wenn es in der Produktion brennt, greifen Admins in der Hektik oft direkt zum Terminal und passen Ressourcen mit `kubectl edit` im Live-System an. Das löst das akute Problem, erzeugt aber Drift: Der Ist-Zustand im Cluster entspricht nicht mehr dem Soll-Zustand in Git. Beim nächsten Pipeline-Durchlauf werden die manuellen Hotfixes unbemerkt überschrieben - oder die Pipeline bricht ab.
+- **Der schleichende Konfigurations-Drift**: Wenn es in der Produktion brennt, greifen Admins in der Hektik oft direkt zum Terminal und passen Ressourcen mit `kubectl edit` im Live-System an. Das löst das akute Problem, erzeugt aber Drift: Der Ist-Zustand im Cluster entspricht nicht mehr dem Soll-Zustand in Git. Beim nächsten Pipeline-Durchlauf werden die manuellen Hotfixes unbemerkt überschrieben – oder die Pipeline bricht ab.
 
-- **Trügerische Erfolgsmeldungen**: Ein `kubectl apply` meldet der CI-Pipeline schon dann ein erfolgreiches „OK“, wenn das Manifest fehlerfrei an die Kubernetes-API übergeben wurde. Ob die neuen Pods danach wegen eines Tippfehlers in den Umgebungsvariablen in einen CrashLoopBackOff geraten, bekommt die Pipeline gar nicht mehr mit. Das CI-Dashboard zeigt ein grünes Häkchen, obwohl die Anwendung offline ist.
+- **Trügerische Erfolgsmeldungen**: Ein `kubectl apply` meldet der CI-Pipeline schon dann ein erfolgreiches «OK», wenn das Manifest fehlerfrei an die Kubernetes-API übergeben wurde. Ob die neuen Pods danach wegen eines Tippfehlers in den Umgebungsvariablen in einen CrashLoopBackOff geraten, bekommt die Pipeline gar nicht mehr mit. Das CI-Dashboard zeigt ein grünes Häkchen, obwohl die Anwendung offline ist.
 
-- **Keine Wiederherstellbarkeit ohne Pipeline**: Fällt ein Cluster komplett aus, reicht es nicht aus, einen neuen Kubernetes Cluster aufzusetzen. Man muss darauf hoffen, dass alle CI-Pipelines fehlerfrei durchlaufen, um den vorherigen Zustand wiederherzustellen - ein langwieriger und fehleranfälliger Prozess im Katastrophenfall.
+- **Keine Wiederherstellbarkeit ohne Pipeline**: Fällt ein Cluster komplett aus, reicht es nicht aus, einen neuen Kubernetes Cluster aufzusetzen. Man muss darauf hoffen, dass alle CI-Pipelines fehlerfrei durchlaufen, um den vorherigen Zustand wiederherzustellen – ein langwieriger und fehleranfälliger Prozess im Katastrophenfall.
 
 {{< custom-image "../images/argocd/classic-pipeline-approach.png" "" "Klassischer Push-Ansatz: CI-Pipelines deployen mit kubectl apply aus dem Git-Repository in den Kubernetes-Cluster, Entwickler:innen ändern zusätzlich direkt per kubectl edit" >}}
 
@@ -56,7 +56,7 @@ Um Argo CD zu verstehen, muss man nicht den gesamten Quellcode kennen. Es reicht
 
 - **API Server**: Die Schnittstelle nach aussen. Er stellt die Daten für das Web-Dashboard und die CLI bereit, verwaltet Benutzerrechte und nimmt manuelle Befehle (wie ein manuelles Auslösen der Synchronisation) entgegen.
 
-- **Repository Server**: Der Übersetzer. Dieser Dienst hält die Verbindung zu den konfigurierten Git- oder Helm-Repositories aufrecht. Er lädt die Manifeste herunter und wandelt sie in verarbeitbares Kubernetes-YAML um - egal ob reine Manifeste, Helm Charts oder Kustomize zum Einsatz kommen.
+- **Repository Server**: Der Übersetzer. Dieser Dienst hält die Verbindung zu den konfigurierten Git- oder Helm-Repositories aufrecht. Er lädt die Manifeste herunter und wandelt sie in verarbeitbares Kubernetes-YAML um – egal ob reine Manifeste, Helm Charts oder Kustomize zum Einsatz kommen.
 
 - **Application Controller**: Das Gehirn. Dieser Controller prüft dauerhaft den Cluster-Zustand, vergleicht ihn mit den aufbereiteten Daten des Repository Servers und führt bei Abweichungen die nötigen Änderungen durch.
 
@@ -75,7 +75,7 @@ Beim Blick auf eine Anwendung in Argo CD bewertet das System den Zustand nach zw
 
 ### Ein einfaches Beispiel: Die Application-Ressource
 
-In Argo CD ist jede bereitgestellte Anwendung selbst wieder ein natives Kubernetes-Objekt - eine sogenannte Custom Resource Definition (CRD) vom Typ `Application`.
+In Argo CD ist jede bereitgestellte Anwendung selbst wieder ein natives Kubernetes-Objekt – eine sogenannte Custom Resource Definition (CRD) vom Typ `Application`.
 
 Das folgende Minimalbeispiel zeigt, wie wenig Konfiguration nötig ist, um eine Anwendung vollständig via GitOps zu verwalten:
 
@@ -110,7 +110,7 @@ spec:
 
 ### Praxis-Einblick: Warum wir Argo CD in jedem Projekt empfehlen
 
-In unseren Kundenprojekten ist Argo CD kein "Nice-to-have", sondern der Standard-Baustein für jede Plattform. Das liegt an handfesten Vorteilen im Projektalltag:
+In unseren Kundenprojekten ist Argo CD kein «Nice-to-have», sondern der Standard-Baustein für jede Plattform. Das liegt an handfesten Vorteilen im Projektalltag:
 
 - **Keine Admin-Zugangsdaten im CI**: Das CI-System baut nur noch Container-Images und aktualisiert Versions-Tags in Git. Da Argo CD im Cluster sitzt und sich die Änderungen zieht, müssen keine clusterweiten Admin-Tokens in GitHub Actions, GitLab CI oder Jenkins hinterlegt werden.
 
@@ -120,7 +120,7 @@ In unseren Kundenprojekten ist Argo CD kein "Nice-to-have", sondern der Standard
 
 - **Enterprise-Sicherheit mit SSO & RBAC**: Über Anbindungen an Okta, Azure AD, GitHub oder GitLab lässt sich genau steuern, wer worauf Zugriff hat. Junior-Devs sehen Logs auf Staging, während der Sync-Button für die Produktion geschützt bleibt.
 
-- **Integrierte Selbstheilung & Disaster Recovery**: Wird im Cluster aus Versehen ein Service gelöscht, stellt Argo CD ihn sofort wieder her. Fällt ein kompletter Cluster aus, reicht es, einen neuen aufzusetzen und Argo CD auf das Git-Repo zu zeigen - die Umgebung steht innerhalb von Minuten exakt wie zuvor.
+- **Integrierte Selbstheilung & Disaster Recovery**: Wird im Cluster aus Versehen ein Service gelöscht, stellt Argo CD ihn sofort wieder her. Fällt ein kompletter Cluster aus, reicht es, einen neuen aufzusetzen und Argo CD auf das Git-Repo zu zeigen – die Umgebung steht innerhalb von Minuten exakt wie zuvor.
 
 - **Automatisierte Datenbank-Migrationen mit Sync Hooks**: Über sogenannte `PreSync`-Hooks führt Argo CD vor dem eigentlichen Code-Deployment einen Datenbank-Migrations-Job aus. Erst wenn dieser erfolgreich beendet ist, werden die neuen Anwendungs-Pods gestartet.
 
@@ -132,6 +132,6 @@ In unseren Kundenprojekten ist Argo CD kein "Nice-to-have", sondern der Standard
 
 Argo CD nimmt dem Thema Kubernetes-Deployment seine historische Komplexität. Es schliesst die Sicherheitslücken klassischer CI-Pipelines, verhindert Drift und gibt Teams die volle Kontrolle über ihre Infrastruktur zurück.
 
-_Die Einführung von GitOps ist technisch schnell gemacht - die Herausforderung liegt meist in der passenden Repository-Struktur, dem Rechtemodell und den Prozessen im Team. Bei Bedarf an Unterstützung bei der Konzeption, der Integration in bestehende Systeme oder Schulungen für Entwickler- und Platform-Teams steht unser Team gerne zur Verfügung._
+_Die Einführung von GitOps ist technisch schnell gemacht – die Herausforderung liegt meist in der passenden Repository-Struktur, dem Rechtemodell und den Prozessen im Team. Bei Bedarf an Unterstützung bei der Konzeption, der Integration in bestehende Systeme oder Schulungen für Entwickler- und Platform-Teams steht unser Team gerne zur Verfügung._
 
-_Wer Argo CD lieber hands-on erlernen möchte: In unserem eintägigen [Argo CD Workshop bei acend](https://acend.ch/trainings/argo-cd/) werden die Grundlagen direkt an einem bereitgestellten Testcluster erarbeitet - von der Installation über Application-Ressourcen bis hin zu Sync-Strategien und ApplicationSets._
+_Wer Argo CD lieber hands-on erlernen möchte: In unserem eintägigen [Argo CD Workshop bei acend](https://acend.ch/trainings/argo-cd/) werden die Grundlagen direkt an einem bereitgestellten Testcluster erarbeitet – von der Installation über Application-Ressourcen bis hin zu Sync-Strategien und ApplicationSets._

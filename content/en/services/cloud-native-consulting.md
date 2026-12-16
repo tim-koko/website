@@ -6,7 +6,7 @@ titleVisible: "Cloud Native"
 titleSublineVisible: "Consulting"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2025-11-23T00:00:00+00:00
-lastmod: 2026-04-17T12:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'openshift-virtualization', 'kubevirt-training']
 images: ["images/landing-pages/tk-landingpage-labs-OG-1200x630.png"]
@@ -73,7 +73,7 @@ Technology alone doesn't solve problems. Our consulting always considers the big
 * **Strategy & Architecture Review:** We evaluate which of your applications are "Cloud-Ready" and where modernization (refactoring) makes sense. We design the target architecture – for your data center or the cloud.
 * **Platform Setup:** We support you in setting up your Kubernetes environment. We focus on security, monitoring, and logging from day one.
 * **Hands-on Migration & Development:** We accompany the migration of your workloads. In the process, we coach your developers directly within the project to ensure knowledge stays in-house.
-* **Operational Excellence:** We show you how to operate Cloud Native systems stably—from self-healing mechanisms to automated scaling strategies.
+* **Operational Excellence:** We show you how to operate Cloud Native systems stably – from self-healing mechanisms to automated scaling strategies.
 
 <br><br/>
 

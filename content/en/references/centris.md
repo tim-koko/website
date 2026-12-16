@@ -3,7 +3,7 @@ title: "Centris – Kafka storage migration"
 slug: "centris-kafka-storage-migration"
 description: "Zero downtime migration for Centris: We migrated Kafka storage during live operations using Cruise Control & OpenShift Streams. Read the full story!"
 date: 2025-09-01T00:00:00+00:00
-lastmod: 2025-09-02T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/projects/tk-Ref-Centris-1200x630px-og.jpg"]
 Sitemap:
@@ -31,7 +31,7 @@ now employs over 300 people. Currently, 23 health and accident insurers with aro
 of approximately 4.3 million insured persons rely on industry solutions of Centris. With its comprehensive expertise in the
 development, integration, and operation of highly available IT solutions, Centris provides its customers with targeted
 support in their digital transformation. The core requirements include stability, availability, and security of
-business-critical applications — including the Swiss Health Platform (SHP). With this open and cloud-based platform,
+business-critical applications – including the Swiss Health Platform (SHP). With this open and cloud-based platform,
 Centris connects players in the Swiss healthcare system and actively supports the digital transformation of health and
 accident insurers.
 
@@ -47,7 +47,7 @@ nearing the end of their support period. The main challenges were:
 
 ## Solution Approach
 
-Both systems—Apache ZooKeeper and Apache Kafka—are cluster systems with replication mechanisms. Therefore, storage
+Both systems – Apache ZooKeeper and Apache Kafka – are cluster systems with replication mechanisms. Therefore, storage
 migration was performed at the application or cluster level rather than at the storage level.
 
 The migration was divided into two areas: storage migration for ZooKeeper and for the Kafka brokers. The basis for
@@ -84,16 +84,16 @@ the old pool was decommissioned.
 
 «We found working with tim&koko to be a thoroughly pleasant, efficient, and goal-oriented experience. With the migration
 option we chose, the storage migration of all Kafka clusters could be carried out without downtime and thus without any
-impact on service for our customers. A competent partner — we would gladly work with them again.»
+impact on service for our customers. A competent partner – we would gladly work with them again.»
 
 **Stefan Werder**, Product Owner Swiss Health Cloud Platform
 
 ## Conclusion & Lessons Learned
 
 The storage migration at Centris shows that even complex infrastructure changes can be implemented in a productive Kafka
-environment without interruption — provided that a clearly structured and step-by-step approach is followed.
+environment without interruption – provided that a clearly structured and step-by-step approach is followed.
 
-The technologies and tools used — in particular Red Hat OpenShift Streams for Apache Kafka and Kafka Cruise Control — have
+The technologies and tools used – in particular Red Hat OpenShift Streams for Apache Kafka and Kafka Cruise Control – have
 proven to be powerful components for stable and scalable operation. The project underscores Centris' innovative strength
 and technical expertise in dealing with modern cloud and messaging technologies.
 

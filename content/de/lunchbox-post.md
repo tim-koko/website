@@ -7,7 +7,7 @@ titleSublineVisible: "tim&koko Lunchbag"
 image: "images/landing-pages/tk-puzzle-lunchbag-post-1500x1000.png"
 lead: ""
 date: 2025-01-14T00:00:00+00:00
-lastmod: 2025-01-16T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 sitemap_exclude: true
 feed_exclude: true
@@ -47,7 +47,7 @@ build:
 
 Nimm dir eine kleine Auszeit in deiner Mittagspause und erhalte spannende Einblicke in aktuelle technologische Trends! Der «tim&koko Lunchbag»-Event bietet die perfekte Gelegenheit, Neues zu lernen und sich über innovative Lösungen auszutauschen.
 
-* Wann: 12.02.2025 von 12:00 - 13:00
+* Wann: 12.02.2025 von 12:00–13:00
 * Wo: Webergutstrasse 12, 3052 Zollikofen, Raum B024 (Aula)
 
 Alles, was du brauchst, ist Neugier – wir kümmern uns um den Rest! Wähle einfach im Formular dein bevorzugtes Sandwich und Dessert aus, und wir sorgen dafür, dass du bestens versorgt bist.

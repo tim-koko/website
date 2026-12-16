@@ -4,7 +4,7 @@ seoTitle: "Was ist KubeVirt? VMs auf Kubernetes betreiben"
 slug: "kubevirt-whatis"
 description: "Was ist KubeVirt? Virtuelle Maschinen auf Kubernetes wie Container betreiben: Kernkonzepte, die erste VM & wann sich KubeVirt lohnt. Der Einstieg."
 date: 2026-01-26T00:00:00+00:00
-lastmod: 2026-11-25T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kubevirt/tk-blogpost-kubevirt_share-image.jpg"]
 img_border: true
@@ -149,7 +149,7 @@ Use KubeVirt when you:
 
 - **Haben Legacy- oder von Drittanbietern bereitgestellte Anwendungen, die nicht containerisiert werden können:** Führen Sie diese als VMs innerhalb Ihrer Kubernetes-Plattform aus, zusammen mit modernen containerisierten Diensten.
 - **Bauen eine einheitliche Plattform für VMs und Container auf:** Eine Control Plane (Kubernetes) für Netzwerk, Speicher, Monitoring und Automatisierung.
-- **Möchten schrittweise modernisieren:** Zuerst Workloads als VMs "lift-and-shift" migrieren, dann nach eigenem Tempo in Container refaktorieren.
+- **Möchten schrittweise modernisieren:** Zuerst Workloads als VMs «lift-and-shift» migrieren, dann nach eigenem Tempo in Container refaktorieren.
 - **Benötigen konsistente CI/CD- oder GitOps-Prozesse für alles:** VM-Definitionen in Git verwalten und mit ArgoCD deployen, genau wie Container.
 - **Führen temporäre oder Test-VMs in Kubernetes-Clustern aus:** Ideal für Entwicklung, Integrationstests oder kurzlebige Sandbox-Umgebungen.
 - und vieles mehr

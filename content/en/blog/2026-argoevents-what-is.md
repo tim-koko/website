@@ -4,7 +4,7 @@ seoTitle: "What is Argo Events? Event-Driven Kubernetes"
 slug: "argoevents-what-is"
 description: "What is Argo Events? Event-driven automation on Kubernetes explained: the 4 building blocks, a webhook example & typical use cases."
 date: 2026-09-09T00:00:00+00:00
-lastmod: 2026-09-09T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/argocd/argocd-what-is-1200x630.png"]
 img_border: true
@@ -19,7 +19,7 @@ post_img: "images/blog/argocd/argocd-what-is-1500x1000.png"
 lead: "While Argo CD manages state, clean standards are often lacking for events from the outside world: custom receiver apps create security risks and clutter. How can event-driven actions be managed just as declaratively as GitOps state?"
 ---
 
-With Argo Events. As a logical addition to Argo CD, the tool transforms the cluster into an event-driven platform—fully automated, declarative, and without script sprawl.
+With Argo Events. As a logical addition to Argo CD, the tool transforms the cluster into an event-driven platform – fully automated, declarative, and without script sprawl.
 
 ### The Problem: The "Glue Code" Swamp
 
@@ -37,7 +37,7 @@ How do many teams solve these requirements today? They write their own small Fla
 
 In the [first part]({{< relref "/blog/2026-argocd-what-is.md" >}}) of our series, we saw how **Argo CD** continuously reconciles the *desired state* of the infrastructure. **Argo Events** is the logical partner for the other side of the coin: it controls the *actions* (events) triggered by external stimuli.
 
-You can think of Argo Events like a **smart home motion detector**: the sensor on the wall registers movement at the door (EventSource), sends the signal across the home network (EventBus), checks whether it's already dark outside (Sensor), and turns on the light if so (Trigger). In the exact same way, Argo Events reacts to stimuli from the outside world—such as a file upload or a webhook—and automatically executes the appropriate action in the cluster.
+You can think of Argo Events like a **smart home motion detector**: the sensor on the wall registers movement at the door (EventSource), sends the signal across the home network (EventBus), checks whether it's already dark outside (Sensor), and turns on the light if so (Trigger). In the exact same way, Argo Events reacts to stimuli from the outside world – such as a file upload or a webhook – and automatically executes the appropriate action in the cluster.
 
 Argo Events is a declarative, event-driven automation framework for Kubernetes. Instead of writing custom code to receive events, event sources and reactions are defined simply as Kubernetes resources (Custom Resources).
 
@@ -48,7 +48,7 @@ It strictly decouples the event producer (e.g., a GitHub webhook) from the event
 The inner workings of Argo Events are based on four clear components that seamlessly mesh together:
 
 * **1. EventBus:** The foundation and transport path in the cluster. It acts as an internal messaging network (usually based on NATS JetStream) that routes events securely and with high availability between EventSources and Sensors.
-* **2. EventSource:** Defines *where* an event comes from. Argo Events supports over 20 event sources out of the box—including Webhooks, MinIO, Kafka, GCP PubSub, AWS SQS/SNS, GitHub/GitLab, Calendar, Slack, or K8s Resources.
+* **2. EventSource:** Defines *where* an event comes from. Argo Events supports over 20 event sources out of the box – including Webhooks, MinIO, Kafka, GCP PubSub, AWS SQS/SNS, GitHub/GitLab, Calendar, Slack, or K8s Resources.
 * **3. Sensor:** The filter and decision-maker. It listens to the EventBus, evaluates conditions (e.g., *"Is the payload content correct?"*), and decides whether an action should be triggered.
 * **4. Trigger:** The actual action inside the Sensor. As soon as the Sensor gives the green light, the Trigger executes the result (e.g., creating a K8s Job or triggering an Argo CD Sync).
 
@@ -163,8 +163,8 @@ In modern cloud-native development, there are recurring scenarios where switchin
 
 Argo Events ends the era of cobbled-together scripts and custom event receivers. Together with Argo CD, an architecture emerges that not only keeps its state under control, but also reacts dynamically, securely, and without maintenance overhead to stimuli from the environment.
 
-The best part: a trigger in Argo Events is by no means limited to simple Kubernetes Jobs. When event processing requirements become more complex—for example, when multi-stage data pipelines, parallel test runs, or complex Directed Acyclic Graphs (DAGs) are needed—the next major building block of the Argo ecosystem comes into play.
+The best part: a trigger in Argo Events is by no means limited to simple Kubernetes Jobs. When event processing requirements become more complex – for example, when multi-stage data pipelines, parallel test runs, or complex Directed Acyclic Graphs (DAGs) are needed – the next major building block of the Argo ecosystem comes into play.
 
-*In the next part of our blog series, we will focus on **Argo Workflows**—the powerful workflow engine for Kubernetes.*
+*In the next part of our blog series, we will focus on **Argo Workflows** – the powerful workflow engine for Kubernetes.*
 
 *Whether you need strategic architecture consulting or hands-on support directly in your cloud-native project: Feel free to reach out to our team to eliminate script clutter from your clusters for good.*

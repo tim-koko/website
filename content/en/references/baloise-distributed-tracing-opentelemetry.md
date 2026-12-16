@@ -5,7 +5,7 @@ slug: "baloise-distributed-tracing-plattform-poc-auf-basis-von-opentelemetry-und
 description: "Distributed tracing for Baloise: a PoC with OpenTelemetry & Grafana Tempo on OpenShift as an open source alternative to proprietary tools. Read the story!"
 lead: "Cloud Native Tracing for Baloise: Successful PoC using OpenTelemetry & Grafana Tempo. A scalable alternative to proprietary tools. See the results!"
 date: 2025-04-14T00:00:00+00:00
-lastmod: 2025-12-07T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/projects/tk-Ref-Baloise-OtelPoc-1200x630px-og.png"]
 Sitemap:
@@ -61,7 +61,7 @@ In collaboration with tim&koko, Baloise initiated a Proof of Concept (PoC) to de
 
 ## Client Testimonial
 
-“Once again, thank you for the excellent support. I don’t think we would have progressed this quickly without you—if at all.”
+“Once again, thank you for the excellent support. I don’t think we would have progressed this quickly without you – if at all.”
 
 **Michael Mühlebach**, Product Owner IT-Services
 

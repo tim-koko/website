@@ -5,7 +5,7 @@ titleVisible: "OpenShift Virtualization"
 titleSublineVisible: "tim&koko lab"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2022-10-31T00:00:00+00:00
-lastmod: 2026-02-16T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'kubevirt-introduction', 'kubevirt-training']
 netlifyFormname: "lab-registration"
@@ -41,15 +41,15 @@ In this half-day lab, you'll first receive a theoretical introduction to the fun
   * Getting started – Create, start and stop virtual machines, console access
   * Live migration – migrate virtual machines
   * Scaling – Scale VMs
-  * Cloud-init - Initialize VMs with startup scripts
-  * Instance types - Define VM flavors with instance types and preferences
+  * Cloud-init – Initialize VMs with startup scripts
+  * Instance types – Define VM flavors with instance types and preferences
 * Apéro
 
 &nbsp;
 
 ### Dates
 
-* April 23, 2026, 13:15 - 16:30 Labs, Apéro at Puzzle ICT from 16:30. [Register here!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
+* April 23, 2026, 13:15–16:30 Labs, Apéro at Puzzle ICT from 16:30. [Register here!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
 
 <!-- * There are currently no dates available -->
 

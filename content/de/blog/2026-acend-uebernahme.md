@@ -3,7 +3,7 @@ title: "acend ist Teil von tim&koko"
 slug: "acend-uebernahme"
 description: "acend gehört je zur Hälfte tim&koko und Puzzle. Was die Übernahme für Kund:innen und Trainings bedeutet und wie es mit acend weitergeht."
 date: 2026-02-17T00:00:00+00:00
-lastmod: 2026-02-26T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/acend/tk-blogpost-acend-uebernahme-1200x630.png"]
 img_border: false
@@ -43,7 +43,7 @@ Das macht acend zu einem zentralen Baustein unserer langfristigen Vision.
 Inhaltlich bleibt vieles gleich und wird sogar erweitert:
 
 * Die bestehenden Technologien und Trainings bleiben erhalten.
-* Seit Anfang Jahr wurde das Portfolio um das neue Training [„Softwareentwicklung mit KI“](https://acend.ch/trainings/ai-dev/) ergänzt.
+* Seit Anfang Jahr wurde das Portfolio um das neue Training [«Softwareentwicklung mit KI»](https://acend.ch/trainings/ai-dev/) ergänzt.
 * Trainings können weiterhin von Einzelpersonen und Firmen gebucht werden.
 * Auch viele der bisherigen Trainer:innen bleiben Teil von acend.
 

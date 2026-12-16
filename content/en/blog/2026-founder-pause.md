@@ -4,7 +4,7 @@ seoTitle: "Founder Break: Months Away, Business Running"
 slug: "founder-pause"
 description: "Cycling to the North Cape: how Sarah & Thömu took months off as founders without tim&koko standing still. Handovers, financing & lessons learned."
 date: 2026-11-05T00:00:00+00:00
-lastmod: 2026-11-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/founder-pause/tk-blogpost-founder-pause-1200x630.png"]
 img_border: false
@@ -86,4 +86,4 @@ A longer break taken by founders feels like a risk at first. In reality, however
 
 - **Role Model for a Modern Work Culture:** When leadership demonstrates that work-life balance, sabbaticals, and workations are more than just lip service, it strengthens the entire company culture.
 
-**Our Conclusion:** Dare to do it! A company that functions without the constant presence of its founders isn't a risk — it's the sign of a mature, functioning, and scalable business model.
+**Our Conclusion:** Dare to do it! A company that functions without the constant presence of its founders isn't a risk – it's the sign of a mature, functioning, and scalable business model.

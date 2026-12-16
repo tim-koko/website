@@ -3,7 +3,7 @@ title: "Titel (max. 75 Zeichen)"
 slug: "test-blog-artikel"
 description: "SEO Optimierte Description"
 date: 2023-03-29T00:00:00+00:00
-lastmod: 2026-02-19T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/test.jpg"]
 #braucht es nur bei blog post images für technologien
@@ -201,8 +201,8 @@ begleiten dich Schritt für Schritt, sodass du die wichtigsten Konzepte und Funk
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 
 {{% blockquote
@@ -224,8 +224,8 @@ Person 1 und 2
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 {{< /accordion-item>}}
 {{< /accordion >}}

@@ -6,7 +6,7 @@ titleVisible: "OpenShift Virtualization"
 titleSublineVisible: "Accelerator-Package"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2022-10-31T00:00:00+00:00
-lastmod: 2026-11-25T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'openshift-virtualization', 'kubevirt-training']
 images: ["images/landing-pages/tk-landingpage-labs-OG-1200x630.png"]
@@ -65,7 +65,7 @@ The **OpenShift Virtualization Accelerator Package** accelerates customers' adop
 
 &nbsp;
 
-### Phase 1 - Discovery
+### Phase 1 – Discovery
 
 Gain a comprehensive understanding of the customer’s current setup, processes, and goals to align OpenShift Virtualization with their business strategy.
 
@@ -78,7 +78,7 @@ Gain a comprehensive understanding of the customer’s current setup, processes,
 
 &nbsp;
 
-### Phase 2 - Team Enablement and PoC
+### Phase 2 – Team Enablement and PoC
 
 Educate the customer’s team with foundational OpenShift Virtualization skills and setup a proof-of-concept (PoC) platform for hands-on experience.
 
@@ -91,7 +91,7 @@ Educate the customer’s team with foundational OpenShift Virtualization skills 
 
 &nbsp;
 
-### Phase 3 - Workload Assessment and Migration Planning
+### Phase 3 – Workload Assessment and Migration Planning
 
 Create a structured approach for workload migration, focusing on identifying high-impact workloads and developing a feasible migration plan.
 

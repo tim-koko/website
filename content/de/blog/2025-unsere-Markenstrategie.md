@@ -4,7 +4,7 @@ seoTitle: "Unsere Markenstrategie – Was tim&koko ausmacht"
 slug: "unsere-markenstrategie" 
 description: "Into the Cloud: Unsere DNA, unser Antrieb & unsere Haltung. Ein ehrlicher Einblick in die Marke tim&koko. Cloud Native, Menschlichkeit & Mut." 
 date: 2025-07-07T15:00:00+00:00 
-lastmod: 2025-08-05T15:00:00+00:00 
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false 
 images: ["images/blog/unsere-markenstrategie/20221018-TimKoko_Bern_0306.jpg"] # Open Graph bild, das angezeigt wird, wenn man die URL bspw. im google chat oder auf LinkedIn postet
 img_border: false 
@@ -48,7 +48,7 @@ Bei tim&koko stehen Offenheit und Transparenz im Mittelpunkt. Open Source und of
 
 ## Anpacken und handeln
 
-Wir sind pragmatisch und lösungsorientiert. Bei uns zählt nicht nur die Idee, sondern auch die Umsetzung. Wir packen an und sorgen dafür, dass unsere Projekte nicht nur gut aussehen, sondern auch Ergebnisse liefern, die wirken. Für uns gilt: „Done is better than perfect.“
+Wir sind pragmatisch und lösungsorientiert. Bei uns zählt nicht nur die Idee, sondern auch die Umsetzung. Wir packen an und sorgen dafür, dass unsere Projekte nicht nur gut aussehen, sondern auch Ergebnisse liefern, die wirken. Für uns gilt: «Done is better than perfect.»
 
 ## Der Mensch steht im Mittelpunkt
 
@@ -74,6 +74,6 @@ Obwohl wir professionell und ambitioniert arbeiten, behalten wir immer eine gewi
 
 Bei tim&koko sind wir immer einen Schritt voraus, wenn es um neue Technologien geht. Wir machen komplexe Dinge zugänglich und sorgen dafür, dass unsere Kund:innen den Überblick behalten.
 
-Das ist unsere DNA bei tim&koko – eine Kombination aus technologischer Expertise, Menschlichkeit und einer positiven Einstellung. Wir glauben daran, dass man gemeinsam mehr erreicht und freuen uns, Unternehmen auf ihrem Weg in die Cloud zu begleiten. Bleibt gespannt auf weitere Einblicke hinter die Kulissen in unserer Blogserie „tim&koko Behind the Scene“!
+Das ist unsere DNA bei tim&koko – eine Kombination aus technologischer Expertise, Menschlichkeit und einer positiven Einstellung. Wir glauben daran, dass man gemeinsam mehr erreicht und freuen uns, Unternehmen auf ihrem Weg in die Cloud zu begleiten. Bleibt gespannt auf weitere Einblicke hinter die Kulissen in unserer Blogserie «tim&koko Behind the Scene»!
 
 Euer tim&koko-Team

@@ -3,7 +3,7 @@ title: "Quarkus Developer Experience"
 slug: "quarkus-developer-experience"
 description: "Java-Entwicklung mit Turbo: Quarkus bietet schnellen Startup, Live Coding & Dev Services. Erlebe echte Developer Joy für deine Microservices."
 date: 2024-05-21T00:00:00+00:00
-lastmod: 2025-08-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/quarkus/tk-blogpost-02_quarkus_share-image.jpg"]
 img_border: true
@@ -98,7 +98,7 @@ $ quarkus image build --clean --native
 [INFO] ------------------------------------------------------------------------
 ```
 
-Wie man schon vermuten kann, dauert der native Build einiges länger und ist viel ressourcenintensiver - das ist normal. Die nativ kompilierte Applikation erreicht Lichtgeschwindigkeits-ähnliche Startup Zeiten! Um dies zu demonstrieren und selbst zu erleben, starten wir den Container selbst:
+Wie man schon vermuten kann, dauert der native Build einiges länger und ist viel ressourcenintensiver – das ist normal. Die nativ kompilierte Applikation erreicht Lichtgeschwindigkeits-ähnliche Startup Zeiten! Um dies zu demonstrieren und selbst zu erleben, starten wir den Container selbst:
 
 ```bash
 $ docker run user/example:1.0.0-SNAPSHOT
@@ -112,13 +112,13 @@ INFO  [io.quarkus] (main) Profile prod activated.
 INFO  [io.quarkus] (main) Installed features: [cdi, rest, smallrye-context-propagation, vertx]
 ```
 
-Blitzschnell startet die Applikation und ist bereit, Traffic zu empfangen! Nur in 16 ms ist unsere kleine Demo-App bereit - und das noch mit Java! Schnelligkeit ist aber nur einer der vielen Vorteile von Quarkus!
+Blitzschnell startet die Applikation und ist bereit, Traffic zu empfangen! Nur in 16 ms ist unsere kleine Demo-App bereit – und das noch mit Java! Schnelligkeit ist aber nur einer der vielen Vorteile von Quarkus!
 
 ### Developer Joy mit Live Coding
 
 Quarkus kommt auch mit dem mächtigen Feature «Live Coding», das uns Entwickler:innen endlich erlaubt Code Changes, ohne manuelle Restarts zu sehen! Dieses Feature ist besonders hilfreich, wenn wir an grösseren Applikationen oder komplexeren Problemen arbeiten. Devs können sich auf ihr Kerngeschäft konzentrieren, das Coden, und Quarkus übernimmt Änderungen automatisch, was den Entwicklungsprozess höchstgradig effizient und interaktiv macht!
 
-Das Live Reload Feature, welches Frontend Entwickler:innen schon seit der Entstehung des Universums haben, bringt einige Vorteile mit sich. Änderungen an APIs oder Businesscode sehen wir bei dem nächsten Aufruf direkt - jedoch lassen sich auch andere Quality of Life Features damit implementieren.
+Das Live Reload Feature, welches Frontend Entwickler:innen schon seit der Entstehung des Universums haben, bringt einige Vorteile mit sich. Änderungen an APIs oder Businesscode sehen wir bei dem nächsten Aufruf direkt – jedoch lassen sich auch andere Quality of Life Features damit implementieren.
 
 Wir starten unsere Applikation im Dev-Mode und testen den vordefinierten REST Endpunkt `/hello`:
 
@@ -190,7 +190,7 @@ Press [r] to resume testing, [o] Toggle test output, [:] for the terminal, [h] f
 
 Wie erwartet hat der Dev-Mode die Änderungen erkannt und beim nächsten Request unsere Applikation neu gestartet.
 
-Des Weiteren sehen wir im Console Output einen Hinweis auf ein weiteres Feature  «resume testing» ([r]). Dies ist ein weiteres Feature, das durch den Live Reload erst möglich wird: Continuous Testing (<https://quarkus.io/guides/continuous-testing>)! Immer wenn sich Code in der Applikation ändert, werden die Tests ausgeführt, die durch die Änderungen beeinflusst werden - und dies alles während man an der laufenden Applikation entwickelt.
+Des Weiteren sehen wir im Console Output einen Hinweis auf ein weiteres Feature  «resume testing» ([r]). Dies ist ein weiteres Feature, das durch den Live Reload erst möglich wird: Continuous Testing (<https://quarkus.io/guides/continuous-testing>)! Immer wenn sich Code in der Applikation ändert, werden die Tests ausgeführt, die durch die Änderungen beeinflusst werden – und dies alles während man an der laufenden Applikation entwickelt.
 
 Um das Feature zu testen, können wir einfach in der laufenden Konsole die [r] Taste drücken:
 
@@ -206,7 +206,7 @@ Expected: is "Hello from RESTEasy Reactive"
     at org.acme.GreetingResourceTest.testHelloEndpoint(GreetingResourceTest.java:18)
 ```
 
-Da wir die GreetingResource Klasse verändert haben, wird sie auch nicht mehr «Hello from RESTEasy Reactive» zurückgeben und somit wird auch der Test fehlschlagen. Wir können nun den Test mit der richtigen Response anpassen und Quarkus wird automatisch die Tests noch einmal ausführen - dieses Mal hoffentlich mit einem positiven Ergebnis!
+Da wir die GreetingResource Klasse verändert haben, wird sie auch nicht mehr «Hello from RESTEasy Reactive» zurückgeben und somit wird auch der Test fehlschlagen. Wir können nun den Test mit der richtigen Response anpassen und Quarkus wird automatisch die Tests noch einmal ausführen – dieses Mal hoffentlich mit einem positiven Ergebnis!
 
 ```bash
 INFO  [io.qua.test] (Test runner thread) All tests are now passing
@@ -291,7 +291,7 @@ mp.messaging.outgoing.words-out.topic=words
 mp.messaging.incoming.words-in.auto.offset.reset=earliest
 ```
 
-Wir sehen, dass die Channels `word-in` und `word-out` bereits konfiguriert und mit den entsprechenden Topics verbunden sind. Alle Entwickler:innen, die sich schon einmal die Mühe gemacht haben, ihr Kafka-System lokal aufzusetzen, wissen, dass es ein mühsames Unterfangen werden kann. Nicht mit Quarkus - was wir in Kürze sehen werden.
+Wir sehen, dass die Channels `word-in` und `word-out` bereits konfiguriert und mit den entsprechenden Topics verbunden sind. Alle Entwickler:innen, die sich schon einmal die Mühe gemacht haben, ihr Kafka-System lokal aufzusetzen, wissen, dass es ein mühsames Unterfangen werden kann. Nicht mit Quarkus – was wir in Kürze sehen werden.
 
 Wir starten die neue Applikation im Dev-Mode und beobachten das Terminal:
 
@@ -332,7 +332,7 @@ Könnt ihr euch noch an das 12-Faktor Application Manifesto erinnern (<https://1
 
 Das Framework erlaubt es uns, dieses Paradigma zu verfolgen und zu leben. Wie im Beispiel oben gesehen, erlaubt uns die Extension ohne Weiteres eine strikte Separierung von Konfiguration und Code. Unnötige Komplexität, wie Broker-Konfiguration oder Ähnliches, werden strikt weggelassen. In einer Produktionsumgebung würden weitere Konfigurationen, wie die Kafka-Broker `KAFKA_BOOTSTRAP_SERVERS=kafka:9092`, als Umgebungsvariable hinzugefügt.
 
-Natürlich haben wir auch Tradeoffs, die wir beachten müssen: Einige Konfiugrations-Properties in Quarkus und den Extensions können nur zur Build-Time verändert werden. Durch die Natur Quarkus unterscheiden wir zwischen Build-Time und Laufzeit-Properties. Build Time Optionen können - wie der Name suggeriert - nicht verändert werden, nachdem die Applikation gebaut wurde. Die Laufzeit Properties sind die Einstellungsmöglichkeiten mit welcher die Applikation initialisiert werden.
+Natürlich haben wir auch Tradeoffs, die wir beachten müssen: Einige Konfiugrations-Properties in Quarkus und den Extensions können nur zur Build-Time verändert werden. Durch die Natur Quarkus unterscheiden wir zwischen Build-Time und Laufzeit-Properties. Build Time Optionen können – wie der Name suggeriert – nicht verändert werden, nachdem die Applikation gebaut wurde. Die Laufzeit Properties sind die Einstellungsmöglichkeiten mit welcher die Applikation initialisiert werden.
 
 Aufgrund der vollständigen Dokumentation von Quarkus, können wir jederzeit schnell überprüfen, welche Config Properties wann verfügbar sind. Die Dokumentationsseite mit allen Config Properties gibt eine gute Referenz für alle verfügbaren Konfigurationen (<https://quarkus.io/guides/all-config>). Built-Time Optionen sind mit einem kleinen Schlösschen markiert.
 

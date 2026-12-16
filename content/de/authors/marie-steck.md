@@ -4,7 +4,7 @@ slug: "marie-steck"
 description: "Marie Steck ist Project Manager bei tim&koko und sorgt für Struktur und gute Laune. Profil, Steckbrief und ihre Blogbeiträge."
 draft: false
 date: 2025-03-01T00:00:00+00:00
-lastmod: 2025-12-09T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 tk_teammamber: true
 image: "/images/team/marie.jpg"
 designation: "Project Manager"
@@ -38,4 +38,4 @@ Eichhörnchen – sammelt Aufgaben wie Nüsse und weiss trotzdem, wo sie alle ve
 
 🎓 Life Hack
 
-„Ctrl + Z“ rettet mehr Leben als man denkt.
+«Ctrl + Z» rettet mehr Leben als man denkt.

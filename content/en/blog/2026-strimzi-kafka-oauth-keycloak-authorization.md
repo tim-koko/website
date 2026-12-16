@@ -4,7 +4,7 @@ seoTitle: "Kafka OAuth 2 with Strimzi and Keycloak – Part 2"
 slug: "kafka-oauth-strimzi-keycloak-authorization"
 description: "Kafka OAuth 2 with Strimzi & Keycloak, part 2: fine-grained authorization with the KeycloakAuthorizer for isolated topics in multi-tenant clusters."
 date: 2026-04-01T01:00:00+00:00
-lastmod: 2026-04-01T01:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kafka-strimzi-v1/tk-blogpost-strimzi-v1-share-image.jpg"]
 img_border: true
@@ -257,7 +257,7 @@ Resources define what we are protecting. The general pattern is `RESOURCE_TYPE:N
 with `*` highly reduces the number of resources needed.
 
 For each tenant we create a `Topic` and `Group` resource. The scopes defined on a resource specify which operations
-are **possible** on this resource — they do not implicate that access is granted automatically.
+are **possible** on this resource – they do not implicate that access is granted automatically.
 
 ```shell
 for tenant in timkoko acmecorp umbrellacorp; do
@@ -339,9 +339,9 @@ on the effective client, multiple permissions must be created.
 
 For each tenant we create three permissions:
 
-1. **Read topics** — allows reading from `Topic:<tenant>-*` via the reader policy
-2. **Consumer group** — allows using consumer groups `Group:<tenant>-*` via the reader policy
-3. **Write topics** — allows writing to `Topic:<tenant>-*` via the writer policy
+1. **Read topics** – allows reading from `Topic:<tenant>-*` via the reader policy
+2. **Consumer group** – allows using consumer groups `Group:<tenant>-*` via the reader policy
+3. **Write topics** – allows writing to `Topic:<tenant>-*` via the writer policy
 
 ```shell
 for tenant in timkoko acmecorp umbrellacorp; do
@@ -437,7 +437,7 @@ The `authorization` section in the decoded token should contain the granted perm
 }
 ```
 
-Notice that only `timkoko-*` resources are present — there is no access to `acmecorp-*` or `umbrellacorp-*` resources.
+Notice that only `timkoko-*` resources are present – there is no access to `acmecorp-*` or `umbrellacorp-*` resources.
 
 ### Test Authorization from a Kafka CLI Pod
 
@@ -460,7 +460,7 @@ ssl.truststore.password=${TRUSTSTORE_PASSWORD}
 EOF
 ```
 
-**List topics** — should only show the tenant's own topic:
+**List topics** – should only show the tenant's own topic:
 
 ```shell
 ./bin/kafka-topics.sh --bootstrap-server my-kafka-cluster-kafka-bootstrap:9094 --command-config /tmp/client.properties --list
@@ -472,7 +472,7 @@ Expected output:
 timkoko-topic-demo-v0
 ```
 
-**Produce to own topic** — should succeed:
+**Produce to own topic** – should succeed:
 
 ```shell
 echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
@@ -482,7 +482,7 @@ echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
   --topic timkoko-topic-demo-v0
 ```
 
-**Consume from own topic** — should succeed:
+**Consume from own topic** – should succeed:
 
 ```shell
 ./bin/kafka-console-consumer.sh \
@@ -493,7 +493,7 @@ echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
   --from-beginning --max-messages 1
 ```
 
-**Produce to another tenant's topic** — should be denied:
+**Produce to another tenant's topic** – should be denied:
 
 ```shell
 echo "hello" | ./bin/kafka-console-producer.sh  \
@@ -510,7 +510,7 @@ ERROR [Producer clientId=console-producer] Topic authorization failed for topics
 org.apache.kafka.common.errors.TopicAuthorizationException: Not authorized to access topics: [acmecorp-topic-demo-v0]
 ```
 
-**Consume from another tenant's topic** — should be denied as well:
+**Consume from another tenant's topic** – should be denied as well:
 
 ```shell
 ./bin/kafka-console-consumer.sh \
@@ -534,7 +534,7 @@ Combining Strimzi, Keycloak, and OAuth 2 provides a scalable, centralized approa
    naming convention.
 
 Onboarding new tenants requires only: creating a Keycloak client, adding it to the appropriate groups, creating the
-authorization resources, policies, and permissions — without modifying the Kafka cluster configuration itself.
+authorization resources, policies, and permissions – without modifying the Kafka cluster configuration itself.
 
 ## Do you need help or guidance?
 

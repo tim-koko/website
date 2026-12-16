@@ -4,7 +4,7 @@ seoTitle: "Kubernetes Operators and Custom Resources"
 slug: "operators-custom-resources"
 description: "Understanding Kubernetes: How Operators & Custom Resources (CRDs) automate complex apps. A deep dive into the OpenTelemetry Operator."
 date: 2025-03-11T00:00:00+00:00
-lastmod: 2025-08-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/operator-custom-resources/tk-blogpost-operator-3000x2000.png"]
 img_border: true
@@ -18,17 +18,17 @@ post_img: "images/blog/operator-custom-resources/tk-blogpost-operator-3000x2000.
 lead: "Kubernetes is a powerful system, but managing complex applications often requires more than just built-in resources. This is where Operators and Custom Resources come into play. They extend the Kubernetes API and bring automation to the next level, enabling native management of specialized software. In this post, we’ll explore how the OpenTelemetry Operator works, the CustomResourceDefinitions (CRDs) it introduces, and why Operators are an essential part of modern Kubernetes environments."
 --- 
 
-Kubernetes is built on a powerful automation model called the **Controller Pattern**, which ensures that the actual state of the cluster always matches the desired state. Every resource in Kubernetes—whether it's a **Deployment**, **Service**, or **ConfigMap**—is continuously managed by a **Controller**. These Controllers operate in a loop, constantly **observing**, **comparing**, and **reconciling** the cluster state.
+Kubernetes is built on a powerful automation model called the **Controller Pattern**, which ensures that the actual state of the cluster always matches the desired state. Every resource in Kubernetes – whether it's a **Deployment**, **Service**, or **ConfigMap** – is continuously managed by a **Controller**. These Controllers operate in a loop, constantly **observing**, **comparing**, and **reconciling** the cluster state.
 
 {{< svg "assets/images/blog/operator-custom-resources/operator-pattern.svg" >}}
 <br>
 <br>
 
-Operators follow this same principle but extend it beyond built-in Kubernetes objects. Instead of just managing Pods or ReplicaSets, an Operator defines **custom resources** and uses a Controller to manage complex applications like databases, monitoring systems, or observability tools. This means that an Operator doesn't just deploy software—it actively manages its lifecycle, handling tasks like configuration updates, scaling, and version upgrades, all while ensuring the system stays in the desired state.
+Operators follow this same principle but extend it beyond built-in Kubernetes objects. Instead of just managing Pods or ReplicaSets, an Operator defines **custom resources** and uses a Controller to manage complex applications like databases, monitoring systems, or observability tools. This means that an Operator doesn't just deploy software – it actively manages its lifecycle, handling tasks like configuration updates, scaling, and version upgrades, all while ensuring the system stays in the desired state.
 
 ## Why Are Operators and Custom Resources Essential?
 
-Kubernetes was designed to be extensible. While built-in resources like Deployments, Services, and ConfigMaps handle standard workloads, many applications require more sophisticated automation—think of observability tools, databases, and service meshes. To enable this, Operators introduce Custom Resources (CR) by defining CustomResourceDefinitions (CRD) into Kubernetes. A CRD extends the Kubernetes API by specifying the schema and behavior of a new resource type. Once the CRD is installed in the cluster, users can create instances of the custom resource, and the Operator ensures they are managed correctly.
+Kubernetes was designed to be extensible. While built-in resources like Deployments, Services, and ConfigMaps handle standard workloads, many applications require more sophisticated automation – think of observability tools, databases, and service meshes. To enable this, Operators introduce Custom Resources (CR) by defining CustomResourceDefinitions (CRD) into Kubernetes. A CRD extends the Kubernetes API by specifying the schema and behavior of a new resource type. Once the CRD is installed in the cluster, users can create instances of the custom resource, and the Operator ensures they are managed correctly.
 
 Take **OpenTelemetry**, for example. Instead of manually deploying and configuring collectors, exporters, and instrumentation, the **OpenTelemetry Operator** automates everything using Kubernetes-native **Custom Resources**.
 

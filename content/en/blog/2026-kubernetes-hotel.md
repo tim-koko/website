@@ -4,7 +4,7 @@ seoTitle: "The Kubernetes Hotel: Orchestration Explained"
 slug: "kubernetes-hotel"
 description: "Kubernetes explained simply: pods, nodes, GitOps & security, illustrated by a fully automated hotel. Container orchestration without the jargon."
 date: 2026-07-08T00:00:00+00:00
-lastmod: 2026-07-08T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kubernetes-hotel/tk-blogpost-kubernetes-hotel-1200x630.png"]
 img_border: false
@@ -37,7 +37,7 @@ Before the first guests can move in, the hotel needs a foundation. There are two
 
 ### Automated Structural Shell via 3D Printer (IaC)
 
-In a modern IT hotel, nobody clicks rooms together using a mouse anymore. Instead, Infrastructure-as-Code (IaC) is used—currently often with tools like Terraform.
+In a modern IT hotel, nobody clicks rooms together using a mouse anymore. Instead, Infrastructure-as-Code (IaC) is used – currently often with tools like Terraform.
 Think of it like a gigantic 3D printer. You feed it a digital blueprint (code) and press start. The printer automatically pours the foundation, raises the walls, and connects the hotel to the street. Exactly according to plan, without any human error.
 
 ### Interior Design via Shopping List (GitOps)

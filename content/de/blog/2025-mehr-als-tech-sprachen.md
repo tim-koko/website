@@ -3,7 +3,7 @@ title: "Wir sprechen nicht nur Tech-Sprachen"
 slug: "nicht-nur-tech-sprachen"
 description: "Java, Go & Griechisch? Bei tim&koko sprechen wir nicht nur Tech. Lerne unser Team und unsere 9 Sprachen kennen. Persönliche Einblicke hier!"
 date: 2025-05-28T00:00:00+00:00
-lastmod: 2025-08-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/sprachen/tk-blogpost-sprachen-1200x630.png"]
 Sitemap:
@@ -20,21 +20,21 @@ lead: "Als Cloud Native Consultants und Architekten sprechen wir viele Sprachen 
 
 ### Unser Name, unsere Philosophie
 
-Der Name tim&koko ist kein Zufall. Er ist inspiriert vom Gorilla-Weibchen Koko, das Gebärdensprache beherrschte und damit eindrucksvoll bewies, wie mächtig und verbinden Sprache sein kann. Genau diese Art der Verbindung streben wir an - nicht nur technisch, sondern auch menschlich. Kommunikation auf Augenhöhe ist für uns nicht nur ein Marketingversprechen, sondern gelebter Alltag.
+Der Name tim&koko ist kein Zufall. Er ist inspiriert vom Gorilla-Weibchen Koko, das Gebärdensprache beherrschte und damit eindrucksvoll bewies, wie mächtig und verbinden Sprache sein kann. Genau diese Art der Verbindung streben wir an – nicht nur technisch, sondern auch menschlich. Kommunikation auf Augenhöhe ist für uns nicht nur ein Marketingversprechen, sondern gelebter Alltag.
 
 ### Tech-Sprachen? Check. Menschensprache? Auch!
 
-In der Tech-Welt sind wir in vielen "Sprachen" zuhause und natürlich auch Englisch, der Lingua Franca der IT-Welt. Als Berner Unternehmen sprechen wir ausserdem Schweizerdeutsch – und ja, auch Hochdeutsch, wenn es sein muss. 😉
+In der Tech-Welt sind wir in vielen «Sprachen» zuhause und natürlich auch Englisch, der Lingua Franca der IT-Welt. Als Berner Unternehmen sprechen wir ausserdem Schweizerdeutsch – und ja, auch Hochdeutsch, wenn es sein muss. 😉
 Aber wir können noch mehr. Sprachen faszinieren uns nicht nur beruflich, sondern auch privat. Gemeinsam sprechen wir insgesamt neun Sprachen.
 
-Zugegeben, abgesehen von Sarah, die mal in Genf gelebt und gearbeitet hat, ist unser Französisch ist ein bisschen eingerostet, aber wir kriegen es hin - zumindest ein Bier bestellen klappt immer.
+Zugegeben, abgesehen von Sarah, die mal in Genf gelebt und gearbeitet hat, ist unser Französisch ist ein bisschen eingerostet, aber wir kriegen es hin – zumindest ein Bier bestellen klappt immer.
 
-### Holländisch, Italienisch, Griechisch, Spanisch und Indonesisch - die Exoten im Team
+### Holländisch, Italienisch, Griechisch, Spanisch und Indonesisch – die Exoten im Team
 
-- **Holländisch:** Sarah ist die einzige im Team, die bereits in ihrer Kindheit mit einer “Bonussprache” aufwuchs. Dank ihrer Familie spricht sie fliessend Holländisch.
+- **Holländisch:** Sarah ist die einzige im Team, die bereits in ihrer Kindheit mit einer «Bonussprache» aufwuchs. Dank ihrer Familie spricht sie fliessend Holländisch.
 
-- **Italienisch und Griechisch:** Thömu erweitert unser Sprachportfolio gleich um zwei weitere. Vor seinem Studium verbrachte er einige Monate in Tropea, wo er Italienisch lernte - die perfekte Sprache für la dolce vita. Durch eine frühere Liebe zu einer Griechin hat er auch ein bisschen Griechisch aufgeschnappt - für den vollen Sprachmix.
+- **Italienisch und Griechisch:** Thömu erweitert unser Sprachportfolio gleich um zwei weitere. Vor seinem Studium verbrachte er einige Monate in Tropea, wo er Italienisch lernte – die perfekte Sprache für la dolce vita. Durch eine frühere Liebe zu einer Griechin hat er auch ein bisschen Griechisch aufgeschnappt – für den vollen Sprachmix.
 
 - **Spanisch:** Marie hat ihre Sprachkenntnisse im mexikanischen Tierheim perfektioniert. Nach über einem Jahr in Lateinamerika und regelmässigen Spanischkursen in der Schweiz und Spanien sind Gespräche für sie kein Problem mehr.
 
-- **Indonesich:** Chrigu wollte es etwas exotischer und hat sich an Indoeisch gewagt. Gemeinsam mit seiner Partnerin besucht er zweimal wöchentlich einen Kurs - organisiert von der indonesischen Botschaft. Ein geplanter Urlaub in Indonesien sorgt für den zusätzlichen Motivationsschub.
+- **Indonesich:** Chrigu wollte es etwas exotischer und hat sich an Indoeisch gewagt. Gemeinsam mit seiner Partnerin besucht er zweimal wöchentlich einen Kurs – organisiert von der indonesischen Botschaft. Ein geplanter Urlaub in Indonesien sorgt für den zusätzlichen Motivationsschub.

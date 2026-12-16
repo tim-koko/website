@@ -4,7 +4,7 @@ seoTitle: "Observability with OpenTelemetry on Kubernetes"
 slug: "opentelemetry-introduction"
 description: "Observability in 2025: Why OpenTelemetry is essential for Kubernetes. Logs, metrics & traces combined. Go to the intro guide!"
 date: 2025-03-01T00:00:00+00:00
-lastmod: 2025-08-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/otel/tk-blogpost-otel-1200x630.png"]
 img_border: true
@@ -24,7 +24,7 @@ The first post kicks things off with an introduction to observability and why it
 
 Modern applications are increasingly complex, distributed, and dynamic. Cloud-native architectures, microservices, and Kubernetes-based platforms introduce powerful scalability and flexibility, but they also bring operational challenges. How do you ensure your applications are running as expected? How do you diagnose and fix issues before they impact users? The answer lies in observability.
 
-Observability provides deep insights into system behavior through telemetry data—logs, metrics, and traces—allowing you to understand and troubleshoot performance bottlenecks, failures, and anomalies in real-time. A well-implemented observability strategy is no longer a nice-to-have but a necessity for resilient, high-performing systems.
+Observability provides deep insights into system behavior through telemetry data – logs, metrics, and traces – allowing you to understand and troubleshoot performance bottlenecks, failures, and anomalies in real-time. A well-implemented observability strategy is no longer a nice-to-have but a necessity for resilient, high-performing systems.
 
 ## Understanding Telemetry Signals
 
@@ -69,7 +69,7 @@ As organizations embrace multi-cloud and hybrid environments, OpenTelemetry prov
 
 ### **4. Enhanced Debugging with Correlated Data**
 
-Using OpenTelemetry, you can correlate logs, metrics, and traces, enabling faster root cause analysis. Imagine an HTTP 500 error—traces help pinpoint the failing service, logs provide error details, and metrics reveal performance degradation.
+Using OpenTelemetry, you can correlate logs, metrics, and traces, enabling faster root cause analysis. Imagine an HTTP 500 error – traces help pinpoint the failing service, logs provide error details, and metrics reveal performance degradation.
 
 ## The Business Case for Investing in Observability
 
@@ -82,7 +82,7 @@ Despite the clear benefits, many organizations still underinvest in observabilit
 
 ## Conclusion: The Future is Observability-Driven
 
-In 2025, Kubernetes-native environments demand a mature observability strategy. OpenTelemetry provides the tools to achieve this, offering a standardized, scalable, and vendor-agnostic approach to telemetry collection. Investing in observability is not just about troubleshooting—it’s about enabling a culture of proactive system understanding and reliability.
+In 2025, Kubernetes-native environments demand a mature observability strategy. OpenTelemetry provides the tools to achieve this, offering a standardized, scalable, and vendor-agnostic approach to telemetry collection. Investing in observability is not just about troubleshooting – it’s about enabling a culture of proactive system understanding and reliability.
 
 If your team hasn’t prioritized observability yet, now is the time. Your future self (and your customers) will thank you.
 

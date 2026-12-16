@@ -5,7 +5,7 @@ titleVisible: "OpenShift Virtualization"
 titleSublineVisible: "tim&koko lab"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2022-10-31T00:00:00+00:00
-lastmod: 2026-02-16T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'kubevirt-introduction', 'kubevirt-training']
 netlifyFormname: "lab-registration"
@@ -44,15 +44,15 @@ begleiten dich Schritt für Schritt, sodass du die wichtigsten Konzepte und Funk
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 
 &nbsp;
 
 ### Termine
 
-* 23\. April 2026, 13:15 - 16:30 Uhr Labs, ab 16:30 Uhr Apéro bei Puzzle ICT. [Melde dich hier an!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
+* 23\. April 2026, 13:15–16:30 Uhr Labs, ab 16:30 Uhr Apéro bei Puzzle ICT. [Melde dich hier an!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
 
 <!-- * Zur Zeit gibt es keine Termine -->
 

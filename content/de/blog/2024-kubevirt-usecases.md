@@ -4,7 +4,7 @@ seoTitle: "KubeVirt Journey: Potenzial und Einsatzgebiete"
 slug: "kubevirt-usecases"
 description: "KubeVirt Potenzial nutzen: Infrastruktur vereinheitlichen & Workflows modernisieren. Von Legacy-Migration bis Hardware-Zugriff – die Use Cases."
 date: 2024-11-21T00:00:00+00:00
-lastmod: 2025-01-13T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kubevirt/tk-blogpost-kubevirt_share-image.jpg"]
 img_border: true
@@ -19,7 +19,7 @@ post_img: "images/blog/kubevirt/tk-blogpost-kubevirt.jpg"
 lead: "Der Einsatz von virtuellen Maschinen ist heutzutage nicht mehr wegzudenken. Neben dem Ersatz von bestehenden Virtualisierungslösungen bietet KubeVirt das Potenzial um Infrastrukturen und Workflows zu modernisieren."
 ---
 
-Im zweiten Blogpost unserer KubeVirt-Serie (Teil 1: [KubeVirt Journey - Einführung in die Verwaltung von virtuellen Maschinen in Kubernetes]({{< ref "blog/2024-kubevirt-introduction" >}})) schauen wir uns die Einsatztgebiete von KubeVirt an. Die Technologie hat sich zum Ziel gesetzt, die Verwendung von virtuelle Maschinen
+Im zweiten Blogpost unserer KubeVirt-Serie (Teil 1: [KubeVirt Journey – Einführung in die Verwaltung von virtuellen Maschinen in Kubernetes]({{< ref "blog/2024-kubevirt-introduction" >}})) schauen wir uns die Einsatztgebiete von KubeVirt an. Die Technologie hat sich zum Ziel gesetzt, die Verwendung von virtuelle Maschinen
 mit modernen Patterns neu zu definieren. Wir bei Tim&Koko sind überzeugt, dass der Cloud-Native-Ansatz von KubeVirt der
 richtige Weg ist, um Infrastrukturen, Workloads und Workflows von traditionellen virtuellen Maschinen zu modernisieren.
 

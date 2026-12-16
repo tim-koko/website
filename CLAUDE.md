@@ -31,6 +31,7 @@ This repo is **public**. Commits, PRs, issues and this file must not contain int
 - **Image metadata:** new images must not carry GPS position, names, camera serials or similar. Run `npm run images:strip -- <file>` on every new photo or graphic before committing; `npm test` (CI) fails otherwise. The strip keeps pixels, colour profile, orientation and the copyright notice of licensed photos. Also check the image itself: no people who haven't agreed, no serial numbers, MAC addresses or licence keys in screenshots.
 - **Images of future-dated posts are public immediately.** Hugo publishes the folders `content/{de,en}/blog/images/…` on the next deploy, even if the post's `date` is still in the future. Images that must stay unpublished until the post appears belong in the drafts (content-toolkit), not here.
 - **Internal links** always use `relref`, never fixed URLs.
+- **Typography (Swiss rules):** German texts use «…» (inner quotes ‹…›), the en dash – with spaces as a dash and without spaces for ranges (2022–2024), no em dash —, and ’ as thousands separator (69’558.25 CHF). English texts use “…” and the en dash with spaces. Code, front matter syntax and shortcodes keep straight quotes. The full rules are in `../processes/prozesse/tk-operative-prozesse/sprache-und-tonalitaet.md` (section «Typografie»).
 - The full blog and reference process (front matter template, images, checklist) is in `../processes/prozesse/tk-operative-prozesse/marketing.md`. That file is the source of truth: read it there and don't copy it here.
 
 ## Dependency updates

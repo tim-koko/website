@@ -3,7 +3,7 @@ title: "tim&koko Jahresrückblick 2024"
 slug: "tim-koko-jahresrueckblick"
 description: "tim&koko Jahresrückblick 2024: Team-Wachstum, Rebranding, Events & Tech-Highlights. Ein Blick zurück auf ein bewegtes & erfolgreiches Jahr."
 date: 2024-12-16T00:00:00+00:00
-lastmod: 2025-08-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/review24/tk-blogpost-review-1200x630.jpg"]
 Sitemap:
@@ -52,7 +52,7 @@ Technologie und Gemeinschaft standen beim Baloise Codecamp im Mittelpunkt. Hier 
 Wissen teilen und uns von neuen Ansätzen inspirieren lassen. Ein Event, das uns gezeigt hat, wie viel Power in einer
 Community steckt.
 
-### Puzzle /mid - tim&koko Feierabendbier
+### Puzzle /mid – tim&koko Feierabendbier
 
 Bereits vor der offiziellen Bekanntgabe unserer Partnerschaft mit Puzzle im Dezember haben wir die Zusammenarbeit
 gebührend gefeiert – bei Pizza und einem entspannten Feierabendbier. Gemeinsam bündeln wir unsere Stärken, um für

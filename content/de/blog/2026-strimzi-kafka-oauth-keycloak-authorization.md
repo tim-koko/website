@@ -4,7 +4,7 @@ seoTitle: "Kafka OAuth 2 mit Strimzi und Keycloak – Teil 2"
 slug: "kafka-oauth-strimzi-keycloak-authorization"
 description: "Kafka OAuth 2 mit Strimzi & Keycloak, Teil 2: Feingranulare Autorisierung mit dem KeycloakAuthorizer für isolierte Topics in Multi-Tenant-Clustern."
 date: 2026-04-01T01:00:00+00:00
-lastmod: 2026-04-01T01:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/kafka-strimzi-v1/tk-blogpost-strimzi-v1-share-image.jpg"]
 img_border: true
@@ -263,7 +263,7 @@ Ressourcen definieren, was wir schützen. Das allgemeine Muster ist `RESOURCE_TY
 mit `*` wird die Anzahl benötigter Ressourcen stark reduziert.
 
 Für jeden Tenant erstellen wir eine `Topic`- und `Group`-Ressource. Die auf einer Ressource definierten Scopes geben
-an, welche Operationen auf dieser Ressource **möglich** sind - sie bedeuten nicht, dass der Zugriff automatisch gewährt
+an, welche Operationen auf dieser Ressource **möglich** sind – sie bedeuten nicht, dass der Zugriff automatisch gewährt
 wird.
 
 ```shell
@@ -346,9 +346,9 @@ und einer Gruppenrichtlinie. Je nach effektivem Client müssen mehrere Berechtig
 
 Für jeden Tenant erstellen wir drei Berechtigungen:
 
-1. **Topics lesen** - erlaubt das Lesen von `Topic:<tenant>-*` über die Reader-Richtlinie
-2. **Consumer Group** - erlaubt die Verwendung von Consumer Groups `Group:<tenant>-*` über die Reader-Richtlinie
-3. **Topics schreiben** - erlaubt das Schreiben auf `Topic:<tenant>-*` über die Writer-Richtlinie
+1. **Topics lesen** – erlaubt das Lesen von `Topic:<tenant>-*` über die Reader-Richtlinie
+2. **Consumer Group** – erlaubt die Verwendung von Consumer Groups `Group:<tenant>-*` über die Reader-Richtlinie
+3. **Topics schreiben** – erlaubt das Schreiben auf `Topic:<tenant>-*` über die Writer-Richtlinie
 
 ```shell
 for tenant in timkoko acmecorp umbrellacorp; do
@@ -445,7 +445,7 @@ Der `authorization`-Abschnitt im dekodierten Token sollte die gewährten Berecht
 }
 ```
 
-Beachte, dass nur `timkoko-*`-Ressourcen vorhanden sind - es gibt keinen Zugriff auf `acmecorp-*`- oder
+Beachte, dass nur `timkoko-*`-Ressourcen vorhanden sind – es gibt keinen Zugriff auf `acmecorp-*`- oder
 `umbrellacorp-*`-Ressourcen.
 
 ### Autorisierung von einem Kafka-CLI-Pod testen
@@ -469,7 +469,7 @@ ssl.truststore.password=${TRUSTSTORE_PASSWORD}
 EOF
 ```
 
-**Topics auflisten** - sollte nur das eigene Tenant-Topic anzeigen:
+**Topics auflisten** – sollte nur das eigene Tenant-Topic anzeigen:
 
 ```shell
 ./bin/kafka-topics.sh --bootstrap-server my-kafka-cluster-kafka-bootstrap:9094 --command-config /tmp/client.properties --list
@@ -481,7 +481,7 @@ Erwartete Ausgabe:
 timkoko-topic-demo-v0
 ```
 
-**In eigenes Topic produzieren** - sollte erfolgreich sein:
+**In eigenes Topic produzieren** – sollte erfolgreich sein:
 
 ```shell
 echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
@@ -491,7 +491,7 @@ echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
   --topic timkoko-topic-demo-v0
 ```
 
-**Vom eigenen Topic konsumieren** - sollte erfolgreich sein:
+**Vom eigenen Topic konsumieren** – sollte erfolgreich sein:
 
 ```shell
 ./bin/kafka-console-consumer.sh \
@@ -502,7 +502,7 @@ echo "hello from timkoko" | ./bin/kafka-console-producer.sh \
   --from-beginning --max-messages 1
 ```
 
-**In ein Topic eines anderen Tenants produzieren** - sollte verweigert werden:
+**In ein Topic eines anderen Tenants produzieren** – sollte verweigert werden:
 
 ```shell
 echo "hello" | ./bin/kafka-console-producer.sh  \
@@ -519,7 +519,7 @@ ERROR [Producer clientId=console-producer] Topic authorization failed for topics
 org.apache.kafka.common.errors.TopicAuthorizationException: Not authorized to access topics: [acmecorp-topic-demo-v0]
 ```
 
-**Von einem Topic eines anderen Tenants konsumieren** - sollte verweigert werden:
+**Von einem Topic eines anderen Tenants konsumieren** – sollte verweigert werden:
 
 ```shell
 ./bin/kafka-console-consumer.sh \
@@ -543,7 +543,7 @@ Die Kombination von Strimzi, Keycloak und OAuth 2 bietet einen skalierbaren, zen
    Namenskonvention erreicht.
 
 Das Onboarding neuer Tenants erfordert lediglich: einen Keycloak-Client erstellen, ihn den entsprechenden Gruppen
-zuweisen und die zugehörigen Autorisierungsressourcen, Richtlinien und Berechtigungen anlegen - ohne die
+zuweisen und die zugehörigen Autorisierungsressourcen, Richtlinien und Berechtigungen anlegen – ohne die
 Kafka-Cluster-Konfiguration selbst zu ändern.
 
 ## Brauchst du Hilfe oder Beratung?

@@ -4,7 +4,7 @@ seoTitle: "Cloud Native Day Zurich: Behind the Scenes"
 slug: "cnz-hinter-kulissen"
 description: "Behind the scenes of Cloud Native Day Zurich: How our team organizes the event. Community, passion & teamwork. Read the backstage report."
 date: 2025-10-21T00:00:00+00:00
-lastmod: 2025-12-09T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/cnz/tk-blogpost-cnz-1200x630.png"]
 Sitemap:
@@ -44,7 +44,7 @@ Phil continues managing sponsor relations, Milena handles communications and ens
 
 Of course, Thömu, Phil, and Milena couldn’t do it alone – an event like CNZ thrives on the support of many helping hands. From the tech crew and the catering team to the on-site helpers, our tim&koko crew, and the multimedia producers: CNZ wouldn’t be possible without them. And let’s not forget our sponsors – not only do they support the event financially, but they also enrich it with their booths, giveaways, and technical insights.
 
-### Ein Tag für die Community - von der Community
+### Ein Tag für die Community – von der Community
 
 Yes, it’s a lot of work. And yes, sometimes it’s a little chaotic. But what remains is a strong sense of connection, inspiration, and joy. The Cloud Native Day Zurich is more than just a tech event – it’s a platform for exchange, innovation, and true community.
 We’re proud to be part of this journey – and we’re already looking forward to the next CNZ!

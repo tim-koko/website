@@ -6,7 +6,7 @@ titleVisible: "Cloud Native"
 titleSublineVisible: "Projectmanagement"
 image: "images/landing-pages/tk-landingpage-labs-1500x600.png"
 date: 2025-11-22T00:00:00+00:00
-lastmod: 2026-04-17T12:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 blogposts: [ 'strimzi-kafka-oauth-keycloak-authentication', 'kubevirt-whatis']
 images: ["images/landing-pages/tk-landingpage-labs-OG-1200x630.png"]
@@ -77,7 +77,7 @@ Wir liefern nicht nur Pläne, wir schaffen umsetzbare Strukturen, transparente P
     </tr>
     <tr>
       <td style="font-weight:bold; text-align:left; padding-right:20px; padding-bottom:20px; vertical-align:top;">Wissens-Transfer</td>
-      <td style="padding-bottom:20px; vertical-align:top;">Kein „Black Box“-Management. Dein Team lernt während des Projekts, wie man moderne Cloud Native Systeme eigenständig steuert.
+      <td style="padding-bottom:20px; vertical-align:top;">Kein «Black Box»-Management. Dein Team lernt während des Projekts, wie man moderne Cloud Native Systeme eigenständig steuert.
 </td>
   </tbody>
 </table>
@@ -97,7 +97,7 @@ Klassisches Projektmanagement verwaltet nur den Status Quo. Wir steuern den gesa
 <br><br/>
 
 * **Architektur mit Plan:**  Wir begleiten Architektur-Entscheide mit technischem Sachverstand. Wir wissen, wie sich ein Cluster-Upgrade auf den Release-Zyklus auswirkt und halten den Tech-Stack im Griff.
-* **Vom Projekt in den Betrieb:** Wir planen den Betrieb ab Tag 1. Kein „Over the Wall“-Throw, sondern ein reibungsloses Onboarding für dein Ops-Team.
+* **Vom Projekt in den Betrieb:** Wir planen den Betrieb ab Tag 1. Kein «Over the Wall»-Throw, sondern ein reibungsloses Onboarding für dein Ops-Team.
 * **FinOps im Griff:** Wir jonglieren nicht nur mit Deadlines, sondern auch mit Cloud-Consumption und Budgets.
 * **Rollen-Agilität:** Ob PO, Scrum Master oder Business Analyst – wir füllen die Lücke, die dich gerade bremst. Pragmatisch und ohne Methodendogma.
 * **Nachhaltig organisiert:** Wir hinterlassen keine Leichen, sondern skalierbare Prozesse und saubere Boards, die dein Team auch ohne uns weiterführen kann.

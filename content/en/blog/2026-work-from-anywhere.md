@@ -1,10 +1,10 @@
 ---
-title: "The 'World Trip' Experiment Succeeded – Why Putting the World at the Fingertips of Top Talent Pays Off"
+title: "The “World Trip” Experiment Succeeded – Why Putting the World at the Fingertips of Top Talent Pays Off"
 seoTitle: "Work from Anywhere: The World Trip Experiment"
 slug: "work-from-anywhere"
 description: "A world trip instead of resigning: how Marie kept working for tim&koko on the road at a 20% workload – and why flexible models retain top talent."
 date: 2026-06-05T00:00:00+00:00
-lastmod: 2026-06-05T00:00:00+00:00
+lastmod: 2026-12-16T00:00:00+00:00
 draft: false
 images: ["images/blog/6-monate/tk-blogpost-work-from-anywhere-1200x630.png"]
 img_border: false
@@ -19,7 +19,7 @@ post_img: "images/blog/6-monate/tk-blogpost-work-from-anywhere-1500x1000.png"
 lead: "When Marie told us about her plans to travel the world last year, we as a company found ourselves at a classic crossroads: Let a valued and well-integrated employee go—or venture down a completely new path together?"
 ---
 
-We chose trust. From September 2025 to the end of March 2026, Marie was on the road across the globe as a digital nomad. She has been back home since April. After seven months of "Work from Anywhere," we are taking stock—both from the team's perspective and from Marie's point of view.
+We chose trust. From September 2025 to the end of March 2026, Marie was on the road across the globe as a digital nomad. She has been back home since April. After seven months of "Work from Anywhere," we are taking stock – both from the team's perspective and from Marie's point of view.
 
 ### The Two Sides of a World Trip: One Model, Two Perspectives
 
@@ -27,7 +27,7 @@ We chose trust. From September 2025 to the end of March 2026, Marie was on the r
 
 * **The Setup:** Marie reduced her workload to 20% (8 hours/week). By spreading her hours flexibly throughout the week, she remained reachable almost every day despite being on the move.<br>
 * **The Reality:** Thanks to clear agreements, secure VPN access, and our well-established communication via chat and ticket systems, accounting, admin tasks, and marketing continued seamlessly. No loss of expertise, no recruiting effort for a temporary replacement.<br>
-* **Borderless Collaboration:** We fondly remember the weekly meetings where Marie dialed in from a campsite in the dark—somewhere between South America, Australia, New Zealand, and Thailand. It allowed all of us to travel along with her just a little bit.
+* **Borderless Collaboration:** We fondly remember the weekly meetings where Marie dialed in from a campsite in the dark – somewhere between South America, Australia, New Zealand, and Thailand. It allowed all of us to travel along with her just a little bit.
 
 #### Marie's Perspective: Freedom Meets Responsibility
 
