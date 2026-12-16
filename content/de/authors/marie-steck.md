@@ -38,4 +38,4 @@ Eichhörnchen – sammelt Aufgaben wie Nüsse und weiss trotzdem, wo sie alle ve
 
 🎓 Life Hack
 
-„Ctrl + Z“ rettet mehr Leben als man denkt.
+«Ctrl + Z» rettet mehr Leben als man denkt.

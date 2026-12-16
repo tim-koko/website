@@ -54,7 +54,7 @@ faq:
 <br><br/>
 Technologie soll dich beflügeln, nicht ausbremsen. Doch die Realität im Cloud-Native-Universum sieht oft anders aus: Komplexe YAML-Files, widerspenstige Cluster und Pipelines, die genau dann stehenbleiben, wenn es brennt.
 <br><br/>
-**Hier kommen wir ins Spiel.** Als leidenschaftliche Engineers übernehmen wir das „Heavy Lifting“. Wir bauen, automatisieren und optimieren deine Infrastruktur und Applikationen, damit du dich mit ruhigem Gewissen auf dein Kerngeschäft konzentrieren kannst.
+**Hier kommen wir ins Spiel.** Als leidenschaftliche Engineers übernehmen wir das «Heavy Lifting». Wir bauen, automatisieren und optimieren deine Infrastruktur und Applikationen, damit du dich mit ruhigem Gewissen auf dein Kerngeschäft konzentrieren kannst.
 <br><br/>
 
 ### Unsere Werkbank: Was wir für dich umsetzen
@@ -74,7 +74,7 @@ Wir liefern nicht nur Konzepte, sondern fertigen, stabilen Code und automatisier
     </tr>
     <tr>
       <td style="font-weight:bold; text-align:left; padding-right:20px; padding-bottom:20px; vertical-align:top;">Cloud Native Software</td>
-      <td style="padding-bottom:20px; vertical-align:top;">Wir entwickeln Applikationen, die „Cloud“ atmen. Modular, zustandslos und bereit für moderne Umgebungen.</td>
+      <td style="padding-bottom:20px; vertical-align:top;">Wir entwickeln Applikationen, die «Cloud» atmen. Modular, zustandslos und bereit für moderne Umgebungen.</td>
     </tr>
     <tr>
       <td style="font-weight:bold; text-align:left; padding-right:20px; padding-bottom:20px; vertical-align:top;">CI/CD & Delivery</td>
@@ -82,7 +82,7 @@ Wir liefern nicht nur Konzepte, sondern fertigen, stabilen Code und automatisier
     </tr>
     <tr>
       <td style="font-weight:bold; text-align:left; padding-right:20px; padding-bottom:20px; vertical-align:top;">GitOps & Automation</td>
-      <td style="padding-bottom:20px; vertical-align:top;">„Infrastructure as Code“ ist unser Standard. Wir automatisieren alles, was sich wiederholt, und nutzen Git als einzige Quelle der Wahrheit.</td>
+      <td style="padding-bottom:20px; vertical-align:top;">«Infrastructure as Code» ist unser Standard. Wir automatisieren alles, was sich wiederholt, und nutzen Git als einzige Quelle der Wahrheit.</td>
     </tr>
     <tr>
       <td style="font-weight:bold; text-align:left; padding-right:20px; padding-bottom:20px; vertical-align:top;">Observability</td>
@@ -93,7 +93,7 @@ Wir liefern nicht nur Konzepte, sondern fertigen, stabilen Code und automatisier
 
 ### So arbeiten wir: Engineering auf Augenhöhe
 
-Wir sind kein „Black-Box“-Dienstleister. Wir verstehen uns als verlängerter Arm deines Teams.
+Wir sind kein «Black-Box»-Dienstleister. Wir verstehen uns als verlängerter Arm deines Teams.
 
 * **Embedded Engineering:** Wir integrieren uns in deine bestehenden Sprints und Workflows. Wir sind da, wo die Arbeit passiert – im Slack, im Jira oder direkt im Code-Review.
 * **Pragmatismus vor Dogmatismus:** Wir wählen die Tools, die dein Problem lösen, nicht die, die gerade am lautesten auf Social Media gehyped werden.
@@ -105,7 +105,7 @@ Wir sind kein „Black-Box“-Dienstleister. Wir verstehen uns als verlängerter
 
 * **Zeitersparnis:** Während wir uns durch die Tiefen der Kubernetes-Dokumentation graben, entwickelst du Features, die deine Kunden glücklich machen.
 * **Nerven aus Stahl:** Wir lieben die Herausforderungen, die dich nachts wachhalten – von komplexen Ingress-Controllern bis hin zu flüchtigen Netzwerkfehlern.
-* **Wissenstransfer inklusive:** Wir bauen nichts „im Stillen Kämmerlein“. Dein Team sieht, was wir tun, und lernt bei jedem Schritt mit.
+* **Wissenstransfer inklusive:** Wir bauen nichts «im Stillen Kämmerlein». Dein Team sieht, was wir tun, und lernt bei jedem Schritt mit.
 
 <br><br/>
 

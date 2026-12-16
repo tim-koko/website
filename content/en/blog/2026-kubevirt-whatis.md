@@ -23,7 +23,7 @@ lead: "Running containers on Kubernetes is now the standard - but many organizat
 
 KubeVirt was initiated by Red Hat in 2016 and has been available as open-source software since 2017. The project is part of the Cloud Native Computing Foundation (CNCF) and moved to the Incubating maturity level in April 2022.
 
-KubeVirt is a Kubernetes extension based on the operator pattern. This allows us to run and manage virtual machines (VMs) alongside containers - all with the same APIs, tools, and workflows.
+KubeVirt is a Kubernetes extension based on the operator pattern. This allows us to run and manage virtual machines (VMs) alongside containers – all with the same APIs, tools, and workflows.
 
 ### Why KubeVirt exists
 
@@ -32,11 +32,11 @@ Kubernetes revolutionized how we deploy and manage containerized applications. B
 KubeVirt lets you:
 
 - Run VMs inside Kubernetes, just like Pods.
-- Use the same Kubernetes tools - kubectl, Helm, ArgoCD, etc.
-- Use the same cloud-native Workflows - GitOps, pipelines
+- Use the same Kubernetes tools – kubectl, Helm, ArgoCD, etc.
+- Use the same cloud-native Workflows – GitOps, pipelines
 - Manage both containers and VMs from a single control plane.
 
-KubeVirt is not about replacing VMs - it’s about unifying how you build and run them.
+KubeVirt is not about replacing VMs – it’s about unifying how you build and run them.
 
 ### Core concepts
 
@@ -45,7 +45,7 @@ KubeVirt Resource / Tool,Description,Kubernetes Analogy
 VirtualMachine (VM),Defines a VM’s configuration and lifecycle,Deployment
 VirtualMachineInstance (VMI),A running instance of a VM; created when you start a VirtualMachine,Pod
 VirtualMachineInstanceReplicaSet (VMIRS),Ensures a desired number of VM instances (like scaling a stateless VM workload),ReplicaSet
-DataVolume (DV),Manages disk images - powered by the Containerized Data Importer (CDI),PersistentVolumeClaim
+DataVolume (DV),Manages disk images – powered by the Containerized Data Importer (CDI),PersistentVolumeClaim
 PersistentVolumeClaim (PVC),Requests storage for VM disks (block or file),PersistentVolumeClaim
 VirtualMachineSnapshot,Captures the state of a VM and its disks for backup or restore,VolumeSnapshot
 virtctl CLI,Command-line tool for managing VMs,kubectl for VMs
@@ -58,8 +58,8 @@ Under the hood:
 
 - KubeVirt uses the Linux KVM Hypervisor (Kernel-Based Virtual Machines)
 - KVM virtual machines are regular Linux processes
-- KubeVirt/Kubernetes isolates this process with Linux kernel features like control groups (cgroups) and kernel namespaces - just like any other containerized process.
-- Each KVM process runs encapsulated in a pod. Kubernetes does not know anything about VMs - there are only pods and containers.
+- KubeVirt/Kubernetes isolates this process with Linux kernel features like control groups (cgroups) and kernel namespaces – just like any other containerized process.
+- Each KVM process runs encapsulated in a pod. Kubernetes does not know anything about VMs – there are only pods and containers.
 - The Kubernetes scheduler decides where to run the VM Pod
 - KubeVirt uses a DaemonSet to prepare the VM Pod (network, devices, ...)
 - VM pods run tooling to communicate with the KVM hypervisor (QEMU, libvirt) to start the virtual machine inside the VM Pod
@@ -156,7 +156,7 @@ Use KubeVirt when you:
 
 ### Why KubeVirt matters
 
-KubeVirt matters because it unifies the management of virtual machines and containers under a single Kubernetes control plane. This allows teams to modernize at their own pace - running legacy applications as VMs while building new services as containers. By treating VMs as native Kubernetes resources, KubeVirt enables consistent automation, observability, and GitOps workflows across all workloads. It removes the need for parallel infrastructures, reduces operational complexity, and bridges the gap between traditional virtualization and cloud-native computing.
+KubeVirt matters because it unifies the management of virtual machines and containers under a single Kubernetes control plane. This allows teams to modernize at their own pace – running legacy applications as VMs while building new services as containers. By treating VMs as native Kubernetes resources, KubeVirt enables consistent automation, observability, and GitOps workflows across all workloads. It removes the need for parallel infrastructures, reduces operational complexity, and bridges the gap between traditional virtualization and cloud-native computing.
 
 ### KubeVirt on video
 

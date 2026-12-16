@@ -43,7 +43,7 @@ Das macht acend zu einem zentralen Baustein unserer langfristigen Vision.
 Inhaltlich bleibt vieles gleich und wird sogar erweitert:
 
 * Die bestehenden Technologien und Trainings bleiben erhalten.
-* Seit Anfang Jahr wurde das Portfolio um das neue Training [„Softwareentwicklung mit KI“](https://acend.ch/trainings/ai-dev/) ergänzt.
+* Seit Anfang Jahr wurde das Portfolio um das neue Training [«Softwareentwicklung mit KI»](https://acend.ch/trainings/ai-dev/) ergänzt.
 * Trainings können weiterhin von Einzelpersonen und Firmen gebucht werden.
 * Auch viele der bisherigen Trainer:innen bleiben Teil von acend.
 

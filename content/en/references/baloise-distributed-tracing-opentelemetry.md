@@ -61,7 +61,7 @@ In collaboration with tim&koko, Baloise initiated a Proof of Concept (PoC) to de
 
 ## Client Testimonial
 
-“Once again, thank you for the excellent support. I don’t think we would have progressed this quickly without you—if at all.”
+“Once again, thank you for the excellent support. I don’t think we would have progressed this quickly without you – if at all.”
 
 **Michael Mühlebach**, Product Owner IT-Services
 

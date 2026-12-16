@@ -131,7 +131,7 @@ This two-day training provides a practical introduction to MLOps, which optimize
 {{< /accordion-item >}}
 
 {{< accordion-item title="OpenShift Operations" index="12" >}}
-**OpenShift - Operations Mastery for System Engineers.**<br><br/>
+**OpenShift – Operations Mastery for System Engineers.**<br><br/>
 With OpenShift, Red Hat promises a Kubernetes solution that boasts "automated operations" and other advantages for both operations and development.
 {{< /accordion-item >}}
 
@@ -141,7 +141,7 @@ Prometheus is a modern and widely used metric-based monitoring system. Prometheu
 {{< /accordion-item >}}
 
 {{< accordion-item title="Serverless" index="14" >}}
-**Level up your Serverless Game - Hands-on Best Practices for Serverless and FaaS**<br><br/>
+**Level up your Serverless Game – Hands-on Best Practices for Serverless and FaaS**<br><br/>
 Serverless technologies are currently experiencing a significant boom. They range from Function as a Service (FaaS) to complete database and queuing systems, as well as authentication and monitoring solutions. In this training, we will primarily look at FaaS and create functions that follow common best practices and run in AWS Lambda. We will learn about specific pitfalls and characteristics of these platforms and how to handle them.
 {{< /accordion-item >}}
 

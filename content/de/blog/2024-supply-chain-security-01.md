@@ -28,15 +28,15 @@ Da Kubernetes weiterhin die Container-Orchestrierung dominiert, wird die Gewähr
 
 ### Unsere Software Supply Chain
 
-Die Software Supply Chain umfasst alle Schritte, die an der Erstellung, Verteilung und Bereitstellung von Software beteiligt sind. Dazu gehören Sourcecode, Build-Prozesse, externe Dependencies und die Deployment-Pipeline. Die Gewährleistung der Security dieser “Supply Chain” ist von entscheidender Bedeutung, da eine Kompromittierung in jeder Phase weitreichende Folgen haben kann.
+Die Software Supply Chain umfasst alle Schritte, die an der Erstellung, Verteilung und Bereitstellung von Software beteiligt sind. Dazu gehören Sourcecode, Build-Prozesse, externe Dependencies und die Deployment-Pipeline. Die Gewährleistung der Security dieser «Supply Chain» ist von entscheidender Bedeutung, da eine Kompromittierung in jeder Phase weitreichende Folgen haben kann.
 
-In einer modernen Cloud-Umgebung ist der kontinuierliche Build Prozess für das endgültige Produkt schwer zu überprüfen und komplex. Software wird von Drittanbietern geliefert oder wir integrieren eine Vielzahl von Abhängigkeiten in unsere eigenen Projekte. Jedes Stück Software wird von verschiedenen Entitäten geändert - von Entwicklern, Lieferanten oder unseren CI-Pipelines - in jedem Schritt unserer Lieferkette. Aus diesem Grund wird die Sicherheit unserer gesamten Software Supply Chain immer wichtiger!
+In einer modernen Cloud-Umgebung ist der kontinuierliche Build Prozess für das endgültige Produkt schwer zu überprüfen und komplex. Software wird von Drittanbietern geliefert oder wir integrieren eine Vielzahl von Abhängigkeiten in unsere eigenen Projekte. Jedes Stück Software wird von verschiedenen Entitäten geändert – von Entwicklern, Lieferanten oder unseren CI-Pipelines – in jedem Schritt unserer Lieferkette. Aus diesem Grund wird die Sicherheit unserer gesamten Software Supply Chain immer wichtiger!
 
-#### Supply-chain Levels for Software Artifacts, oder SLSA ("salsa")
+#### Supply-chain Levels for Software Artifacts, oder SLSA («salsa»)
 
 {{< svg "assets/images/blog/scs/supply-chain-threats.svg" >}}
 
-“It’s a security framework, a checklist of standards and controls to prevent tampering, improve integrity, and secure packages and infrastructure. It’s how you get from "safe enough" to being as resilient as possible, at any link in the chain.” - slsa.dev
+“It’s a security framework, a checklist of standards and controls to prevent tampering, improve integrity, and secure packages and infrastructure. It’s how you get from «safe enough» to being as resilient as possible, at any link in the chain.” – slsa.dev
 
 Das SLSA Framework bringt uns eine Sammlung von Massnahmen und Möglichkeiten unsere Supply Chain Security zu verbessern. Die Kriterien werden in unterschiedliche Sicherheitslevel von Level Null (L0) bis Level Drei (L3) aufgeteilt und fassen die benötigten Grade der Sicherung unserer Supply Chain zusammen. Es ist ein hervorragender Einstiegspunkt um sich eine Übersicht über die eigene Situation zu machen.
 
@@ -115,7 +115,7 @@ The following checks were performed on each of these signatures:
   - The code-signing certificate was verified using trusted certificate authority certificates
 ```
 
-Durch den Output wird bestätigt, dass wir eine gültige Signatur verifiziert haben und alle Einträge korrekt sind - yey!
+Durch den Output wird bestätigt, dass wir eine gültige Signatur verifiziert haben und alle Einträge korrekt sind – yey!
 
 ### Integration mit Kubernetes
 

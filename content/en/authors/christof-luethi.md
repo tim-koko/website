@@ -14,7 +14,7 @@ email: "christof@tim-koko.ch"
 
 ---
 
-He loves traveling and discovering new things. Whether by cargo ship through the Amazon, on foot on erupting volcanoes, with scuba tanks below sea level or with new technologies through the cloud-native landscape - he feels at home everywhere.
+He loves traveling and discovering new things. Whether by cargo ship through the Amazon, on foot on erupting volcanoes, with scuba tanks below sea level or with new technologies through the cloud-native landscape – he feels at home everywhere.
 
 #### Profile
 

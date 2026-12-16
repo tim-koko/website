@@ -49,7 +49,7 @@ zeitnah das Ende des Supports erreichten. Die wesentlichen Herausforderungen war
 
 ## Lösungsansatz
 
-Beide Systeme - Apache Zookeeper und Apache Kafka - sind Cluster-Systeme mit Replikationsmechanismen. Daher wurde
+Beide Systeme – Apache Zookeeper und Apache Kafka – sind Cluster-Systeme mit Replikationsmechanismen. Daher wurde
 die Storage-Migration auf Applikations- bzw. Cluster-Level durchgeführt und nicht auf Storage-Ebene.
 
 Die Migration wurde in zwei Bereiche unterteilt: Storage-Migration für Zookeeper und für die Kafka-Broker. Grundlage
