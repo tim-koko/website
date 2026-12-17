@@ -52,7 +52,7 @@ Technologie und Gemeinschaft standen beim Baloise Codecamp im Mittelpunkt. Hier 
 Wissen teilen und uns von neuen Ansätzen inspirieren lassen. Ein Event, das uns gezeigt hat, wie viel Power in einer
 Community steckt.
 
-### Puzzle /mid - tim&koko Feierabendbier
+### Puzzle /mid – tim&koko Feierabendbier
 
 Bereits vor der offiziellen Bekanntgabe unserer Partnerschaft mit Puzzle im Dezember haben wir die Zusammenarbeit
 gebührend gefeiert – bei Pizza und einem entspannten Feierabendbier. Gemeinsam bündeln wir unsere Stärken, um für

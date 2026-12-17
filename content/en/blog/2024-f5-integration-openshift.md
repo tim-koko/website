@@ -17,7 +17,7 @@ lead: "The F5 CIS Operator is an interesting option for making applications auto
 additionalblogposts: ['openshift-virtualization', 'operators-custom-resources']
 ---
 
-Thanks to its API-first approach, practically everything can be automated on Kubernetes. However, when it comes to integrating a Kubernetes cluster into an existing IT landscape - especially on-premises - the same can rarely be said of the surrounding systems.\
+Thanks to its API-first approach, practically everything can be automated on Kubernetes. However, when it comes to integrating a Kubernetes cluster into an existing IT landscape – especially on-premises – the same can rarely be said of the surrounding systems.\
 Load balancers are a typical candidate for this. For a customer, we were able to automate their management on OpenShift using the F5 CIS Operator.
 
 ### Tunnels or routes
@@ -59,7 +59,7 @@ Two of the CRDs introduced by the F5 CIS Operator contain the [TransportServer](
 
 It was important that the integration with the load balancers doesn't have any impact on how users work with Ingress or Route resources on OpenShift. Everything should just work as usual, especially the automated management of certificates. For this reason, the standard setup was defined as follows:
 
-* A TransportServer is created for each namespace - a namespace corresponds to an application and stage. Among other things, this defines the IP address under which the application will be accessible.
+* A TransportServer is created for each namespace – a namespace corresponds to an application and stage. Among other things, this defines the IP address under which the application will be accessible.
 * An IngressController with namespace selector is also created for each namespace. The IngressController creates HAProxy pods as usual, as well as an associated service in the `openshift-ingress` namespace.
 * The TransportServer is now attached to the IngressController by defining the Ingress service on the TransportServer as a backend pool.
 

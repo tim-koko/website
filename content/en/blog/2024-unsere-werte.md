@@ -18,13 +18,13 @@ additionalblogposts: ['unsere-markenstrategie', 'weekly-sync']
 ---
 
 
-## Authenticity and quality - our aspiration
+## Authenticity and quality – our aspiration
 
 For us, authenticity means being honest and transparent, within the team, towards our customers and partners. We stand by what we do and are committed to ensuring that our work remains transparent. This attitude is the basis for the quality that we bring to our projects. With care and a clear eye for detail, we strive for the best possible result.
 
-## Strong together - teamwork as the basis
+## Strong together – teamwork as the basis
 
-For us, success is a team effort. We believe that cooperation is based on trust, respect and mutual support. Everyone can contribute their strengths, and that is what makes us strong as a team. Whether in our daily interactions or in our work with customers - we work together to find sustainable solutions.
+For us, success is a team effort. We believe that cooperation is based on trust, respect and mutual support. Everyone can contribute their strengths, and that is what makes us strong as a team. Whether in our daily interactions or in our work with customers – we work together to find sustainable solutions.
 
 In our work, we value openness and collaboration, and this extends to the technologies we use. We are committed to ensuring that these align with the open-source spirit, remaining accessible and adaptable for everyone.
 
@@ -32,13 +32,13 @@ In our work, we value openness and collaboration, and this extends to the techno
 
 For us, professionalism means that we work in a reliable and structured manner. But it's about more than that: we are fully committed to our goals. We are not satisfied with the bare minimum, but are always looking for ways to develop and improve. Reflecting on our work helps us not to stand still.
 
-## Fun and enthusiasm - Enjoying our work
+## Fun and enthusiasm – Enjoying our work
 
 Even though we work in a professional and goal-oriented manner, it is important to us that fun is not neglected. Real creativity can only arise when work is fun. Our enthusiasm motivates us to tackle projects with passion, and this enthusiasm is also felt by our customers and partners.
 
-## Optimism and sustainability - looking to the future
+## Optimism and sustainability – looking to the future
 
-We are optimistic and see challenges as opportunities. It is important to us to think long-term. For us, sustainability means making decisions in such a way that they have a positive and lasting impact - for our team, our customers and the environment.
+We are optimistic and see challenges as opportunities. It is important to us to think long-term. For us, sustainability means making decisions in such a way that they have a positive and lasting impact – for our team, our customers and the environment.
 
 ## Ambitious and open to new ideas
 

@@ -28,7 +28,7 @@ Natürlich stand mir auch das Team jederzeit unterstützend zur Seite und beantw
 ### Der tim&koko Lifestyle
 
 Beim Start waren wir zu siebt – durch Elternzeit und Remote-Arbeit sassen im Büro jedoch meist nur vier Personen. Dank des herzlichen Empfangs und der schnellen Integration ins Team fühlte ich mich trotzdem sofort zugehörig.
-Besonders wichtig ist unser Teamtag am Donnerstag: Da wird gemeinsam gegessen, gequatscht, ausgetauscht – und auch spontane „Fübis“ gehören dazu. Diese fixen Rituale stärken nicht nur das Teamgefühl, sondern machen richtig Freude.
+Besonders wichtig ist unser Teamtag am Donnerstag: Da wird gemeinsam gegessen, gequatscht, ausgetauscht – und auch spontane «Fübis» gehören dazu. Diese fixen Rituale stärken nicht nur das Teamgefühl, sondern machen richtig Freude.
 
 ### tim&koko als Arbeitgeber
 

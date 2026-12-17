@@ -33,7 +33,7 @@ Bevor die ersten Gäste einziehen, braucht das Hotel ein Fundament. Hier gibt es
 
 * **Das Managed Hotel (z. B. Cloud-Anbieter):** Sie mieten das Grundstück und das Grundfundament von einem riesigen Tech-Giganten. Wenn eine Hauptwasserleitung bricht, kümmert sich der Vermieter darum. Sie konzentrieren sich rein darauf, dass die Zimmer schön eingerichtet sind.
 
-* **Das „Bare Metal“-Hotel:** Die Engineers gehen selbst in den Wald, fällen die Bäume, mischen den Beton und bauen das Hotel direkt auf dem nackten Boden (Bare Metal). Sie haben maximale Kontrolle über jede Schraube, müssen aber nachts auch selbst raus, wenn die Kläranlage streikt.
+* **Das «Bare Metal»-Hotel:** Die Engineers gehen selbst in den Wald, fällen die Bäume, mischen den Beton und bauen das Hotel direkt auf dem nackten Boden (Bare Metal). Sie haben maximale Kontrolle über jede Schraube, müssen aber nachts auch selbst raus, wenn die Kläranlage streikt.
 
 ### Der automatisierte Rohbau mit dem 3D-Drucker (IaC)
 
@@ -43,7 +43,7 @@ Das ist wie ein gigantischer 3D-Drucker. Man füttert ihn mit einem digitalen Ba
 ### Die Inneneinrichtung per Einkaufsliste (GitOps)
 
 Das Hotel steht, aber die Zimmer sind leer. Jetzt kommt GitOps ins Spiel. Das ist das Prinzip, bei dem das Hotel sich permanent selbst mit einer digitalen Einkaufsliste abgleicht.
-Auf der Liste steht: „Zimmer 101 braucht ein Bett, einen Fernseher und eine Minibar.“ Wenn ein Gast das Bett zerstört, merkt das System das sofort, gleicht es mit der Einkaufsliste ab und baut vollautomatisch ein neues Bett auf. Der Hotel-Manager sorgt dafür, dass der Ist-Zustand immer dem Soll-Zustand entspricht.
+Auf der Liste steht: «Zimmer 101 braucht ein Bett, einen Fernseher und eine Minibar.» Wenn ein Gast das Bett zerstört, merkt das System das sofort, gleicht es mit der Einkaufsliste ab und baut vollautomatisch ein neues Bett auf. Der Hotel-Manager sorgt dafür, dass der Ist-Zustand immer dem Soll-Zustand entspricht.
 
 #### Die Zimmer-Designer: Wer baut die Fenster und wo ist der Lichtschalter?
 
@@ -55,7 +55,7 @@ Während das Plattformteam die Steckdosen verlegt, entscheiden die Entwickler, w
 
 * **Der Zimmerservice im Hintergrund (Backend):** Wenn der Gast den Knopf für den Zimmerservice drückt, sieht er nicht, was im Keller passiert. Das Backend-Team baut die unsichtbare Logik: Wie schnell wird die Bestellung an die Küche weitergeleitet? Wie wird die Zimmerrechnung korrekt kalkuliert?
 
-* **Die Zimmer-Konfiguration:** Die Entwickler bestimmen die feinen Details der Zimmer. Sie packen die Software-Features in sogenannte Helm Charts. Das sind quasi die detaillierten Designpläne für jeden einzelnen Bungalow. Sie legen fest: „In diesem Zimmer ist das Sofa weiss, die Kissen blau, und der Fernseher startet automatisch auf Kanal 1.“
+* **Die Zimmer-Konfiguration:** Die Entwickler bestimmen die feinen Details der Zimmer. Sie packen die Software-Features in sogenannte Helm Charts. Das sind quasi die detaillierten Designpläne für jeden einzelnen Bungalow. Sie legen fest: «In diesem Zimmer ist das Sofa weiss, die Kissen blau, und der Fernseher startet automatisch auf Kanal 1.»
 
 Das Plattformteam sorgt also dafür, dass das Hotel Strom, Wasser und ein sicheres Dach hat. Die Applikations-Entwickler:innen sorgen dafür, dass der Aufenthalt für den Gast zu einem fantastischen Erlebnis wird. Erst durch dieses Zusammenspiel wird das Hotel lebendig.
 
@@ -72,7 +72,7 @@ Ein Hotel zieht leider nicht nur brave Gäste an. Deshalb ist die Sicherheitsarc
 ### Der Ernstfall: Wenn die Miet-Clowns kommen (DDoS)
 
 Was passiert bei einer DDoS-Attacke? Das ist kein digitaler Einbruch, bei dem Daten gestohlen werden. Es ist vielmehr so, als würde ein Angreifer 10.000 Miet-Clowns gleichzeitig zu Ihrem Hotel schicken.
-Die Clowns verstopfen die Zufahrtsstrasse und stürmen gleichzeitig die Rezeption. Sie fragen alle im Sekundentakt: „Haben Sie ein Zimmer frei? Wie spät ist es?“ Die Rezeptionisten (die CPU-Leistung) sind so überlastet, dass die echten, zahlenden Gäste frustriert abreisen, weil sie keine Schlüsselkarte mehr bekommen. Ein starker Sicherheitsdienst vor dem Gelände sorgt dafür, die Clowns auszufiltern, bevor das Hotel kollabiert.
+Die Clowns verstopfen die Zufahrtsstrasse und stürmen gleichzeitig die Rezeption. Sie fragen alle im Sekundentakt: «Haben Sie ein Zimmer frei? Wie spät ist es?» Die Rezeptionisten (die CPU-Leistung) sind so überlastet, dass die echten, zahlenden Gäste frustriert abreisen, weil sie keine Schlüsselkarte mehr bekommen. Ein starker Sicherheitsdienst vor dem Gelände sorgt dafür, die Clowns auszufiltern, bevor das Hotel kollabiert.
 
 ### Fazit: Wer führt das Hotel?
 
