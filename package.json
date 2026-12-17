@@ -80,6 +80,6 @@
     "swup": "^4.10.0"
   },
   "allowScripts": {
-    "hugo-extended@0.170.1": true
+    "hugo-extended@0.171.2": true
   }
 }
