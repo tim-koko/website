@@ -201,8 +201,8 @@ begleiten dich Schritt für Schritt, sodass du die wichtigsten Konzepte und Funk
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 
 {{% blockquote
@@ -224,8 +224,8 @@ Person 1 und 2
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 {{< /accordion-item>}}
 {{< /accordion >}}

@@ -29,16 +29,16 @@ Our weekly sync consists of a few simple but effective elements that ensure it d
 1. **Request help**\
    If someone needs support, the weekly sync is the opportunity to bring this up. This allows the team to find solutions together.
 1. **Short, pragmatic protocol**\
-   Yes, it sounds old-school, but protocols ensure that everyone - even those who are not present - can follow the progress of the meeting. This is not only practical, but also promotes transparency within the team.
+   Yes, it sounds old-school, but protocols ensure that everyone – even those who are not present – can follow the progress of the meeting. This is not only practical, but also promotes transparency within the team.
 1. **Update on planning**\
    A quick look at the general planning helps us to keep an eye on the next steps and ensure that we are on the right course as a team.
-1. **Speak up - but in the right way!**\
+1. **Speak up – but in the right way!**\
    Sometimes things need to get out. But we pay attention to whether someone just wants to let off steam or really needs help. This difference is crucial to keeping a meeting productive.
 1. **Rotate the meeting leader**\
    To create variety and keep the weekly sync interesting, we rotate the leadership of the meeting. This gives everyone the opportunity to take on responsibility and bring a breath of fresh air to the meeting.
 1. **Lunch together for those present on site**\
    After the meeting, we often sit down together for lunch. It gives us space to talk and strengthens team spirit.
 
-A weekly sync can be more than just working through to-do lists. It's about promoting exchange, awakening creativity and breaking out of the routine from time to time. With small adjustments in between, you can make your weekly sync not only more effective, but also more interesting - for you and your team.
+A weekly sync can be more than just working through to-do lists. It's about promoting exchange, awakening creativity and breaking out of the routine from time to time. With small adjustments in between, you can make your weekly sync not only more effective, but also more interesting – for you and your team.
 
 So why not try a small change and see what positive effect it has on your everyday life?

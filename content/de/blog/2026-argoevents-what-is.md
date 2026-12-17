@@ -21,7 +21,7 @@ lead: "Argo CD steuert zwar den Zustand, aber für externe Ereignisse fehlen kla
 
 Mit Argo Events. Als logische Ergänzung zu Argo CD verwandelt das Tool den Cluster in eine ereignisgesteuerte Plattform – vollautomatisch, deklarativ und ohne Skript-Wildwuchs.
 
-### Das Problem: Der „Glue Code“-Sumpf
+### Das Problem: Der «Glue Code»-Sumpf
 
 Kubernetes eignet sich hervorragend zur Verwaltung von Containern. Doch sobald Anwendungen auf Ereignisse aus der Aussenwelt reagieren müssen, reichen Standard-Ressourcen schnell nicht mehr aus.
 
@@ -31,7 +31,7 @@ Typische Szenarien im Cloud-Native-Alltag:
 * Ein Git-Event oder ein Webhook aus einem externen Tool trifft ein.
 * Eine Nachricht landet in einem Kafka-Topic oder einem Message Broker.
 
-Wie lösen viele Teams diese Anforderungen heute? Sie schreiben eigene kleine Flask- oder Python-Apps als Webhook-Receiver, setzen Polling-Container auf oder pflegen unzählige CronJobs. Dieser selbstgeschriebene „Glue Code“ muss gebaut, gesichert, skaliert und gewartet werden. Fällt der oder die Entwickler:in aus, der das Skript geschrieben hat, wird die Fehlersuche im Krisenfall zum Geduldsspiel. Es entsteht ein unübersichtlicher Skript-Wildwuchs im Cluster.
+Wie lösen viele Teams diese Anforderungen heute? Sie schreiben eigene kleine Flask- oder Python-Apps als Webhook-Receiver, setzen Polling-Container auf oder pflegen unzählige CronJobs. Dieser selbstgeschriebene «Glue Code» muss gebaut, gesichert, skaliert und gewartet werden. Fällt der oder die Entwickler:in aus, der das Skript geschrieben hat, wird die Fehlersuche im Krisenfall zum Geduldsspiel. Es entsteht ein unübersichtlicher Skript-Wildwuchs im Cluster.
 
 ### Die Lösung: Was ist Argo Events?
 

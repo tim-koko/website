@@ -28,7 +28,7 @@ development, integration, and operation of highly available IT solutions, Centri
 support in their digital transformation.
 
 The core requirements include stability, availability, and security of
-business-critical applications — including the Swiss Health Platform (SHP). With this open and cloud-based platform,
+business-critical applications – including the Swiss Health Platform (SHP). With this open and cloud-based platform,
 Centris AG connects players in the Swiss healthcare system and actively supports the digital transformation of health and
 accident insurers.
 

@@ -28,7 +28,7 @@ Container-Technologien, CI/CD, Messaging und Co. mitzuwirken? Dann bist du bei u
 
 &nbsp;
 
-### Wer sind wir - tim&koko
+### Wer sind wir – tim&koko
 
 Wir sind ein kleines, eingespieltes Team von Menschen, deren Herz für Cloud Native Engineering schlägt.
 Bei uns gibt es kein leeres Blabla und keine Hochglanz-Folien ohne Substanz. Wir sagen, was wir denken – auch wenn es

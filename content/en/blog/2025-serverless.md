@@ -18,9 +18,9 @@ img_border: true
 lead: "Is your serverless project running into unexpected snags? You’re not alone. From basic misconfigurations to frustrating deployment nightmares, we’ve seen the same pitfalls trap countless teams."
 ---
 
-This guide is your cheat sheet to avoiding those common mistakes and accelerating your journey to serverless mastery. Think of each level as a lesson learned—a mistake you don’t have to make. From basic misconfigurations to complex deployment nightmares, the patterns are frustratingly consistent. Lena from bespinian has compiled this blog post to help you avoid these common pitfalls and accelerate your journey to serverless excellence. Think of each level as a lesson learned, a mistake you don’t have to make. To learn more about the details and apply the learnings yourself, follow the bespinian open source [Serverless Workshop](https://github.com/bespinian/serverless-workshop). This blog post as well as the workshop both use AWS Lambda but the learnings can be applied to any function as a service (FaaS) platform. Now, let’s dive in.
+This guide is your cheat sheet to avoiding those common mistakes and accelerating your journey to serverless mastery. Think of each level as a lesson learned – a mistake you don’t have to make. From basic misconfigurations to complex deployment nightmares, the patterns are frustratingly consistent. Lena from bespinian has compiled this blog post to help you avoid these common pitfalls and accelerate your journey to serverless excellence. Think of each level as a lesson learned, a mistake you don’t have to make. To learn more about the details and apply the learnings yourself, follow the bespinian open source [Serverless Workshop](https://github.com/bespinian/serverless-workshop). This blog post as well as the workshop both use AWS Lambda but the learnings can be applied to any function as a service (FaaS) platform. Now, let’s dive in.
 
-### Level 0 - This is easy!
+### Level 0 – This is easy!
 
 ⚠️ **Mistake: None yet**
 
@@ -95,7 +95,7 @@ Managing cloud resources manually is slow, inconsistent, and highly prone to hum
 
 Developing without a safety net is risky business. Untested code is a disaster waiting to happen and can lead to bugs, unexpected behavior, and production outages. This level tackles the critical practice of unit testing and local execution for your functions. By writing tests that check your code’s behavior and running them locally, you can catch errors early and ensure your functions are reliable before they ever hit production.
 
-✅ **Don’t just hope your code works—test it to be sure.**
+✅ **Don’t just hope your code works – test it to be sure.**
 
 ### Level 8: Securin it!
 

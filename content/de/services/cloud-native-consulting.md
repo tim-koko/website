@@ -72,7 +72,7 @@ Technologie allein löst keine Probleme. Unser Consulting betrachtet immer das g
 
 #### Unser Vorgehen: Deine Journey zu Kubernetes & Co.
 
-* **Strategie & Architektur-Review:** Wir prüfen, welche deiner Applikationen "Cloud-Ready" sind und wo eine Modernisierung (Refactoring) sinnvoll ist. Wir entwerfen die Ziel-Architektur – für dein Datacenter oder die Cloud.
+* **Strategie & Architektur-Review:** Wir prüfen, welche deiner Applikationen «Cloud-Ready» sind und wo eine Modernisierung (Refactoring) sinnvoll ist. Wir entwerfen die Ziel-Architektur – für dein Datacenter oder die Cloud.
 * **Plattform-Aufbau:** Wir unterstützen dich beim Setup deiner Kubernetes-Umgebung. Wir achten auf Security, Monitoring und Logging von Tag 1 an.
 * **Hands-on Migration & Entwicklung:** Wir begleiten die Migration deiner Workloads. Dabei coachen wir deine Entwickler:innen direkt am Projekt, damit das Wissen im Haus bleibt.
 * **Operational Excellence:** Wir zeigen dir, wie man Cloud-Native-Systeme stabil betreibt. Von Self-Healing-Mechanismen bis hin zu automatisierten Skalierungsstrategien.
@@ -98,7 +98,7 @@ Wir sind nicht die Berater:innen, die im Anzug kommen, eine Powerpoint präsenti
 
 * **Wir denken Infrastruktur-agnostisch:** Wir zwingen dich nicht in eine bestimmte Cloud. Wir bauen Systeme, die dort laufen, wo es für dein Business am meisten Sinn ergibt.
 * **Wir beherrschen die Klaviatur:** <br/>Ob Bare-Metal im eigenen Keller, vSphere oder Managed Kubernetes in der Cloud – wir kennen die Tücken der jeweiligen Schichten.
-* **Begleitung auf Augenhöhe:** Wir sind kein externes "Expertenteam", das Lösungen über den Zaun wirft. Wir werden Teil deines Teams, bis ihr die Plattform sicher selbst steuern könnt.
+* **Begleitung auf Augenhöhe:** Wir sind kein externes «Expertenteam», das Lösungen über den Zaun wirft. Wir werden Teil deines Teams, bis ihr die Plattform sicher selbst steuern könnt.
 
 {{< /infobox>}}
 
