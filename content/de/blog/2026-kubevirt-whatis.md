@@ -149,7 +149,7 @@ Use KubeVirt when you:
 
 - **Haben Legacy- oder von Drittanbietern bereitgestellte Anwendungen, die nicht containerisiert werden können:** Führen Sie diese als VMs innerhalb Ihrer Kubernetes-Plattform aus, zusammen mit modernen containerisierten Diensten.
 - **Bauen eine einheitliche Plattform für VMs und Container auf:** Eine Control Plane (Kubernetes) für Netzwerk, Speicher, Monitoring und Automatisierung.
-- **Möchten schrittweise modernisieren:** Zuerst Workloads als VMs "lift-and-shift" migrieren, dann nach eigenem Tempo in Container refaktorieren.
+- **Möchten schrittweise modernisieren:** Zuerst Workloads als VMs «lift-and-shift» migrieren, dann nach eigenem Tempo in Container refaktorieren.
 - **Benötigen konsistente CI/CD- oder GitOps-Prozesse für alles:** VM-Definitionen in Git verwalten und mit ArgoCD deployen, genau wie Container.
 - **Führen temporäre oder Test-VMs in Kubernetes-Clustern aus:** Ideal für Entwicklung, Integrationstests oder kurzlebige Sandbox-Umgebungen.
 - und vieles mehr

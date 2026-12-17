@@ -18,7 +18,7 @@ post_img: "images/blog/operator-custom-resources/tk-blogpost-operator-3000x2000.
 lead: "Kubernetes ist ein leistungsstarkes System, aber komplexe Anwendungen erfordern oft mehr als nur die integrierten Ressourcen. Hier kommen Operators und Custom Resources ins Spiel. Sie ermöglichen eine native Verwaltung spezialisierter Software, indem sie die Kubernetes-API erweitern und Automatisierung auf ein neues Level heben. In diesem Beitrag schauen wir uns an, wie der OpenTelemetry Operator funktioniert, welche CustomResourceDefinitions (CRDs) er einführt und warum Operators ein essenzieller Bestandteil moderner Kubernetes-Umgebungen sind."
 ---
 
-Kubernetes basiert auf einem leistungsstarken Automatisierungsmodell, dem **Controller-Pattern**, das sicherstellt, dass der tatsächliche Zustand des Clusters stets mit dem gewünschten Zustand übereinstimmt. Jede Ressource in Kubernetes—sei es ein **Deployment**, **Service** oder **ConfigMap**—wird kontinuierlich von einem **Controller** verwaltet. Diese Controller arbeiten in einem Loop und führen einen **Observe-, Compare- und Reconcileprozess** durch.
+Kubernetes basiert auf einem leistungsstarken Automatisierungsmodell, dem **Controller-Pattern**, das sicherstellt, dass der tatsächliche Zustand des Clusters stets mit dem gewünschten Zustand übereinstimmt. Jede Ressource in Kubernetes – sei es ein **Deployment**, **Service** oder **ConfigMap** – wird kontinuierlich von einem **Controller** verwaltet. Diese Controller arbeiten in einem Loop und führen einen **Observe-, Compare- und Reconcileprozess** durch.
 
 {{< svg "assets/images/blog/operator-custom-resources/operator-pattern.svg" >}}
 <br>
@@ -28,7 +28,7 @@ Operators folgen demselben Prinzip, erweitern es jedoch über die integrierten K
 
 ## Warum sind Operators und Custom Resources essenziell?
 
-Kubernetes ist von Grund auf erweiterbar. Während eingebaute Ressourcen wie Deployments, Services und ConfigMaps für Standard-Workloads ausreichen, benötigen viele Anwendungen eine fortschrittlichere Automatisierung—beispielsweise Observability-Tools, Datenbanken oder Service Meshs.
+Kubernetes ist von Grund auf erweiterbar. Während eingebaute Ressourcen wie Deployments, Services und ConfigMaps für Standard-Workloads ausreichen, benötigen viele Anwendungen eine fortschrittlichere Automatisierung – beispielsweise Observability-Tools, Datenbanken oder Service Meshs.
 
 Um dies zu ermöglichen, führen Operators **Custom Resources** in Kubernetes ein. Bevor Kubernetes jedoch mit diesen Ressourcen arbeiten kann, muss der Operator eine **CustomResourceDefinition (CRD)** definieren. Eine **CRD** erweitert die Kubernetes-API, indem sie das Schema und Verhalten eines neuen Ressourcentyps festlegt. Sobald die CRD im Cluster installiert ist, können Benutzer Instanzen der benutzerdefinierten Ressource erstellen, und der Operator sorgt für deren korrekte Verwaltung.
 
@@ -135,7 +135,7 @@ Dadurch wird die OpenTelemetry-Instrumentierung **automatisch injiziert**, wenn 
 
 ### Warum ist das wichtig?
 
-Ohne den OpenTelemetry Operator müsste die Observability manuell eingerichtet werden—einschliesslich der Konfiguration von Collectors, der Anpassung des Anwendungs-Codes für die Instrumentierung und der separaten Verwaltung von Deployments. Der Operator eliminiert diese Komplexität, indem er OpenTelemetry **nativ in Kubernetes integriert**.
+Ohne den OpenTelemetry Operator müsste die Observability manuell eingerichtet werden – einschliesslich der Konfiguration von Collectors, der Anpassung des Anwendungs-Codes für die Instrumentierung und der separaten Verwaltung von Deployments. Der Operator eliminiert diese Komplexität, indem er OpenTelemetry **nativ in Kubernetes integriert**.
 
 ## Versionsmanagement und CRD-Evolution
 

@@ -53,7 +53,7 @@ While all three projects cover the core requirements of a modern virtualization 
 
 * **KubeVirt** shows great promise for **cloud-native shops** that want to bridge VMs and containers. However, it's not a great fit for teams without solid Kubernetes know-how or those running **persistent, legacy VM workloads**.
 
-* **Proxmox VE** emerged as the **most practical choice**—especially for teams transitioning from VMware. It’s approachable, easy to manage, and supports a wide array of features that make migration and day-to-day operations simple and reliable.
+* **Proxmox VE** emerged as the **most practical choice** – especially for teams transitioning from VMware. It’s approachable, easy to manage, and supports a wide array of features that make migration and day-to-day operations simple and reliable.
 
 ### Conclusion
 

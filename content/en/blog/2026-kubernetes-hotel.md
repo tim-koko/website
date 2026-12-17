@@ -37,7 +37,7 @@ Before the first guests can move in, the hotel needs a foundation. There are two
 
 ### Automated Structural Shell via 3D Printer (IaC)
 
-In a modern IT hotel, nobody clicks rooms together using a mouse anymore. Instead, Infrastructure-as-Code (IaC) is used—currently often with tools like Terraform.
+In a modern IT hotel, nobody clicks rooms together using a mouse anymore. Instead, Infrastructure-as-Code (IaC) is used – currently often with tools like Terraform.
 Think of it like a gigantic 3D printer. You feed it a digital blueprint (code) and press start. The printer automatically pours the foundation, raises the walls, and connects the hotel to the street. Exactly according to plan, without any human error.
 
 ### Interior Design via Shopping List (GitOps)

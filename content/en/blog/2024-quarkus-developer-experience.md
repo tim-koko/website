@@ -105,7 +105,7 @@ $ quarkus image build --clean --native
 [INFO] ------------------------------------------------------------------------
 ```
 
-As you might have experienced, the full native build takes quite some time and eats resources. This is normal - the
+As you might have experienced, the full native build takes quite some time and eats resources. This is normal – the
 build will be fully optimized to run as a single native binary and will generate lightspeed close startup times! To
 test the startup times, we simply run the container with our preferred container runtime:
 
@@ -121,7 +121,7 @@ INFO  [io.quarkus] (main) Profile prod activated.
 INFO  [io.quarkus] (main) Installed features: [cdi, rest, smallrye-context-propagation, vertx]
 ```
 
-In the blink of an eye the application started and is ready to serve traffic - 16 ms to spin up an Java application
+In the blink of an eye the application started and is ready to serve traffic – 16 ms to spin up an Java application
 is one of the many powerful features of Quarkus!
 
 ### Developer Joy with Live Coding
@@ -266,7 +266,7 @@ extensions to our application.
 quarkus create app kafka --extensions=quarkus-smallrye-reactive-messaging-kafka,quarkus-rest
 ```
 
-Take a look at the project - the CLI has done some work for you! Obviously it has added the correct dependency to
+Take a look at the project – the CLI has done some work for you! Obviously it has added the correct dependency to
 your `pom.xml`. But it also has created some basic examples and boilerplate code for your project. Quarkus extensions
 are not just a technology specific wrapper for the dependency, but also allow you to inject codestarters into your
 project. With the extension added, you will already have a class
@@ -328,7 +328,7 @@ mp.messaging.incoming.words-in.auto.offset.reset=earliest
 
 As you can see the channels word-in and word-out are configured to listen and emit to a Kafka topic. Everybody who
 has developed with Kafka before knows that creating a local Kafka setup is not that intuitive and requires some
-additional services to run. Not with Quarkus - you will see what I mean in a few moments!
+additional services to run. Not with Quarkus – you will see what I mean in a few moments!
 
 Start the application in dev-mode and observe.
 
@@ -393,7 +393,7 @@ brokers URLs in the `KAFKA_BOOTSTRAP_SERVERS=kafka:9092` environment property.
 
 Of course there are some tradeoffs we have to be aware of: Some configuration properties in Quarkus and its extensions
 can only be altered at build time. The nature of Quarkus distinguishes between build time options and runtime options.
-Build time options - like the name suggests - can not be changed after the application has been built. The runtime
+Build time options – like the name suggests – can not be changed after the application has been built. The runtime
 options can be altered before the application starts, these are the configurations the application initializes with.
 
 Due to the completeness of the Quarkus documentation, we can quickly check which configuration properties are available
@@ -401,7 +401,7 @@ and when they are applied. The documentation page for all config properties is t
 configurations available (<https://quarkus.io/guides/all-config>). When browsing the configuration possibilities, you can
 see that build time options are marked with a small lock.
 
-Configuration sources in Quarkus - as in most other frameworks - follow a certain precedence: Highest precedence have
+Configuration sources in Quarkus – as in most other frameworks – follow a certain precedence: Highest precedence have
 system properties, second environment variables and last the properties files in the classpath. This is expected
 behavior and follows the best practices specified in the 12 factor application manifesto. From a developers
 perspective, the properties files should define the systems configuration for development. Deployments in cloud

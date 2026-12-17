@@ -18,7 +18,7 @@ post_img: "images/blog/openshift-virtualization/tk-blogpost-ocp-virtualization.j
 lead: "Red Hat OpenShift Virtualization, as an extension of Red Hat OpenShift, offers a way to easily and efficiently integrate virtual machines into your existing OpenShift environment in a standardized way. It allows traditional virtualization solutions and the cloud native world to be merged into a reliable, consistent and standardized hybrid cloud application platform."
 ---
 
-In the KubeVirt [KubeVirt Journey - Introduction to the Management of Virtual Machines on Kubernetes]({{< ref "blog/2024-kubevirt-introduction" >}}) series, we have already reported on the benefits, applications and concepts of KubeVirt. The project is being further developed and maintained as open source by the Cloud Native Computing Foundation (CNCF). Similar to OpenShift Pipelines or OpenShift GitOps, OpenShift Virtualization seamlessly integrates the upstream project KubeVirt into the OpenShift platform.
+In the KubeVirt [KubeVirt Journey – Introduction to the Management of Virtual Machines on Kubernetes]({{< ref "blog/2024-kubevirt-introduction" >}}) series, we have already reported on the benefits, applications and concepts of KubeVirt. The project is being further developed and maintained as open source by the Cloud Native Computing Foundation (CNCF). Similar to OpenShift Pipelines or OpenShift GitOps, OpenShift Virtualization seamlessly integrates the upstream project KubeVirt into the OpenShift platform.
 
 ### Advantages of Red Hat OpenShift Virtualization
 

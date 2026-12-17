@@ -44,10 +44,10 @@ Phil kümmert sich weiterhin um die Sponsoren vor Ort, Milena hält die Kommunik
 
 Natürlich wären Thömu, Phil und Milena alleine aufgeschmissen – ein Event wie der CNZ lebt von der Unterstützung vieler helfender Hände. Von der Technikcrew über das Catering-Team, die Helfer:innen vor Ort und unsere tim&koko-Crew bis hin zu den Multimediaproduzent:innen: Ohne diese Menschen wäre der CNZ nicht möglich. Nicht zu vergessen: Unsere Sponsoren, die nicht nur finanziell unterstützen, sondern mit ihren Ständen, Giveaways und Fachgesprächen zur Vielfalt des Events beitragen.
 
-### Ein Tag für die Community - von der Community
+### Ein Tag für die Community – von der Community
 
 Ja, es ist viel Arbeit. Und ja, manchmal auch ein bisschen Chaos. Aber was bleibt, ist ein starkes Gefühl von Zusammenhalt, Inspiration und Freude. Der Cloud Native Day Zürich ist mehr als nur ein Tech-Event – er ist eine Plattform für Austausch, Innovation und echtes Miteinander.
 Wir sind stolz, Teil dieser Community zu sein – und freuen uns schon jetzt auf den nächsten CNZ!
 
 Und das Beste: Die Tickets für den [Cloud Native Day 2026](https://cloudnativezurich.ch/) sind bereits erhältlich.
-Sichere dir jetzt deinen Platz und sei auch im nächsten Jahr wieder dabei - [hier](https://tickets.cloudnativezurich.ch/) geht's zu den Tickets.
+Sichere dir jetzt deinen Platz und sei auch im nächsten Jahr wieder dabei – [hier](https://tickets.cloudnativezurich.ch/) geht's zu den Tickets.

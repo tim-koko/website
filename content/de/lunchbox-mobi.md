@@ -52,7 +52,7 @@ build:
 
 Nimm dir eine kleine Auszeit in deiner Mittagspause und erhalte spannende Einblicke in aktuelle technologische Trends! Der «tim&koko Lunchbag»-Event bietet die perfekte Gelegenheit, Neues zu lernen und sich über innovative Lösungen auszutauschen.
 
-* Wann: 4.12.2024 von 12:00 - 13:30
+* Wann: 4.12.2024 von 12:00–13:30
 * Wo: Monbijoustrasse 68, 3007 Bern
 
 Alles, was du brauchst, ist Neugier – wir kümmern uns um den Rest! Wähle einfach im Formular dein bevorzugtes Sandwich und Dessert aus, und wir sorgen dafür, dass du bestens versorgt bist.

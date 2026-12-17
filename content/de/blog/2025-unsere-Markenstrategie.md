@@ -48,7 +48,7 @@ Bei tim&koko stehen Offenheit und Transparenz im Mittelpunkt. Open Source und of
 
 ## Anpacken und handeln
 
-Wir sind pragmatisch und lösungsorientiert. Bei uns zählt nicht nur die Idee, sondern auch die Umsetzung. Wir packen an und sorgen dafür, dass unsere Projekte nicht nur gut aussehen, sondern auch Ergebnisse liefern, die wirken. Für uns gilt: „Done is better than perfect.“
+Wir sind pragmatisch und lösungsorientiert. Bei uns zählt nicht nur die Idee, sondern auch die Umsetzung. Wir packen an und sorgen dafür, dass unsere Projekte nicht nur gut aussehen, sondern auch Ergebnisse liefern, die wirken. Für uns gilt: «Done is better than perfect.»
 
 ## Der Mensch steht im Mittelpunkt
 
@@ -74,6 +74,6 @@ Obwohl wir professionell und ambitioniert arbeiten, behalten wir immer eine gewi
 
 Bei tim&koko sind wir immer einen Schritt voraus, wenn es um neue Technologien geht. Wir machen komplexe Dinge zugänglich und sorgen dafür, dass unsere Kund:innen den Überblick behalten.
 
-Das ist unsere DNA bei tim&koko – eine Kombination aus technologischer Expertise, Menschlichkeit und einer positiven Einstellung. Wir glauben daran, dass man gemeinsam mehr erreicht und freuen uns, Unternehmen auf ihrem Weg in die Cloud zu begleiten. Bleibt gespannt auf weitere Einblicke hinter die Kulissen in unserer Blogserie „tim&koko Behind the Scene“!
+Das ist unsere DNA bei tim&koko – eine Kombination aus technologischer Expertise, Menschlichkeit und einer positiven Einstellung. Wir glauben daran, dass man gemeinsam mehr erreicht und freuen uns, Unternehmen auf ihrem Weg in die Cloud zu begleiten. Bleibt gespannt auf weitere Einblicke hinter die Kulissen in unserer Blogserie «tim&koko Behind the Scene»!
 
 Euer tim&koko-Team

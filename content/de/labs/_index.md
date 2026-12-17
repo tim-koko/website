@@ -44,15 +44,15 @@ begleiten dich Schritt für Schritt, sodass du die wichtigsten Konzepte und Funk
   * Getting started – VMs erstellen, starten und stoppen, Console-Zugriff
   * Live migration – VMs live migrieren
   * Scaling – VMs skalieren
-  * Cloud-init - VMs mit Startup-Scripts initialisieren
-  * Instance types - Mit Instance types und Preferences VM-Flavors definieren
+  * Cloud-init – VMs mit Startup-Scripts initialisieren
+  * Instance types – Mit Instance types und Preferences VM-Flavors definieren
 * Apéro
 
 &nbsp;
 
 ### Termine
 
-* 23\. April 2026, 13:15 - 16:30 Uhr Labs, ab 16:30 Uhr Apéro bei Puzzle ICT. [Melde dich hier an!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
+* 23\. April 2026, 13:15–16:30 Uhr Labs, ab 16:30 Uhr Apéro bei Puzzle ICT. [Melde dich hier an!](https://www.puzzle.ch/events/techlabs-zu-backstage-openshift-virtualization-und-softwareentwicklung-mit-ki)
 
 <!-- * Zur Zeit gibt es keine Termine -->
 
