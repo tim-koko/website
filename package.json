@@ -55,7 +55,7 @@
     "exiftool-vendored": "39.5.0",
     "globals": "^17.15.0",
     "gonzales-pe": "^4.3.0",
-    "html-validate": "^11.27.0",
+    "html-validate": "^11.28.0",
     "hugo-extended": "^0.171.2",
     "lazysizes": "^5.3",
     "markdownlint-cli2": "^0.24.2",
