@@ -52,7 +52,7 @@ Neben den Events gab es natürlich vor allem eins: viel Engineering. Einige der 
 
 - Bei **MediData** bauen Miriam, Chrigu und Christian seit Frühling eine Kafka-Plattform auf OpenShift von Grund auf, vollständig über GitOps verwaltet und mit Self-Service für die Entwicklungsteams. [Zur Referenz]({{< relref "/references/medidata.md" >}})
 - Bei **Nexplore** begleiten wir seit 2025 Aufbau und Betrieb einer Azure-Kubernetes-Plattform, von der GitOps-Architektur bis zur Betriebsorganisation. Inzwischen unterstützt Marie Nexplore auch beim Release- und Application-Management. [Zur Referenz]({{< relref "/references/nexplore-azure.md" >}})
-- **Centris** haben wir auch dieses Jahr weiter unterstützt. Wie wir dort den Kafka-Storage ohne Unterbruch migriert haben, zeigt die [Referenz]({{< relref "/references/centris.md" >}}).
+- **Centris** haben wir auch dieses Jahr weiter unterstützt. Wie wir dort den Kafka-Storage ohne Unterbruch migriert haben, zeigt die [Referenz]({{< relref "/references/centris-kafka-storage-migration.md" >}}).
 - Ausserdem durften wir eine **Schweizer Bank** bei der Weiterentwicklung ihrer Developer-Plattform unterstützen und bei **CSS** und der **Mobiliar** im Kafka-Bereich mitarbeiten.
 
 Auch auf dem Blog haben wir viel Wissen geteilt: von KubeVirt über die zweiteilige Kafka-OAuth-Serie mit Strimzi und Keycloak bis zu unserer neuen Reihe «Kubernetes for dummies». Dort erklären wir Kubernetes als [Hotel]({{< relref "/blog/2026-kubernetes-hotel.md" >}}), Argo CD als Thermostat, Argo Events als Bewegungsmelder und Argo Workflows als Produktionsstrasse.
