@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^8.1.7",
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.8",
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@fullhuman/postcss-purgecss": "^9.1",
