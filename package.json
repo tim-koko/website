@@ -52,7 +52,7 @@
     "autoprefixer": "^10.7.1",
     "bootstrap": "^5.3",
     "eslint": "^10.17.0",
-    "exiftool-vendored": "39.5.0",
+    "exiftool-vendored": "39.6.0",
     "globals": "^17.15.0",
     "gonzales-pe": "^4.3.0",
     "html-validate": "^11.29.0",
