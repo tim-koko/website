@@ -62,7 +62,7 @@
     "postcss": "^8.5.35",
     "postcss-cli": "^12.0",
     "quicklink": "^3.0.2",
-    "sass-embedded": "^1.109.0",
+    "sass-embedded": "^2.1.0",
     "scss-parser": "^1.0.6",
     "shx": "^0.4",
     "stylelint": "^18.2.0",
